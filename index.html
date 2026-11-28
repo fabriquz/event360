@@ -2948,6 +2948,79 @@ details:not([open])>summary>i{transform:rotate(-90deg)}
 .ws .ws-sec:has(>.ws-mon) .ws-ev .ws-evb .ws-st{order:5;margin:0;flex:0 0 130px;text-align:center}
 .ws .ws-sec:has(>.ws-mon) .ws-ev:hover{transform:none}
 @media(max-width:900px){.ws .ws-sec:has(>.ws-mon) .ws-ev .ws-evb{flex-wrap:wrap!important}.ws .ws-sec:has(>.ws-mon) .ws-ev .ws-evb h3{flex:0 0 100%!important;white-space:normal}.ws .ws-sec:has(>.ws-mon) .ws-ev .ws-evb p,.ws .ws-sec:has(>.ws-mon) .ws-ev .ws-evb .ws-cn{flex:1 1 auto!important}}
+
+/* v107 · Simülasyon alanı */
+.e3-nav a[data-go$="-sim"].m2-top>.i3k{display:none}
+.sm{display:flex;flex-direction:column;gap:12px}
+.sm-top{border:1px solid #d6e4f2;border-radius:14px;padding:12px 14px;background:linear-gradient(180deg,rgba(244,249,255,.95),rgba(255,255,255,.9));display:grid;gap:8px}
+.sm-it{display:flex;gap:10px;align-items:flex-start}.sm-it>.ic,.sm-it>svg{width:28px;height:28px;flex:none;color:#1f6fc5}
+.sm-it b{display:block;font-size:.95rem;color:#0b1f33}.sm-it p{margin:2px 0 0;font-size:.82rem;color:#5d7186}
+.sm-fr{margin:0;font-size:.8rem;color:#33465c;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sm-tl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sm-pr{margin-left:auto;font-size:.76rem;color:#5d7186;font-weight:600}
+.sm-b{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;border:1px solid #cfe0f1;background:#fff;border-radius:999px;padding:6px 12px;font-size:.8rem;font-weight:600;color:#1f4f82;transition:background .15s,border-color .15s}
+.sm-b:hover{background:#eef5fd;border-color:#9cc3ea}.sm-b:focus-visible{outline:2px solid #1f6fc5}
+.sm-b .ic,.sm-b svg{width:15px;height:15px}
+.sm-b.pri{background:#1f6fc5;color:#fff;border-color:#1f6fc5;padding:8px 16px}.sm-b.pri:hover{background:#185ca6}
+.sm-st{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.sm-st button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid #d6e4f2;background:rgba(255,255,255,.9);border-radius:999px;padding:5px 12px 5px 6px;font-size:.8rem;font-weight:600;color:#33465c}
+.sm-st button i{font-style:normal;width:20px;height:20px;border-radius:99px;display:grid;place-items:center;font-size:.7rem;background:#eef4fa;color:#1f5f9e}
+.sm-st button:hover{border-color:#9cc3ea}.sm-st button:focus-visible{outline:2px solid #1f6fc5}
+.sm-st button.on{background:#eaf3fd;border-color:#1f6fc5;color:#0b2545}.sm-st button.on i{background:#1f6fc5;color:#fff}
+.sm-st button.ok i{background:#2f9e6e;color:#fff}.sm-st button.bad i{background:#d98a1c;color:#fff}
+.sm-st button em{font-style:normal;font-size:.68rem;background:#fdecea;color:#b3261e;border-radius:99px;padding:0 6px;font-weight:700}
+.sm-g{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:14px;align-items:start}
+.sm-wk{display:grid;gap:12px}
+.sm-wh{display:flex;align-items:center;gap:10px}.sm-wh h2{margin:0;font-size:1.05rem}
+.sm-rl{margin-left:auto;font-size:.78rem;font-weight:600;color:#1f6fc5;text-decoration:none}.sm-rl:hover{text-decoration:underline}
+.sm-fs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+.sm-f{display:flex;flex-direction:column;gap:4px;min-width:0}.sm-f.w2{grid-column:1/-1}
+.sm-f>label:not(.sm-ck){font-size:.76rem;font-weight:600;color:#5d7186}
+.sm-f input[type=text],.sm-f input[type=number],.sm-f input[type=date],.sm-f select,.sm-f textarea{width:100%;box-sizing:border-box;border:1px solid #cfe0f1;border-radius:10px;padding:8px 10px;font:inherit;font-size:.86rem;background:#fff;color:#0b1f33}
+.sm-f textarea{resize:vertical;min-height:54px}
+.sm-f input:focus,.sm-f select:focus,.sm-f textarea:focus{outline:2px solid #9cc3ea;border-color:#1f6fc5}
+.sm-ck{display:inline-flex;align-items:center;gap:8px;font-size:.84rem;color:#0b1f33;cursor:pointer}
+.sm-ck input{width:17px;height:17px;accent-color:#1f6fc5}
+.sm-tb{display:flex;flex-direction:column;border:1px solid #e1ecf7;border-radius:12px;overflow:hidden;background:#fff}
+.sm-tb>div{display:flex;align-items:center;gap:10px;padding:6px 10px;border-top:1px solid #eef4fa;flex-wrap:wrap}.sm-tb>div:first-child{border-top:0}
+.sm-tb>div>b{flex:1;min-width:160px;font-size:.84rem;font-weight:600}
+.sm-tb>div>span{font-size:.74rem;color:#5d7186}.sm-tb>div>em{font-style:normal;font-weight:700;font-size:.8rem;color:#33465c}
+.sm-tb em.ok{color:#1f7a52}.sm-tb em.warn{color:#b26a00}.sm-tb em.bad{color:#b3261e}
+.sm-pk select{width:96px;border:1px solid #cfe0f1;border-radius:8px;padding:4px 6px;font:inherit;font-size:.8rem;background:#fff}
+.sm-pk .off{background:#faf6f3}.sm-pk .off>b{color:#8a6a55}
+.sm-cn{margin:4px 0 0;font-size:.76rem;color:#5d7186;font-weight:600}
+.sm-em{margin:0;font-size:.82rem;color:#8796a8}
+.sm-mt>div{gap:14px}
+.sm-der{display:flex;align-items:center;gap:10px;border:1px dashed #b8d3ee;border-radius:12px;padding:8px 12px;background:#f7fbff}
+.sm-der small{flex:1;font-size:.78rem;color:#5d7186}.sm-der b{font-size:.92rem;color:#0b1f33}
+.sm-der b.ok{color:#1f7a52}.sm-der b.warn{color:#b26a00}.sm-der b.bad{color:#b3261e}
+.sm-ac{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.sm-ac .muted{font-size:.76rem}
+.sm-rs{border-top:1px solid #e1ecf7;padding-top:10px}.sm-rs h4{margin:0 0 6px;font-size:.82rem;color:#33465c}
+.sm-rs ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.sm-rs li{display:flex;gap:8px;align-items:flex-start;font-size:.84rem;border-radius:10px;padding:6px 10px;background:#f4f8fc}
+.sm-rs li span{width:18px;height:18px;border-radius:99px;display:grid;place-items:center;flex:none;font-size:.68rem;font-weight:700;background:#cfdcea;color:#33465c}
+.sm-rs li.ok{background:#e9f7ef}.sm-rs li.ok span{background:#2f9e6e;color:#fff}
+.sm-rs li.bad{background:#fdecea}.sm-rs li.bad span{background:#d64545;color:#fff}
+.sm-rs li.warn{background:#fff6e5}.sm-rs li.warn span{background:#d98a1c;color:#fff}
+.sm-bx{display:grid;gap:10px;position:sticky;top:12px}
+.sm-k{border:1px solid;border-radius:14px;padding:10px 12px}
+.sm-k h3{margin:0 0 6px;font-size:.88rem;display:flex;align-items:center;gap:6px}.sm-k h3 .ic,.sm-k h3 svg{width:17px;height:17px}
+.sm-k p{margin:0 0 6px;font-size:.82rem;line-height:1.45}.sm-k p:last-child{margin-bottom:0}
+.sm-k ul,.sm-k ol{margin:0;padding:0;display:grid;gap:6px;font-size:.82rem}.sm-k ul{list-style:none}.sm-k ol{padding-left:18px}
+.sm-k li small{display:block;font-size:.76rem;margin-top:2px;opacity:.85}
+.sm-k li b{font-weight:600}
+.sm-k.info{background:#eaf3fd;border-color:#bcd7f3;color:#0b2f57}
+.sm-k.ok{background:#e9f7ef;border-color:#bfe3cd;color:#12452d}
+.sm-k.warn{background:#fff6e5;border-color:#f1d9a6;color:#6b4a0f}
+.sm-k.bad{background:#fdecea;border-color:#f3c1bc;color:#7a1f18}
+.sm-k.bad li.warn b,.sm-k.warn li b{color:inherit}
+.sm-k li.info b{font-weight:500}
+.sm-k.go{background:#f4f9ff;border-color:#cfe0f1;color:#0b1f33}.sm-k.go .sm-b{margin-top:4px}
+.sm-lg summary{display:flex;align-items:center;gap:10px;cursor:pointer}.sm-lg summary small{margin-left:auto;color:#5d7186}
+.sm-lg ol{margin:10px 0 0;padding-left:18px;display:grid;gap:6px;font-size:.82rem}
+.sm-lg li span{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;background:#eef4fa}
+.sm-lg li span.ok{background:#e9f7ef}.sm-lg li span.bad{background:#fdecea}.sm-lg li span.warn{background:#fff6e5}
+@media (max-width:980px){.sm-g{grid-template-columns:1fr}.sm-bx{position:static;order:-1}.sm-fs{grid-template-columns:1fr}}
 </style>
 
 <div class="app">
@@ -3065,7 +3138,7 @@ const NAV={
 const WHO={m:['SA','Suavi','Ticaret Müşaviri · ofis yöneticisi'],f:['MK','Mert Kaya','İhracat Müdürü · Anadolu Örme'],a:['NY','Nodira Yusupova','Toshkent Savdo Uyi'],p:['AU','Aziz Umarov','Bakanlık · Dış ticaret dairesi']};
 const HOME={m:'m-harita',f:'f-panel',a:'a-profil',p:'p-panel'};
 function renderSide(){
- const w=S.role==='m'&&S.sub==='uzm'?['EB','Arkın','Ofis uzmanı · operasyon']:WHO[S.role];
+ const w=S.role==='m'&&S.sub==='uzm'?['AR','Arkın','Ticaret Müşaviri']:WHO[S.role];
  $('#side').innerHTML=`
  <div class="brand"><div class="brand-mark">e360</div><div><b>event360.ai</b><small>${S.model==='ortak'?'Taşkent Ticaret Müşavirliği × Özbekistan Bakanlığı':'T.C. Taşkent Ticaret Müşavirliği'}</small><br><span class="proto">Prototip ${VER} · örnek veri</span></div></div>
   <div><div class="side-cap">Rol</div><div class="roles" style="grid-template-columns:repeat(${S.model==='ortak'?2:3},1fr)" role="group" aria-label="Rol">${[['m','Müşavirlik'],['f','İhracatçı'],['a','Alıcı (UZ)'],...(S.model==='ortak'?[['p','Özbek kurum']]:[])].map(([k,l])=>`<button data-act="role" data-v="${k}" aria-pressed="${S.role===k}">${l}</button>`).join('')}</div></div>
@@ -3720,7 +3793,7 @@ Object.assign(A,{
 /* ---------- Teyitler, sorumlu kişiler, duyurular ---------- */
 IP.mega='<path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9a3 3 0 0 1 0 6M18 6a7 7 0 0 1 0 12"/>';
 IP.phone='<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>';
-const STAFF=[{id:'s1',n:'Suavi',r:'Ticaret Müşaviri'},{id:'s2',n:'Arkın',r:'Ticaret Müşavir Yardımcısı'},{id:'s3',n:'Zeynep Arslan',r:'Uzman'},{id:'s4',n:'Dilshod Tursunov',r:'Yerel uzman · UZ/RU'}];
+const STAFF=[{id:'s1',n:'Suavi',r:'Ticaret Müşaviri'},{id:'s2',n:'Arkın',r:'Ticaret Müşaviri'},{id:'s3',n:'Zeynep Arslan',r:'Uzman'},{id:'s4',n:'Dilshod Tursunov',r:'Yerel uzman · UZ/RU'}];
 const TT_TR=['İhracat Müdürü','Genel Müdür','Satış Müdürü','Dış Ticaret Uzmanı'],TT_UZ=['Satın Alma Müdürü','Direktör','Ticaret Direktörü','Tedarik Uzmanı'];
 const hsh=s=>[...s].reduce((a,c)=>a+c.charCodeAt(0),0);
 const repOf=x=>{const tr=!!F(x.id);const r=S.reps[x.id]||{};return {n:r.n||(tr?(TRCP[x.id]||'Ayşe Doğan'):(x.cp||'Ravshan Xolmatov')),t:r.t||(tr?TT_TR:TT_UZ)[hsh(x.id)%4]};};
@@ -4043,7 +4116,7 @@ function rpDoc(){const R=S.rp,L=RL[R.lang],d=rpData();const per={'2026-Q4':'Ekim
  const sum=`Bu dönemde ${d.evs.length} etkinlik kapsamında ${d.meet} B2B görüşme yapılmış, ${d.soz} görüşme sözleşme veya siparişe dönüşmüştür. Beyan edilen ${usd(d.pot)} potansiyelin ${usd(d.real)} tutarındaki kısmı gerçekleşmiş, bunun ${usd(d.net)} tutarı heyetin net ek katkısı olarak değerlendirilmiştir. ${d.ilk} firma Özbekistan'a ilk kez ihracat yapmıştır.`;
  const recs=[`Takipte gecikmiş ${FOLLOW.filter(x=>x.st==='gecikti').length} görüşme için firmalarla 15 gün içinde temas kurulması`,`Pazar boşluğu en yüksek ürün (${Object.keys(UZIMP).sort((a,b)=>gapOf(b)-gapOf(a))[0]} ${HSN[Object.keys(UZIMP).sort((a,b)=>gapOf(b)-gapOf(a))[0]]}) için alım heyeti planlanması`,`Paket eşleştirmede ihtiyacın %70+ karşılandığı ${bundles().filter(x=>x.cov>=70).length} alıcı için ortak tedarik görüşmesi düzenlenmesi`];
  return `<article class="rp-doc" id="rpdoc"><header class="rp-dh"><div><span class="rp-org">T.C. TİCARET BAKANLIĞI</span><b>Taşkent Ticaret Müşavirliği</b>${R.t==='ortak'?'<span class="rp-org">& Özbekistan Yatırım, Sanayi ve Ticaret Bakanlığı</span>':''}</div><span class="ld-mark" style="font-size:1.2rem">event<b>360</b>.ai</span></header>
- <h2>${esc(d.title)}</h2><p class="rp-meta">${L.per}: ${per} · Alıcı: ${RTPL[R.t][3]} · Hazırlayan: ${S.sub==='uzm'?'Arkın, Ticaret Müşavir Yardımcısı':'Suavi, Ticaret Müşaviri'} · 14 Kasım 2026</p>
+ <h2>${esc(d.title)}</h2><p class="rp-meta">${L.per}: ${per} · Alıcı: ${RTPL[R.t][3]} · Hazırlayan: ${S.sub==='uzm'?'Arkın, Ticaret Müşaviri':'Suavi, Ticaret Müşaviri'} · 14 Kasım 2026</p>
  ${R.sec_.ozet?`<h3>${L.ozet}</h3><p>${sum}</p>`:''}
  ${R.sec_.kpi?`<h3>${L.kpi}</h3><div class="rp-kpi">${[['B2B görüşme',d.meet],['Sözleşme / sipariş',d.soz],['Beyan edilen potansiyel',usd(d.pot)],['Gerçekleşen ihracat',usd(d.real)],['Net ek katkı',usd(d.net)],['İlk kez ihracat',d.ilk+' firma']].map(([l,v])=>`<div><small>${l}</small><b class="num">${v}</b></div>`).join('')}</div>`:''}
  ${R.sec_.sek&&Object.keys(d.bych).length?`<h3>${L.sek}</h3><div class="rp-bars">${Object.entries(d.bych).filter(([,v])=>v>0).sort((a,b)=>b[1]-a[1]).map(([c,v])=>`<div><span>${c} · ${CH[c]||''}</span><i style="width:${Math.max(2,v/mxv*100)}%"></i><b class="num">${usd(v)}</b></div>`).join('')}</div>`:''}
@@ -4076,8 +4149,10 @@ Object.assign(A,{
  'rp-schadd':()=>{S.rpSch.push({n:RTPL[S.rp.t][0],f:'Her ayın 1\'i, 09:00',to:RTPL[S.rp.t][3],on:true});toast('Rapor her ay otomatik gönderilecek');draw();}
 });
 
-const VER='v105',VERD='26.11.2026';
+const VER='v107',VERD='28.11.2026';
 const CHANGES=[
+ ['v107','28.11.2026','Simülasyon alanı: her rolün menüsünde (Kullanım rehberi üstünde). Eğitim değil, örnek verilerle serbest deneme: kilitli adım, zorunlu sıra ve deneme sınırı yok. Her adımda üç kutucuk: adımı açıklayan, hataları gösteren, şimdi ne yapılacağını söyleyen. Doğru ve hatalı örnek yükleme, Sıfırla. Veriler gerçek kayıttan ayrı.'],
+ ['v106','27.11.2026','Arkın da Ticaret Müşaviri olarak gösterilir (Suavi ile aynı unvan): giriş, kullanıcı menüsü, sol üst ad alanı, kullanıcılar, plan ve rehber metinleri'],
  ['v102','25.11.2026','Demo hazırlığı: sol menüde numaralar ve ✓/! durum işaretleri kaldırıldı (menüde yalnız ikon, ad ve sayaç; numaralar yalnız Etkinlik akışında), her bölüme kendi ikonu, Etki bölümü Etki ve takip adını aldı, tüm ekranlar taşma ve yazım için tarandı'],
  ['v105','26.11.2026','Web sitesi alt sayfaları (Etkinlikler, Haberler, Ticaret, Katılım, etkinlik ve haber detayı) baştan kompakt: ay rayı + 2 sütun etkinlik, 4 sütun haber, cam kartlar, ince başlıklar, Özbek desen vurgusu'],
  ['v104','26.11.2026','Dünya girişindeki harita büyütüldü: harita sütunu genişletildi, yükseklik sınırı kaldırıldı, etiketler büyütüldü'],
@@ -4124,13 +4199,13 @@ const CHANGES=[
  ['v59','15.11.2026','Sol menü ve panolar: tüm kullanıcılarda menü ve modüller solda. Üstte Pano, altında numaralı adımlarla iş akışı (tamam, sırada, gecikme durumu ve ilerleme çubuğu), ayrı Planlama grubu. Gruplar açılır kapanır, menü daraltılabilir (yalnız ikon), telefonda menü düğmesiyle açılır. Yapılan iş ortada; üst satırda bulunduğunuz adım ve durumu görünür. Her kullanıcıya pano: iş akışı ilerlemesi, 4 gösterge, yapılacaklar, yaklaşan etkinlikler, son hareketler (bölümler açılır kapanır). Girişten sonra pano açılır. Derin linkler: #m-pano, #o-pano, #h-pano, #df-pano, #b-pano.'],
  ['v58','15.11.2026','Derin linkler: her ekran kendi adresiyle doğrudan açılır (#site-dunya, #site-kita, #site-uz, #giris, #m-takvim, #m-plan, #h-esles, #o-hizmet, #b-pano …). Rol, adresten otomatik gelir; giriş yapmadan ilgili ekran açılır.'],
  ['v57','15.11.2026','Platforma özel ikon seti (event360.ai · Köprü v1, 43 ikon): beş rolün her menü maddesi, rol etiketi, sayfa başlığı, logo ve site menüsü kendi ikonunu aldı. Her ikonun tek vurgu parçası var, vurgu rengi rolün rengi; seçili menüde ikon dolu kutuda. Paket: ikon-paketi/event360-ikon-seti-v1 (önizleme, SVG, sprite).'],
- ['v56','15.11.2026','Menü iki bölgeye ayrıldı: solda temel işler, sağda ayrı Planlama bölgesi (müşavirlik: Plan 2027, Pazar araştırması, Ajanlar; organizasyon firması: B2B eşleştirme ve program, Firma evreni; işbirliği kuruluşu: Firma seçimi, Program onayı; katılımcı firma: Pazar bilgisi; Bakanlık: Etkinlik takvimi). Plan sayfasındaki 1-4 adım çubuğu sayfa üstü sekmelere dönüştü; sayfalar arası yönlendirme butonları kaldırıldı. Yeni B2B eşleştirme ekranı: Türk katılımcılar ve Özbek alıcılar yan yana seçilir ya da eklenir, GTİP uyumuna göre eşleştirilir (eşleşme çıkarılabilir, elle eklenebilir), 15 dakikalık görüşmelerle çakışmasız B2B programı oluşur (masa ve alıcı görünümü, CSV, kuruma onaya gönder). Müşavir ve yardımcısı aynı ekranı ve yetkileri görür.'],
+ ['v56','15.11.2026','Menü iki bölgeye ayrıldı: solda temel işler, sağda ayrı Planlama bölgesi (müşavirlik: Plan 2027, Pazar araştırması, Ajanlar; organizasyon firması: B2B eşleştirme ve program, Firma evreni; işbirliği kuruluşu: Firma seçimi, Program onayı; katılımcı firma: Pazar bilgisi; Bakanlık: Etkinlik takvimi). Plan sayfasındaki 1-4 adım çubuğu sayfa üstü sekmelere dönüştü; sayfalar arası yönlendirme butonları kaldırıldı. Yeni B2B eşleştirme ekranı: Türk katılımcılar ve Özbek alıcılar yan yana seçilir ya da eklenir, GTİP uyumuna göre eşleştirilir (eşleşme çıkarılabilir, elle eklenebilir), 15 dakikalık görüşmelerle çakışmasız B2B programı oluşur (masa ve alıcı görünümü, CSV, kuruma onaya gönder). İki ticaret müşaviri aynı ekranı ve yetkileri görür.'],
  ['v55','15.11.2026','Site sadeleşti: menü 4–5 madde, gündem şeridi kaldırıldı. Bakanlık ana sayfası 3 bölüm (giriş, müşavirlik seçimi, etkinlikler + haberler); müşavirlik ana sayfası 3 bölüm (sıradaki etkinlik + haberler, takvim, sonuçlar). Duyurular Haberler sayfasında, ticaret hacmi Ticaret sayfasında. Alt bilgi tek satır.'],
  ['v54','15.11.2026','Sade portal: beş rol aynı kompakt ekranı kullanır. Tek satır başlık (logo, sürüm, rol, kurum, kullanıcı), kısa menü, gerekirse alt sekmeler. Adım numaraları, Girdi/Çıktı kutuları, akış şeritleri, destek modülü şeridi, ajan şeridi, alt Geri/İleri çubuğu ve Diğer rolden gör menüsü kaldırıldı. Organizasyon firması menüsü 9 maddeden 5\'e indi (Eşleştirme, Program ve Sonuçlar alt sekmeli; Paket kullanıcı menüsünde). Tek giriş: portaldaki kullanıcı menüsü giriş sayfasıyla aynı hesapları gösterir; Çıkış giriş sayfasına döner. Giriş sayfasındaki hesaplar portaldaki kişilerle aynı (Hakan Demir · Kayseri TO, Bekzod Aliyev · İpek Yolu, Elif Yıldız · Erciyes). Kartlar ve tablolar küçültüldü.'],
  ['v53','15.11.2026','Giriş sayfasında prototip hesapları açık geliyor; bir hesaba tıklayınca e-posta ve kod adımı olmadan doğrudan o rolle girilir. Gerçek kullanımda e-posta ve tek kullanımlık kod akışı aynen duruyor.'],
  ['v52','15.11.2026','Dünya geneli ana sayfada müşavirlik karşılaştırma tablosuna kıta → bölge → ülke seçimi eklendi: kıta seçilince bölgeler açılır, tablo süzülür, ülke seçilince o ülkenin müşavirlik sayfası açılır.'],
  ['v51','15.11.2026','Gerçek giriş sayfası: event360.ai\'nin kendi giriş ekranı (sol marka paneli, sağ giriş kartı). Kurumsal e-posta ve tek kullanımlık 6 haneli kod; parola yok. Rol seçtirilmez, davetteki kurumdan otomatik gelir; davetsiz adres reddedilir. Kamu personeli için e-Devlet ile giriş. Prototip hesapları açılır listede.'],
- ['v50','15.11.2026','Tek giriş akışı: sitedeki giriş penceresi ve üst sağdaki kullanıcı menüsü aynı hiyerarşik listeyi kullanır. Kamu: Ticaret Bakanlığı → Ticaret Müşavirliği (Suavi) → Müşavir Yardımcısı (Arkın); Etkinlik tarafı: İşbirliği kuruluşu → Organizasyon firması, Katılımcı firma. Eski kişi listesi (ihracatçı, Özbek alıcı, Özbek kurum) kaldırıldı; Özbek alıcıların hesap açmadığı not edildi. Rol değiştir düğmesi Diğer rolden gör oldu (aynı işi başka rolün ekranında açar), sırası da hiyerarşik.'],
+ ['v50','15.11.2026','Tek giriş akışı: sitedeki giriş penceresi ve üst sağdaki kullanıcı menüsü aynı hiyerarşik listeyi kullanır. Kamu: Ticaret Bakanlığı → Ticaret Ticaret Müşavirliği: Ticaret Müşaviri (Suavi), Ticaret Müşaviri (Arkın); Etkinlik tarafı: İşbirliği kuruluşu → Organizasyon firması, Katılımcı firma. Eski kişi listesi (ihracatçı, Özbek alıcı, Özbek kurum) kaldırıldı; Özbek alıcıların hesap açmadığı not edildi. Rol değiştir düğmesi Diğer rolden gör oldu (aynı işi başka rolün ekranında açar), sırası da hiyerarşik.'],
  ['v49','15.11.2026','Dünya geneli ve müşavirlik ana sayfaları ayrıştı. Dünya geneli (Bakanlık): ağ özeti ve göstergeler, ülke karşılaştırma tablosu (odak sektörler, etkinlik sayısı, sıradaki etkinlik, durum), ülkeler arası açık başvurular, destek programları, genel duyurular. Müşavirlik: başvurusu açık sıradaki etkinlik vitrini, etkinlik takvimi, pazar notları (fırsat sektörleri), ölçülen sonuçlar, ikili ticaret ve hedefler, yerel duyurular ve katılım. Müşavirlik listesi kıtalara göre: Asya, Avrupa, Afrika, Amerika.'],
  ['v48','15.11.2026','Ticaret müşavirlikleri seçici kompakt: başlık ve arama tek satırda, her ülke tek satır (bayrak, ülke, müşavirlik, durum), satır yüksekliği yarıya indi.'],
  ['v47','15.11.2026','Yeni marka: event360.ai, yapay zekâ destekli etkinlik yönetim sistemi. Ülkeden bağımsız ad; platform her ülkenin ticaret müşavirliğine sunulabilir. Logo, sekme başlığı, site, kiosk ve giriş penceresi yeni adla.'],
@@ -4145,12 +4220,12 @@ const CHANGES=[
  ['v38','14.11.2026','Ajanlar müşavirlik rolüne göre güncellendi: Firma, Eşleştirme, Etkinlik, Duyuru ve Teyit ajanları kaldırıldı (bu işler organizatörün). Yeni süreç ajanları: Plan (anlaşma → hedef → yıllık plan, boşluk uyarısı), Takvim (fuar takvimleri, bireysel fuar katılımı, destek kararları, çakışma), Başvuru (takvim + pazar + plan kontrolü, gerekçeli görüş taslağı), Pazar araştırma (sektör araştırması, müşavir onayı), Kayıt (organizatör, kiosk, fuar ve firma verisini toplar). Takip, Etki ve Rapor ajanları Bakanlığa raporlama odağına çekildi. Her adım sayfasındaki ajan şeridi yeni ajanları gösterir.'],
  ['v37','14.11.2026','Müşavirlik rolüne göre yeni menü: müşavirlik organizatör değil; etkinlikleri takvime dönüştürür, başvurulara görüş verir, pazarı ajanlarla araştırır, kayda alır, ölçer ve Bakanlığa raporlar. Ana menü: Plan → Takvim → Başvuru → Pazar → Kayıt → Takip → Etki → Rapor. Takvim (açılış sayfası): Bakanlık destekli ve desteksiz bütün etkinlikler, türler (Özbekistan\'a gelen ticaret heyeti, B2B, Türkiye\'ye giden alım heyeti, fuar milli katılımı, bireysel fuar katılımı, saha gezisi, seminer, online), hedef bağı, görüş bekleyen başvurular kesikli. Başvurular ve görüş: kurum başvurusu, takvim çakışması, pazar araştırması skoru, yıllık plan uyumu, Uygun / Şartlı uygun / Uygun değil önerisi, ajanın taslak görüş yazısı, imzalayıp Bakanlığa ve kuruma gönderme; uygunsa takvime girer. Pazar araştırması: ajanların sektör araştırmaları, müşavir onayı. Etkinlik kayıtları: her etkinliğin dosyası, organizatörden ve kiosktan gelen veriler; bireysel fuar katılımlarında katılan Türk firma sayısı ve destek / hibe alanlar. Kurumlar ve organizatörler rehberi. Harita, firma evreni, eşleştirme, B2B tur planı ve etkinlik tasarlama Tüm menü → Organizatör alanı altına taşındı.'],
  ['v36','14.11.2026','Üst menü ferahladı: dar ekranlarda (1280 pikselin altı) süreç adımları eşit genişlikte 8 sütuna yayılır, ikon üstte ve ad altta okunaklı durur; telefonda 4 × 2. Plan 2027, Destek araçları, Ajanlar ve Tüm menü ikon olarak sıkışmak yerine ikinci satırda yazılı görünür. Yön çiftinde ülke adları dar ekranda da kalır.'],
- ['v35','14.11.2026','Sade üst menü: üç katlı üst bölüm iki ince satıra indi. En üstte logo, “İhracatçı ülke Türkiye → Alıcı pazar Özbekistan” yön çifti, dil, sıradaki etkinlik ve kullanıcı; ayrı bayrak satırı ve yön şeridi kaldırıldı. Alt satırda süreç adımları kutusuz, ok işaretsiz sekmeler (bulunulan adım renkli alt çizgi, tamamlananlar renkli ikon); Plan 2027, Destek araçları, Ajanlar ve Tüm menü sağda sade bağlantılar. Müşavirlik ekibi: Ticaret Müşaviri Suavi, Ticaret Müşavir Yardımcısı Arkın.'],
+ ['v35','14.11.2026','Sade üst menü: üç katlı üst bölüm iki ince satıra indi. En üstte logo, “İhracatçı ülke Türkiye → Alıcı pazar Özbekistan” yön çifti, dil, sıradaki etkinlik ve kullanıcı; ayrı bayrak satırı ve yön şeridi kaldırıldı. Alt satırda süreç adımları kutusuz, ok işaretsiz sekmeler (bulunulan adım renkli alt çizgi, tamamlananlar renkli ikon); Plan 2027, Destek araçları, Ajanlar ve Tüm menü sağda sade bağlantılar. Müşavirlik ekibi: Ticaret Müşaviri Suavi, Ticaret Müşaviri Arkın.'],
  ['v34','14.11.2026','B2B kiosk (Etkinlik adımında ayrı modül): B2B günü uçtan uca buradan izlenir. Kiosk ekranları TR/RU/UZ ve dokunmatik: giriş (yaka kartı QR, masa ve kişisel ajanda), salon ekranı (tur, saat, geri sayım, masalar), çıkış değerlendirmesi (alıcı Türk firmayı 5 soruda puanlar, devam isteği ve olası sipariş; Türk firma alıcının ciddiyetini puanlar; 30 sn işlem yoksa başa döner). Canlı takip: kayıt → giriş → görüşmede → tamamlanan → değerlendirilen → takip istenen, salon durumu, canlı akış, 4 cihaz. Firma performansı: skor formülü, sıralama, rozet, zayıf boyuta göre gelişim önerisi (Pazar, Finans, Akademi), alıcı ciddiyeti, devam yanıtlarını takibe aktarma. Akış ve şema: 8 adımlı akış, 9 tabloluk veri şeması, kiosk API\'si, tek parça kurulum. Tek parça kiosk modu: #kiosk adresi platform arayüzü olmadan tam ekran açılır.'],
  ['v33','14.11.2026','B2B tur planı (Etkinlik adımında): iki taraftan gelen firmalar herkes herkesle görüşür (round-robin). Türk firmalar masada sabit, Özbek alıcılar her seansta bir masa ilerler; her çift tam bir kez buluşur. 10 × 10 = 100 görüşme, 10 tur, 15 dk seans, her 4 turda 15 dk ara (10:00–13:00). Seans süresi, başlangıç, ara, tam tur / seçici tur (eşik altı serbest görüşme), güçlü turlar önce sıralaması. Masa planı, alıcı ajandası ve salon ekranı (zil ile tur ilerler); hücrede eşleşme skoru ve gerekçe. Katılımcı seçimi ve evrenden en uygun 10 alıcıyı getirme, ajanda gönderimi, planı etkinliğe aktarma.'],
  ['v32','14.11.2026','Otomatik öneri (Eşleştir adımında): Türk firması kaydedildiği anda eşleştirme motoru Özbekistan firma evreninin tamamını tarar (evren → ürün/zincir uyumu → aktif ve risksiz → skor ≥ 45 → 10 masa). Önerilen 10 alıcı, uyandırılabilecek pasif firmalar, önerilen organizasyon (uygun etkinlik, tam tur B2B formatı, aynı alıcılara uyan 9 Türk firması, mekan, organizatör, tercüman, saha gezisi) ve sorumlusu belli 7 adımlık sonraki işler listesi. Öneriyi onayla: davetler gider, tur planı hazırlanır.'],
  ['v31','14.11.2026','Özbekistan firma evreni (Firma adımında yeni sekme): ülke ölçeğinden doğrulanmış alıcıya katmanlar (kayıtlı tüzel kişi, faal, ithalat yapan, hedef sektörde ithalatçı, platformda kart, doğrulanmış alıcı; ülke rakamları örnek değer). 3.210 firma kartı (kurgusal örnek) beş eksende sınıflanır: faaliyet (aktif, yeni kurulan, pasif / uyuyan, riskli, tasfiye / kapalı), ithalat (Türkiye\'den alıyor, rakip ülkeden alıyor, ithalat yok), ölçek, ilişki ve A–D potansiyel segmenti. Faaliyet × ölçek matrisi, bölge ve sektör çubukları, süzgeçli ve sayfalı liste, firma ayrıntısı (en uygun Türk firmaları), tek tıkla alıcı kaydına alma ve A segmentine toplu RU/UZ davet. Sınıflandırma kuralları ve veri kaynakları.'],
- ['v30','14.11.2026','Kullanıcılar: üst sağdaki "Panele gir" düğmesi kullanıcı menüsüne dönüştü. Menüde kim olarak baktığınızı seçersiniz (Müşavir Suavi, Müşavir Yardımcısı Arkın, İhracatçı firma, Özbek alıcı; Özbek kurum ortak modelde); ekran o kullanıcının gözünden açılır. Yeni Kullanıcılar sayfası: müşavirlik ekibi, firmalar ve alıcılar, bekleyen davetler, davet formu (rol ve dil) ve rol–yetki matrisi.'],
+ ['v30','14.11.2026','Kullanıcılar: üst sağdaki "Panele gir" düğmesi kullanıcı menüsüne dönüştü. Menüde kim olarak baktığınızı seçersiniz (Müşavir Suavi, Ticaret Müşaviri Arkın, İhracatçı firma, Özbek alıcı; Özbek kurum ortak modelde); ekran o kullanıcının gözünden açılır. Yeni Kullanıcılar sayfası: müşavirlik ekibi, firmalar ve alıcılar, bekleyen davetler, davet formu (rol ve dil) ve rol–yetki matrisi.'],
  ['v29','14.11.2026','Hedefler ve yıllık plan (üst şeritte Plan 2027): 1) Anlaşmalar: TR–UZ anlaşma ve ortak kararlar tek yerde (TTA ve 29.10.2026 tadil protokolü, gümrük ön bilgi protokolü, İş ve Yatırım Konseyi, YDSK 2024 ve 2026, Kapsamlı Stratejik Ortaklık, KEK); her belgede durum, kaynak işareti (doğrulandı / doğrulanacak / örnek), taahhüt → hedef bağı ve yeni belge ekleme. 2) Hedefler: anlaşmalardan çıkan 8 hedef (ticaret hacmi 5 → 10 mrd $, ihracat, TTA ürünleri, müteahhitlik, yatırım, kalite, lojistik, müşavirlik katkısı), 2025 / 2026 tahmin / 2027 hedef, hacim grafiği, hedef ağacı. 3) 2027 planı: tema, onay akışı (taslak → müşavir → Bakanlık), çeyrek çeyrek 14 faaliyet, her biri hedefe ve anlaşmaya bağlı, etkinliğe dönüştürme, faaliyeti olmayan hedef uyarısı ve boşluk önerisi. 4) Yıllık temalar: 2026–2030 tema yol haritası, yılda en çok 4 odak sektör, gerekçe; odak bandı Genel bakış, Eşleştir ve Etkinlik sayfalarında.'],
  ['v28','14.11.2026','Modül ajanları: 16 modülün (8 süreç adımı, 8 destek aracı) her birinde arka planda çalışan bir yapay zekâ ajanı. Ajan merkezi: ajan kartları, her ajanın 5N1K\'sı (Ne, Neden, Kim, Nerede, Ne zaman, Nasıl), görev listesi, son işleri ve onay bekleyen önerileri (Onayla / Reddet); tüm ajanlar için 5N1K tablosu ve görev listesi. Her adım sayfasında ajan şeridi. Ajanlar firmaya ya da kuruma giden hiçbir işlemi insan onayı olmadan yapmaz.'],
  ['v27','14.11.2026','Alım heyeti planlama (Etkinlik adımında): müşavirlik alım potansiyeli yüksek Özbek firmaları bulur (ithalat hacmi, ödeme, ölçek, Türkiye\'de tedarikçi sayısı), eşleşmelerine göre ev sahibi Türk üreticileri seçer, şehir şehir rota ve gün gün program, bütçe ve Bakanlık desteği, davet ve vize hazırlığı; tek tıkla etkinliklere eklenir.'],
@@ -5008,7 +5083,7 @@ Object.assign(A,{
  {r:'m-plan',m:'Plan',n:'Plan ajanı',c:'#b8891a',i:'hedef',ne:'TR–UZ anlaşmalarını ve ortak kararları izler; hedefleri, yıllık planı ve odak sektörleri güncel tutar.',neden:'Takvimdeki her etkinliğin bir hedefe hizmet etmesi ve plana sapma olmaması için.',kim:'Müşavir; plan ve hedef değişikliği müşavir onayıyla, plan Bakanlık onayıyla kesinleşir.',nerede:'Anlaşma metinleri, KEK ve YDSK kararları, Bakanlık duyuruları, geçen yılın etki verisi.',nezaman:'Haftalık; yeni anlaşma ya da ortak karar yayımlanınca anında.',nasil:'Yeni taahhütleri bulup hedefe bağlar, hedef–etkinlik boşluklarını tespit eder, yıl sonu gerçekleşmeye göre sonraki yılın temasını önerir.',
   g:['Yeni anlaşma ve ortak kararları tara','Taahhütleri hedeflere bağla','Etkinliği olmayan hedefleri işaretle','Plan sapmalarını çeyreklik olarak raporla','2028 teması için öneri hazırla'],
   o:['Hedef eklemek ya da değiştirmek','Planı Bakanlığa sunmak'],f:[['TTA tadil protokolü hedeflere bağlandı','Pzt 09:10'],['“Lojistik” hedefinin etkinliği yok uyarısı','Pzt 09:12']],q:['Lojistik hedefi için Q4 Orta Koridor buluşmasını plana ekle','Kalite hedefini 4 → 3 sektöre indir (gerçekleşmeye göre)']},
- {r:'m-takvim',m:'Takvim',n:'Takvim ajanı',c:'#0d78cf',i:'cal',ne:'Bütün etkinlikleri (Bakanlık destekli, desteksiz, bireysel fuar katılımı) tek takvimde toplar; çakışma ve boşlukları bulur.',neden:'Müşavirliğin bütün işleri takvime göre yürür; eksik ya da çakışan etkinlik ölçümü ve raporu bozar.',kim:'Müşavir yardımcısı kullanır; takvime ekleme ve çıkarma müşavir onayıyla.',nerede:'Plan 2027, onaylı başvurular, Özbek fuar takvimleri, Bakanlık destek kararları, organizasyon firması bildirimleri.',nezaman:'Her sabah 07:00; yeni başvuru ya da fuar duyurusu gelince.',nasil:'Fuar sitelerini ve destek kararlarını tarar, etkinliği türüne ve destek durumuna göre sınıflar, aynı şehirde 14 gün ve aynı sektörde 45 gün içindeki çakışmaları işaretler.',
+ {r:'m-takvim',m:'Takvim',n:'Takvim ajanı',c:'#0d78cf',i:'cal',ne:'Bütün etkinlikleri (Bakanlık destekli, desteksiz, bireysel fuar katılımı) tek takvimde toplar; çakışma ve boşlukları bulur.',neden:'Müşavirliğin bütün işleri takvime göre yürür; eksik ya da çakışan etkinlik ölçümü ve raporu bozar.',kim:'Ticaret müşavirleri kullanır; takvime ekleme ve çıkarma müşavir onayıyla.',nerede:'Plan 2027, onaylı başvurular, Özbek fuar takvimleri, Bakanlık destek kararları, organizasyon firması bildirimleri.',nezaman:'Her sabah 07:00; yeni başvuru ya da fuar duyurusu gelince.',nasil:'Fuar sitelerini ve destek kararlarını tarar, etkinliği türüne ve destek durumuna göre sınıflar, aynı şehirde 14 gün ve aynı sektörde 45 gün içindeki çakışmaları işaretler.',
   g:['Özbek fuar takvimlerinden yeni fuarları bul','Bireysel fuara katılan Türk firmalarını tespit et','Bakanlık destek kararlarını etkinliklere işle','Çakışan tarihleri uyar','Haftalık takvim özetini ekibe gönder'],
   o:['Takvime etkinlik eklemek ya da çıkarmak'],f:[['UzBuild 2027\'de 14 Türk firması tespit edildi','07:02'],['Havlu heyeti başvurusu tekstil heyetiyle çakışıyor','07:04']],q:['UzMedExpo 2027\'yi bireysel fuar katılımı olarak ekle','Mayıs ayında aynı hafta iki etkinlik: İş Forumu ile mobilya alım heyeti']},
  {r:'m-basvuru',m:'Başvuru',n:'Başvuru ajanı',c:'#8a6fd6',i:'doc',ne:'Kurumların heyet başvurularını inceler; takvim, pazar araştırması ve yıllık planla karşılaştırıp görüş taslağı yazar.',neden:'Görüşlerin tutarlı, hızlı ve veriye dayalı olması; Bakanlığa zamanında iletilmesi için.',kim:'Müşavir görüşü onaylar; ajan yalnızca taslak ve öneri hazırlar.',nerede:'Başvuru formu, etkinlik takvimi, onaylı pazar araştırmaları, kurum karnesi.',nezaman:'Başvuru gelince anında; görüş süresi dolmadan 3 gün önce hatırlatma.',nasil:'Çakışma kontrolü, araştırma skoru, odak sektör uyumu ve kurumun geçmiş performansıyla Uygun / Şartlı / Uygun değil önerisi ve gerekçeli taslak.',
@@ -5017,7 +5092,7 @@ Object.assign(A,{
  {r:'m-arastirma',m:'Pazar',n:'Pazar araştırma ajanı',c:'#139a83',i:'search',ne:'Sektör ve ürün bazında pazar araştırması yapar: ithalat, Türkiye payı, rakipler, büyüme, mevzuat, fırsat ürünleri.',neden:'Başvuru görüşleri, yıllık plan ve raporlar araştırmaya dayanmalı.',kim:'Müşavir araştırmayı onaylar; onaysız araştırma görüşte kullanılmaz.',nerede:'ITC Trade Map, Özbek istatistik kurumu, gümrük tarifeleri, sektör raporları, saha notları.',nezaman:'Aylık güncelleme; yeni başvuru ya da müşavir sorusu gelince.',nasil:'Veri toplama, skor hesaplama (ithalat büyüklüğü, büyüme, Türkiye payı, rakip yoğunluğu, mevzuat engeli), bulguları ve fırsat ürünlerini yazma.',
   g:['Onaylı araştırmaları aylık güncelle','Başvurusu gelen sektörde araştırma aç','Türkiye payı düşen ürünleri uyar','Sağlık ürünleri araştırmasını tamamla','Araştırmaları rapora özet olarak gönder'],
   o:['Araştırmayı onaylamak'],f:[['Mobilya araştırması incelemeye sunuldu','13 Kas'],['Kozmetik araştırması incelemeye sunuldu','14 Kas']],q:['Mobilya araştırmasını onayla (skor 61)','Gıda araştırmasına helal belge bölümü ekle']},
- {r:'m-kayit',m:'Kayıt',n:'Kayıt ajanı',c:'#2f9e6e',i:'list',ne:'Her etkinliğin dosyasını tamamlar: organizasyon firmasından, kiosktan, fuar düzenleyicisinden ve firmalardan gelen veriyi toplar, doğrular.',neden:'Müşavirlik etkinliği düzenlemese de ölçmek ve raporlamak zorunda; eksik veri etki hesabını bozar.',kim:'Müşavir yardımcısı; veri düzeltmesi onayla.',nerede:'Organizasyon firması yüklemeleri, B2B kiosk, fuar katılımcı listeleri, destek ve hibe kararları, firma anketleri.',nezaman:'Etkinlikten 7 gün önce, etkinlik günü canlı, etkinlikten 3 ve 30 gün sonra.',nasil:'Eksik veri listesi, organizasyon firmasına otomatik hatırlatma, kiosk verisini görüşmelerle birleştirme, mükerrer ve tutarsız kayıt tespiti.',
+ {r:'m-kayit',m:'Kayıt',n:'Kayıt ajanı',c:'#2f9e6e',i:'list',ne:'Her etkinliğin dosyasını tamamlar: organizasyon firmasından, kiosktan, fuar düzenleyicisinden ve firmalardan gelen veriyi toplar, doğrular.',neden:'Müşavirlik etkinliği düzenlemese de ölçmek ve raporlamak zorunda; eksik veri etki hesabını bozar.',kim:'Ticaret müşavirleri; veri düzeltmesi onayla.',nerede:'Organizasyon firması yüklemeleri, B2B kiosk, fuar katılımcı listeleri, destek ve hibe kararları, firma anketleri.',nezaman:'Etkinlikten 7 gün önce, etkinlik günü canlı, etkinlikten 3 ve 30 gün sonra.',nasil:'Eksik veri listesi, organizasyon firmasına otomatik hatırlatma, kiosk verisini görüşmelerle birleştirme, mükerrer ve tutarsız kayıt tespiti.',
   g:['Eksik katılımcı listelerini organizasyon firmasından iste','Kiosk değerlendirmelerini görüşmelerle birleştir','Bireysel fuar katılımcılarına anket gönder','Destek / hibe kararlarını etkinliğe bağla','Etkinlik dosyası tamamlanınca Takip\'e aktar'],
   o:['Organizasyon firmasına resmi yazı göndermek','Veriyi düzeltmek'],f:[['Tekstil heyeti kiosk verisi: 38 değerlendirme','Bugün 11:34'],['UzBuild katılımcı listesi alındı','Dün']],q:['Anatolia Events\'ten makine heyeti katılımcı listesini iste','Textile Expo bireysel katılımcılarına fuar sonrası anket']},
  {r:'m-takip',m:'Takip',n:'Takip ajanı',c:'#e0952b',i:'list',ne:'Organizasyonlu ve bireysel katılımlarda firmaların 3, 6 ve 12. ay sonuçlarını toplar; gerçekleşen ihracatı kayda alır.',neden:'Heyetin gerçek etkisi aylar sonra ortaya çıkar; takip unutulursa veri kaybolur.',kim:'Uzman; firma beyanını uzman doğrular.',nerede:'Firma formları, e-posta, gümrük verisi (izinli), sözleşme belgeleri.',nezaman:'3, 6, 12. ayda otomatik; geciken takipte haftalık.',nasil:'Kısa form gönderimi, yanıt toplama, tutarı para birimine çevirme, katkı (evet/kısmen/hayır) sınıflaması.',
@@ -5260,7 +5335,7 @@ const band=()=>{if(!S.plFocus)return '';const Y=Y27();return `<div class="pl-ban
 const secTitle=(t,sub='',right='')=>`<div class="panel-h"><div><h2>${t}</h2>${sub?`<p class="muted" style="margin:2px 0 0;font-size:.82rem">${sub}</p>`:''}</div>${right}</div>`;
 const PERS=[
  {k:'mus',role:'m',sub:'mus',av:'SU',n:'Suavi',r:'Ticaret Müşaviri',d:'Onaylar; plan ve raporları kesinleştirir',c:'#1f6fc5'},
- {k:'uzm',role:'m',sub:'uzm',av:'AR',n:'Arkın',r:'Ticaret Müşavir Yardımcısı',d:'Veri girişi, eşleştirme, etkinlik operasyonu',c:'#139a83'},
+ {k:'uzm',role:'m',sub:'uzm',av:'AR',n:'Arkın',r:'Ticaret Müşaviri',d:'Veri girişi, eşleştirme, etkinlik operasyonu',c:'#139a83'},
  {k:'f',role:'f',av:'MK',n:'Mert Kaya',r:'İhracatçı firma',d:'Anadolu Örme · başvuru, görüşme, takip',c:'#d0643c'},
  {k:'a',role:'a',av:'NY',n:'Nodira Yusupova',r:'Özbek alıcı',d:'Toshkent Savdo Uyi · RU/UZ, hesap gerekmez',c:'#7a4fc4'},
  {k:'p',role:'p',av:'AU',n:'Aziz Umarov',r:'Özbek kurum',d:'Bakanlıkla ortak modelde açılır',c:'#8a6d3b',ortak:1}
@@ -5269,7 +5344,7 @@ const cur=()=>S.role==='m'?PERS.find(p=>p.sub===(S.sub||'mus'))||PERS[0]:PERS.fi
 const av=(p,sz)=>`<span class="ku-av" style="--uc:${p.c};${sz?`width:${sz}px;height:${sz}px;font-size:${sz*.38}px`:''}">${p.av}</span>`;
 const TEAM=[
  {n:'Suavi',r:'Ticaret Müşaviri',y:'Yönetici',e:'suavi@[kurum]',l:'Bugün 09:12',st:'aktif'},
- {n:'Arkın',r:'Ticaret Müşavir Yardımcısı',y:'Operasyon',e:'arkin@[kurum]',l:'Bugün 10:40',st:'aktif'},
+ {n:'Arkın',r:'Ticaret Müşaviri',y:'Operasyon',e:'arkin@[kurum]',l:'Bugün 10:40',st:'aktif'},
  {n:'Zeynep Arslan',r:'Uzman',y:'Operasyon',e:'z.arslan@[kurum]',l:'Dün 17:05',st:'aktif'},
  {n:'Dilshod Tursunov',r:'Yerel uzman · UZ/RU',y:'Operasyon (alıcı tarafı)',e:'d.tursunov@[kurum]',l:'Bugün 08:55',st:'aktif'}
 ];
@@ -5283,7 +5358,7 @@ const btn=()=>{const c=cur();return `<div class="ku-wrap"><button class="ku-btn 
 V['m-kullanici']=()=>{const rc=['Müşavir','Uzman','İhracatçı','Özbek alıcı'];
  const inv=S.kuInv?`<section class="panel" style="margin-top:16px">${secTitle('Kullanıcı davet et','Davet e-postayla gider; Özbek alıcılar hesap açmadan kişisel bağlantıyla girer')}<div class="grid2"><div class="field"><label for="ku-n">Ad soyad</label><input id="ku-n" placeholder="ör. Zeynep Arslan"></div><div class="field"><label for="ku-e">E-posta</label><input id="ku-e" placeholder="ad@kurum"></div><div class="field"><label for="ku-r">Rol</label><select id="ku-r">${['Uzman','Ticaret Müşaviri','İhracatçı firma','Özbek alıcı','Özbek kurum (ortak model)'].map(x=>`<option>${x}</option>`).join('')}</select></div><div class="field"><label for="ku-l">Dil</label><select id="ku-l"><option>TR</option><option>RU</option><option>UZ</option></select></div></div><div class="btns" style="margin-top:12px"><button class="btn pri" data-act="ku-send">${ic('gonder')} Daveti gönder</button><button class="btn ghost" data-act="ku-inv">Vazgeç</button></div></section>`:'';
  return head('Kullanıcılar','Müşavirlik ekibi, ihracatçı firmalar ve Özbek alıcılar: kim neyi görür, kim neyi onaylar.',`<button class="btn pri" data-act="ku-inv">${ic('plus')} Davet et</button>`)+
- `<div class="kpis"><div class="kpi"><div class="kpi-h"><span class="eyebrow">Müşavirlik ekibi</span><span class="kic">${ic('musavir')}</span></div><div class="v">${TEAM.length}</div><div class="s">1 müşavir, ${TEAM.length-1} uzman</div></div><div class="kpi"><div class="kpi-h"><span class="eyebrow">İhracatçı firma</span><span class="kic">${ic('ihracatci')}</span></div><div class="v">${FIRMS.length}</div><div class="s">firma hesabı</div></div><div class="kpi"><div class="kpi-h"><span class="eyebrow">Özbek alıcı</span><span class="kic">${ic('alici')}</span></div><div class="v">${BUYERS.length}</div><div class="s">kişisel bağlantıyla, hesapsız</div></div><div class="kpi"><div class="kpi-h"><span class="eyebrow">Bekleyen davet</span><span class="kic">${ic('eposta')}</span></div><div class="v">${S.kuPend.length}</div><div class="s">yanıt bekleniyor</div></div></div>
+ `<div class="kpis"><div class="kpi"><div class="kpi-h"><span class="eyebrow">Müşavirlik ekibi</span><span class="kic">${ic('musavir')}</span></div><div class="v">${TEAM.length}</div><div class="s">2 müşavir, ${TEAM.length-2} uzman</div></div><div class="kpi"><div class="kpi-h"><span class="eyebrow">İhracatçı firma</span><span class="kic">${ic('ihracatci')}</span></div><div class="v">${FIRMS.length}</div><div class="s">firma hesabı</div></div><div class="kpi"><div class="kpi-h"><span class="eyebrow">Özbek alıcı</span><span class="kic">${ic('alici')}</span></div><div class="v">${BUYERS.length}</div><div class="s">kişisel bağlantıyla, hesapsız</div></div><div class="kpi"><div class="kpi-h"><span class="eyebrow">Bekleyen davet</span><span class="kic">${ic('eposta')}</span></div><div class="v">${S.kuPend.length}</div><div class="s">yanıt bekleniyor</div></div></div>
  ${inv}
  <div class="grid2" style="margin-top:16px;align-items:start"><section class="panel">${secTitle('Müşavirlik ekibi','iç kullanıcılar')}<div class="list">${TEAM.map(t=>`<div class="li"><span class="ku-av" style="--uc:${t.r.startsWith('Ticaret')?'#1f6fc5':'#139a83'}">${t.n.split(' ').map(x=>x[0]).join('')}</span><span class="grow"><b style="font-size:.88rem">${esc(t.n)}</b><small class="muted" style="display:block">${esc(t.r)} · ${esc(t.y)} · son giriş ${esc(t.l)}</small></span>${pill('Aktif','ok')}</div>`).join('')}</div></section>
  <section class="panel">${secTitle('Dış kullanıcılar','firmalar ve alıcılar',`<button class="btn sm" data-go="m-tr">Firmalar</button>`)}<div class="list">${FIRMS.slice(0,3).map(x=>`<div class="li"><span class="ku-av" style="--uc:#d0643c">${esc(x.sn.slice(0,2).toUpperCase())}</span><span class="grow"><b style="font-size:.88rem">${esc(x.sn)}</b><small class="muted" style="display:block">İhracatçı firma · ${esc(x.c)}</small></span>${pill('Hesap','info')}</div>`).join('')}${BUYERS.slice(0,2).map(x=>`<div class="li"><span class="ku-av" style="--uc:#7a4fc4">${esc(x.sn.slice(0,2).toUpperCase())}</span><span class="grow"><b style="font-size:.88rem">${esc(x.sn)}</b><small class="muted" style="display:block">Özbek alıcı · ${esc(x.c)} · ${esc(x.cp||'')}</small></span>${pill('Bağlantı','acc')}</div>`).join('')}${S.kuPend.map(x=>`<div class="li"><span class="ku-av" style="--uc:#9aa7b8">${ic('eposta')}</span><span class="grow"><b style="font-size:.88rem">${esc(x.n)}</b><small class="muted" style="display:block">${esc(x.r)} · davet ${esc(x.at)}</small></span>${pill('Davet bekliyor','warn')}</div>`).join('')}</div></section></div>
@@ -5876,9 +5951,9 @@ var UZEV=(()=>{
  const R={
   mus:{n:'Müşavirlik',c:'#1f6fc5',i:'shield',who:'T.C. Taşkent Ticaret Müşavirliği',
    d:'Takvimi kurar, başvurulara görüş verir, pazarı araştırır, faaliyetleri kayda alır, ölçer ve Bakanlığa raporlar.',
-   kim:'Ticaret Müşaviri Suavi, Ticaret Müşavir Yardımcısı Arkın',gir:'Kurumsal e-posta, iki adımlı doğrulama',
-   users:[['mus','SU','Suavi','Ticaret Müşaviri'],['uzm','AR','Arkın','Ticaret Müşavir Yardımcısı']],
-   menu:[['m-plan','Plan','flag','Hedefler ve Plan 2027'],['m-takvim','Takvim','cal','Etkinlik takvimi'],['m-basvuru','Başvuru','doc','Başvurulara görüş, hizmet seçimi denetimi'],['m-arastirma','Pazar','globe','Sektör araştırması (ajanlarla)'],['m-kayit','Kayıt','upload','Organizasyon firması ve firma verisi'],['m-takip','Takip','cycle','3/6/12 ay sonuçlar'],['m-etki','Etki','chart','Destek karşılığı ihracat'],['m-rapor','Rapor','dl','Bakanlığa rapor'],['m-rehber','Rehber','grid','Kullanım rehberi']]},
+   kim:'Ticaret Müşaviri Suavi, Ticaret Müşaviri Arkın',gir:'Kurumsal e-posta, iki adımlı doğrulama',
+   users:[['mus','SU','Suavi','Ticaret Müşaviri'],['uzm','AR','Arkın','Ticaret Müşaviri']],
+   menu:[['m-plan','Plan','flag','Hedefler ve Plan 2027'],['m-takvim','Takvim','cal','Etkinlik takvimi'],['m-basvuru','Başvuru','doc','Başvurulara görüş, hizmet seçimi denetimi'],['m-arastirma','Pazar','globe','Sektör araştırması (ajanlarla)'],['m-kayit','Kayıt','upload','Organizasyon firması ve firma verisi'],['m-takip','Takip','cycle','3/6/12 ay sonuçlar'],['m-etki','Etki','chart','Destek karşılığı ihracat'],['m-rapor','Rapor','dl','Bakanlığa rapor'],['m-sim','Simülasyon','flask','Örnek verilerle deneme alanı'],['m-rehber','Rehber','grid','Kullanım rehberi']]},
   org:{n:'İşbirliği kuruluşu',c:'#d0643c',i:'building',who:'Kayseri Ticaret Odası',
    d:'Bakanlık destekli heyeti düzenleyen ve sorumluluğunu taşıyan kurum. Başvurur, üyelerine katılım çağrısı yapar, organizasyon firmasını platformdan gelen teklifler arasından seçer, programı onaylar, kapanış raporunu gönderir.',
    kim:'İhracatçı birlikleri, ticaret ve sanayi odaları, dernekler, iş konseyleri',gir:'Kurum hesabı, müşavirlik onayıyla açılır',
@@ -5889,7 +5964,7 @@ var UZEV=(()=>{
          ['o-hizmet','Organizasyon teklifleri','money','Platformdan gelen teklifleri yan yana görüp seçme','Organizasyon firmalarının teklifleri','Seçim ve gerekçe'],
          ['o-program','Program onayı','cal','Organizasyon firmasının hazırladığı eşleştirme ve programı onaylama','Organizasyon firmasının planı','Onaylı program'],
          ['o-sonuc','Kapanış raporu','upload','Etkinlikten sonra 15 gün içinde müşavirliğe kapanış','Sonuç raporu, kiosk verisi','Kapanış raporu'],
-         ['o-rapor','Raporlarım','dl','Müşavirliğin etkinlik raporları','Müşavirlik raporu','—'],['o-rehber','Kullanım rehberi','grid','İşbirliği kuruluşu ekranlarının videolu anlatımı','—','—']]},
+         ['o-rapor','Raporlarım','dl','Müşavirliğin etkinlik raporları','Müşavirlik raporu','—'],['o-sim','Simülasyon','grid','Örnek verilerle serbest deneme alanı','—','—'],['o-rehber','Kullanım rehberi','grid','İşbirliği kuruluşu ekranlarının videolu anlatımı','—','—']]},
   hiz:{n:'Organizasyon firması',c:'#2b8fb8',i:'settings',who:'İpek Yolu Organizasyon MChJ · Pro paket',
    d:'Platformun paketli kullanıcısı. Açık etkinliklere platformdan teklif verir, seçilince Özbek alıcıları davet eder, eşleştirme ve programı yapar, görüşme sonuçlarını girer, takibi izler. Firma evreni ve eşleştirme pakete göre açılır; B2B kiosk ek ürün olarak satın alınır.',
    kim:'Müşavirlikçe tanımlanmış organizasyon ve danışmanlık firmaları',gir:'Firma hesabı, tanım ve paket aboneliğiyle',
@@ -5907,7 +5982,7 @@ var UZEV=(()=>{
          ['h-takip','Takip','cycle','3 · 6 · 12 ay takip durumu ve hatırlatma','Sonlanan etkinlik','Hatırlatma',0],
          ['h-raporlar','Raporlarım','dl','Müşavirliğin etkinlik raporları','Müşavirlik raporu','—',0],
          ['h-ajan','Firma ajanı','search','Tek ajan: firma kartları, alıcı adayları ve teklif taslağı','Firma evreni','Alıcı adayları',0],
-         ['h-paket','Paketim','settings','Abonelik paketi ve modüller','—','Açık modüller',0],['h-rehber','Kullanım rehberi','grid','Organizasyon firması ekranlarının videolu anlatımı','—','—']]},
+         ['h-paket','Paketim','settings','Abonelik paketi ve modüller','—','Açık modüller',0],['h-sim','Simülasyon','grid','Örnek verilerle serbest deneme alanı','—','—'],['h-rehber','Kullanım rehberi','grid','Organizasyon firması ekranlarının videolu anlatımı','—','—']]},
   fir:{n:'Katılımcı firma',c:'#139a83',i:'user',who:'Erciyes Yapı Kimya A.Ş. · Kayseri',
    d:'Yalnızca Bakanlık desteği alan firmalar girer: destekli heyete katılan ya da fuara hibe veya destekle tek başına gelen firma. Görüşmesini görür, sonucunu ve destek belgesini bildirir.',
    kim:'Destek dosyası olan Türk ihracatçı',gir:'Destek dosya numarası ve vergi no ile, davetle',
@@ -5918,7 +5993,7 @@ var UZEV=(()=>{
          ['df-belge','Destek takibi','doc','Destek dosyasının durumu','Katılım','Tamamlanan dosya'],
          ['df-ddenetim','Destek denetimi','shield','Müşavirlik tespitinin durumu','Destek talebi','Tespit durumu'],
          ['df-talep','Müşavire sor','users','Müşavirliğe soru ve cevaplar','Sorunuz','Müşavirlik cevabı'],
-         ['df-pazar','Pazar bilgisi','globe','Müşavirliğin sektör notları','Müşavirlik araştırması','Sonraki adım'],['df-rehber','Kullanım rehberi','grid','Katılımcı firma ekranlarının videolu anlatımı','—','—']]},
+         ['df-pazar','Pazar bilgisi','globe','Müşavirliğin sektör notları','Müşavirlik araştırması','Sonraki adım'],['df-sim','Simülasyon','grid','Örnek verilerle serbest deneme alanı','—','—'],['df-rehber','Kullanım rehberi','grid','Katılımcı firma ekranlarının videolu anlatımı','—','—']]},
   bak:{n:'Bakanlık',c:'#7a4fc4',i:'chart',who:'T.C. Ticaret Bakanlığı · İhracat Genel Müdürlüğü',
    d:'Salt okunur. Destek kararlarının sonucunu, müşavirlik görüşlerini, etkiyi ve raporları izler; veri girmez.',
    kim:'Destek programlarından sorumlu daire',gir:'Bakanlık kurumsal hesabı, salt okunur',
@@ -5928,7 +6003,7 @@ var UZEV=(()=>{
          ['b-gorus','Görüşler','shield','Başvurulara müşavirlik görüşü','Başvurular','Karar desteği'],
          ['b-etki','Etki','money','Destek başına ihracat','Sonuç bildirimleri','Etki ölçüsü'],
          ['b-rapor','Raporlar','dl','Müşavirlikten gelen raporlar','Etki analizi','Arşiv'],
-         ['b-ddenetim','Destek denetimleri','shield','Müşavirlik tespit sonuçları ve raporları','Müşavirlik tespiti','Ödeme kararına girdi'],['b-rehber','Kullanım rehberi','grid','Bakanlık ekranlarının videolu anlatımı','—','—']]}
+         ['b-ddenetim','Destek denetimleri','shield','Müşavirlik tespit sonuçları ve raporları','Müşavirlik tespiti','Ödeme kararına girdi'],['b-sim','Simülasyon','grid','Örnek verilerle serbest deneme alanı','—','—'],['b-rehber','Kullanım rehberi','grid','Bakanlık ekranlarının videolu anlatımı','—','—']]}
  };
  const RT={};['org','hiz','fir','bak'].forEach(k=>R[k].menu.forEach((m,i)=>RT[m[0]]={k,i}));
  Object.assign(S,{urol:null,oNew:false,oBas:[],dfSent:false,dfS:{},rpView:'akis'});
@@ -6444,7 +6519,7 @@ const pgWorld=()=>{const live=CC.filter(x=>x[4]).length,nxt=k=>WEV.filter(e=>e.c
 
 /* v50 · Tek giriş akışı: sitedeki giriş penceresi ve üst sağdaki kullanıcı menüsü aynı hiyerarşik listeyi kullanır (eski kişi listesi kaldırıldı) */
 (()=>{
- const T=[['g','Kamu'],[0,'bak','','Ticaret Bakanlığı','Tüm müşavirlikleri izler · salt okunur','shield'],[1,'mus','mus','Suavi','Ticaret Müşaviri · müşavirliği yönetir, onaylar','musavir'],[2,'mus','uzm','Arkın','Ticaret Müşavir Yardımcısı · kayıt, takip, etki','user'],
+ const T=[['g','Kamu'],[0,'bak','','Ticaret Bakanlığı','Tüm müşavirlikleri izler · salt okunur','shield'],[1,'mus','mus','Suavi','Ticaret Müşaviri · müşavirliği yönetir, onaylar','musavir'],[2,'mus','uzm','Arkın','Ticaret Müşaviri · kayıt, takip, etki','user'],
   ['g','Etkinlik tarafı'],[0,'org','','İşbirliği kuruluşu','Birlik, oda, dernek · heyete başvurur','kurum'],[1,'hiz','','Organizasyon firması','Program, görüşme sonuçları, kiosk','organizator'],[1,'fir','','Katılımcı firma','Bakanlık desteğiyle katılan ihracatçı','ihracatci']];
  const on=(k,s)=>{if(S.route==='site')return false;const u=S.urol||'mus';return u===k&&(k!=='mus'||(S.sub||'mus')===s);};
  const rows=()=>T.map(r=>r[0]==='g'?`<span class="km-g">${r[1]}</span>`:`<button class="km-r l${r[0]} ${on(r[1],r[2])?'on':''}" role="menuitem" data-act="km-as" data-v="${r[1]}" data-s="${r[2]}"><span class="km-i">${ic(r[5])}</span><span class="km-n"><b>${r[3]}</b><small>${r[4]}</small></span>${on(r[1],r[2])?ic('check'):''}</button>`).join('');
@@ -6457,7 +6532,7 @@ const pgWorld=()=>{const live=CC.filter(x=>x[4]).length,nxt=k=>WEV.filter(e=>e.c
 /* v51 · Gerçek giriş: event360.ai kendi giriş sayfası; e-posta + tek kullanımlık kod, rol davetten otomatik gelir; rol seçtirilmez */
 (()=>{
  const AC=[['suavi@taskent.ticaret.gov.tr','mus','mus','Suavi','Ticaret Müşaviri · Taşkent Ticaret Müşavirliği'],
-  ['arkin@taskent.ticaret.gov.tr','mus','uzm','Arkın','Ticaret Müşavir Yardımcısı · Taşkent Ticaret Müşavirliği'],
+  ['arkin@taskent.ticaret.gov.tr','mus','uzm','Arkın','Ticaret Müşaviri · Taşkent Ticaret Müşavirliği'],
   ['izleme@ticaret.gov.tr','bak','','Bakanlık izleme','T.C. Ticaret Bakanlığı · salt okunur'],
   ['hakan.demir@kayserito.org.tr','org','','Hakan Demir','İşbirliği kuruluşu · Kayseri Ticaret Odası'],
   ['bekzod@ipekyolu.uz','hiz','','Bekzod Aliyev','Organizasyon firması · İpek Yolu Organizasyon'],
@@ -6516,7 +6591,7 @@ const pgWorld=()=>{const live=CC.filter(x=>x[4]).length,nxt=k=>WEV.filter(e=>e.c
   'h-uzevren':'Firma evreni','h-esles':'Eşleştir ve programla','h-program':'Program ve kurum onayı','h-gun':'Etkinlik günü (kiosk)','h-sonuc':'Görüşme sonuçları','h-rapor':'Sonuç raporu'};
  const LV={'h-uzevren':1};
  /* giriş sayfasıyla aynı hesaplar (oturum.js AC) */
- const AC=[['g','Kamu'],['suavi@taskent.ticaret.gov.tr','mus','mus','Suavi','Ticaret Müşaviri'],['arkin@taskent.ticaret.gov.tr','mus','uzm','Arkın','Ticaret Müşavir Yardımcısı'],['izleme@ticaret.gov.tr','bak','','Bakanlık izleme','T.C. Ticaret Bakanlığı · salt okunur'],
+ const AC=[['g','Kamu'],['suavi@taskent.ticaret.gov.tr','mus','mus','Suavi','Ticaret Müşaviri'],['arkin@taskent.ticaret.gov.tr','mus','uzm','Arkın','Ticaret Müşaviri'],['izleme@ticaret.gov.tr','bak','','Bakanlık izleme','T.C. Ticaret Bakanlığı · salt okunur'],
   ['g','Etkinlik tarafı'],['hakan.demir@kayserito.org.tr','org','','Hakan Demir','İşbirliği kuruluşu · Kayseri Ticaret Odası'],['bekzod@ipekyolu.uz','hiz','','Bekzod Aliyev','Organizasyon firması · İpek Yolu Organizasyon'],['elif.yildiz@erciyesyapi.com.tr','fir','','Elif Yıldız','Katılımcı firma · Erciyes Yapı Kimya']];
  const me=k=>{if(k==='mus')return (S.sub||'mus')==='uzm'?AC[2]:AC[1];return AC.find(a=>a[1]===k);};
  const ini=n=>n.split(' ').map(w=>w[0]).join('').slice(0,2).toLocaleUpperCase('tr');
@@ -6649,7 +6724,7 @@ const pgWorld=()=>{const live=CC.filter(x=>x[4]).length,nxt=k=>WEV.filter(e=>e.c
   'b-pano':'pano','b-gorus':'gorus','b-etki':'katki','b-rapor':'rapor','b-takvim':'takvim',
   'o-basvuru':'basvuru','o-duyuru':'duyuru','o-rapor':'rapor','m-karar':'gorus','m-bitis':'sonuc','m-erapor':'rapor','m-bulten':'duyuru','o-katilim':'katilimcilar','o-sonuc':'sonuc','o-hizmet':'teklif','o-program':'program',
   'h-is':'islerim','h-davet':'duyuru','h-teklif':'teklif','h-takip':'takip','h-raporlar':'rapor','h-ajan':'ajan','h-katilim':'katilimcilar','h-esles':'eslestirme','h-uzevren':'evren','h-program':'ajanda','h-gun':'kiosk','h-sonuc':'sonuc','h-rapor':'sonuc','h-paket':'paket',
-  'df-etk':'etkinlik','df-gor':'gorusme','df-sonuc':'bildir','df-belge':'destek','df-pazar':'pazar','m-rehber':'rehber','b-rehber':'rehber','o-rehber':'rehber','h-rehber':'rehber','df-rehber':'rehber'};
+  'df-etk':'etkinlik','df-gor':'gorusme','df-sonuc':'bildir','df-belge':'destek','df-pazar':'pazar','m-rehber':'rehber','b-rehber':'rehber','o-rehber':'rehber','h-rehber':'rehber','df-rehber':'rehber','m-sim':'sim','b-sim':'sim','o-sim':'sim','h-sim':'sim','df-sim':'sim'};
  const RL={'Müşavirlik':'musavirlik','Bakanlık':'bakanlik','İşbirliği kuruluşu':'isbirligi','Organizasyon firması':'organizasyon','Katılımcı firma':'katilimci'};
  const W={gun:'anasayfa',etk:'etkinlik',hab:'haber',tic:'ticaret',kat:'katilim',mus:'musavirlikler'};
  const sv=(el,n)=>{const o=el.querySelector(':scope>svg.ic');const t=document.createElement('template');t.innerHTML=ic('e-'+n).trim();const s=t.content.firstChild;if(o)o.replaceWith(s);else el.prepend(s);return s;};
@@ -6828,17 +6903,17 @@ const pgWorld=()=>{const live=CC.filter(x=>x[4]).length,nxt=k=>WEV.filter(e=>e.c
    ['m-takip','Takip 3 · 6 · 12 ay','takip',5,'warn','6 takip gecikti',8],['m-etki','Etki analizi','etki',5,'todo','12 ay sonuçlarıyla',8],
    ['m-ddenetim','Destek denetimleri','tespit',6,'now','5 tespit · 3 rapor bekliyor',-1],['m-belge','Belge onayları','destek',6,'now','4 belge onay bekliyor',-1],
    ['m-arastirma','Pazar araştırması','pazar',7,'now','İnşaat kimyası notu güncel',-1],['m-talep','Bilgi talepleri','gorus',7,'now','3 soru cevap bekliyor',-1],
-   ['m-erapor','Etkinlik raporları','rapor',8,'now','1 taslak hazır',9],['m-rapor','Çeyrek ve yıllık rapor','rapor',8,'todo','Çeyrek raporu 31 Ara',9],['m-bulten','Müşavirlik bülteni','duyuru',8,'todo','Aralık sayısı 1 Ara',4],['m-rehber','Kullanım rehberi','rehber',99,'','',-1]],
+   ['m-erapor','Etkinlik raporları','rapor',8,'now','1 taslak hazır',9],['m-rapor','Çeyrek ve yıllık rapor','rapor',8,'todo','Çeyrek raporu 31 Ara',9],['m-bulten','Müşavirlik bülteni','duyuru',8,'todo','Aralık sayısı 1 Ara',4],['m-sim','Simülasyon','sim',98,'','',-1],['m-rehber','Kullanım rehberi','rehber',99,'','',-1]],
   bak:[['b-takvim','Etkinlik takvimi','takvim',1,'done','Müşavirlikten 15 etkinlik'],['b-gorus','Görüş ve kararlar','gorus',3,'now','3 görüş, 2 karar kaydı'],
-   ['b-etki','Etki ve katkı','katki',8,'todo','12 ay sonuçlarıyla'],['b-rapor','Raporlar','rapor',9,'todo','Çeyrek raporu 31 Ara'],['b-ddenetim','Destek denetimleri','tespit',9,'done','4 tespit raporu geldi'],['b-rehber','Kullanım rehberi','rehber',99]],
+   ['b-etki','Etki ve katkı','katki',8,'todo','12 ay sonuçlarıyla'],['b-rapor','Raporlar','rapor',9,'todo','Çeyrek raporu 31 Ara'],['b-ddenetim','Destek denetimleri','tespit',9,'done','4 tespit raporu geldi'],['b-sim','Simülasyon','sim',98],['b-rehber','Kullanım rehberi','rehber',99]],
   org:[['o-basvuru','Heyet başvurusu','basvuru',2,'done','Destekli · karar karta işlendi'],['o-duyuru','Katılım teyidi','duyuru',4,'done','12 asil teyitli · liste kapandı'],
-   ['o-hizmet','Organizasyon seçimi','teklif',2,'done','İpek Yolu seçildi · Mobilya: Registon seçildi'],['o-program','B2B program onayı','program',5,'now','48 görüşme onayınızda'],['o-sonuc','Kapanış raporu','sonuc',7,'todo','Etkinlikten sonra 15 gün'],['o-rapor','Raporlarım','rapor',9,'todo','Etkinlik raporu gelince'],['o-rehber','Kullanım rehberi','rehber',99]],
+   ['o-hizmet','Organizasyon seçimi','teklif',2,'done','İpek Yolu seçildi · Mobilya: Registon seçildi'],['o-program','B2B program onayı','program',5,'now','48 görüşme onayınızda'],['o-sonuc','Kapanış raporu','sonuc',7,'todo','Etkinlikten sonra 15 gün'],['o-rapor','Raporlarım','rapor',9,'todo','Etkinlik raporu gelince'],['o-sim','Simülasyon','sim',98],['o-rehber','Kullanım rehberi','rehber',99]],
   hiz:[['h-davet','Özbek alıcı daveti','duyuru',4,'done','14 alıcı kabul etti'],['h-teklif','Açık etkinlikler ve teklif','teklif',2,'done','İnşaat heyeti: seçildiniz'],['h-is','İş ve sözleşme','islerim',2,'done','Sözleşme imzalandı'],['h-katilim','Katılımcı firmalar','katilimcilar',5,'done','12 Türk firma'],
    ['h-esles','B2B eşleştirme ve program','eslestirme',5,'now','48 görüşme · kurum onayında'],['h-gun','Etkinlik günü ve kiosk','kiosk',6,'todo','15 Ara · 3 kiosk'],
    ['h-sonuc','Görüşme sonuçları','sonuc',7,'todo','Etkinlikten sonra 7 gün'],['h-rapor','Sonuç raporu','rapor',7,'todo','Kuruma gider'],['h-takip','Takip ve hatırlatma','takip',8,'todo','Kart sonlanınca açılır'],['h-raporlar','Raporlarım','rapor',9,'todo','Etkinlik raporu gelince'],
-   ['h-ajan','Firma ajanı','ajan',10],['h-uzevren','Özbek firma evreni','evren',10],['h-paket','Paketim','paket',10],['h-rehber','Kullanım rehberi','rehber',99]],
+   ['h-ajan','Firma ajanı','ajan',10],['h-uzevren','Özbek firma evreni','evren',10],['h-paket','Paketim','paket',10],['h-sim','Simülasyon','sim',98],['h-rehber','Kullanım rehberi','rehber',99]],
   fir:[['df-belge','Destek kararı','destek',3,'done','Destekli · EYS-04817'],['df-etk','Etkinliğim','etkinlik',4,'done','İnşaat heyeti · katılım kabul'],['df-gor','Görüşme programım','gorusme',5,'now','8 Özbek alıcı · Masa 1'],
-   ['df-sonuc','Sonuç bildir','bildir',8,'todo','3 ay: 17 Mar 2027'],['df-ddenetim','Destek denetimi','tespit',10],['df-talep','Müşavire sor','gorus',10],['df-pazar','Pazar bilgisi','pazar',10],['df-rehber','Kullanım rehberi','rehber',99]]};
+   ['df-sonuc','Sonuç bildir','bildir',8,'todo','3 ay: 17 Mar 2027'],['df-ddenetim','Destek denetimi','tespit',10],['df-talep','Müşavire sor','gorus',10],['df-pazar','Pazar bilgisi','pazar',10],['df-sim','Simülasyon','sim',98],['df-rehber','Kullanım rehberi','rehber',99]]};
  /* bağlantılar: [yön (g = gelen, v = giden), rol, rota, ne] */
  const H={
   'm-plan':[['v','bak','b-takvim','Yıllık plan ve hedefler']],
@@ -7051,7 +7126,7 @@ const pgWorld=()=>{const live=CC.filter(x=>x[4]).length,nxt=k=>WEV.filter(e=>e.c
  const FT={tr:['Türk katılımcı','#d9822b','e-katilimci'],uz:['Özbek alıcı','#139a83','e-ticaret'],org:['Organizasyon firması','#7a4fc4','e-organizasyon'],isb:['İşbirliği kuruluşu','#2f9e6e','e-isbirligi'],kamu:['Kamu','#0d6fc6','e-musavirlik']};
  const fb=id=>F.find(x=>x.id===id);const eb=id=>E.find(x=>x.id===id);
  /* ---------- Kullanıcı kartları ---------- */
- const U=[['suavi','Suavi','Ticaret Müşaviri','mus','mus','suavi@taskent.ticaret.gov.tr'],['arkin','Arkın','Ticaret Müşavir Yardımcısı','mus','mus','arkin@taskent.ticaret.gov.tr'],
+ const U=[['suavi','Suavi','Ticaret Müşaviri','mus','mus','suavi@taskent.ticaret.gov.tr'],['arkin','Arkın','Ticaret Müşaviri','mus','mus','arkin@taskent.ticaret.gov.tr'],
   ['izleme','Bakanlık izleme','İhracat Genel Müdürlüğü','bak','bak','izleme@ticaret.gov.tr'],['hakan','Hakan Demir','Heyet sorumlusu','org','kto','hakan.demir@kayserito.org.tr'],
   ['bekzod','Bekzod Aliyev','Proje müdürü','hiz','o1','bekzod@ipekyolu.uz'],['elif','Elif Yıldız','İhracat müdürü','fir','t0','elif.yildiz@erciyesyapi.com.tr'],
   ['murat','Murat Şahin','Dış ticaret sorumlusu','fir','t1','murat@kayserialuminyum.com.tr'],['ayse','Ayşe Koç','Satış müdürü','fir','t2','ayse.koc@talasseramik.com.tr'],['emre','Emre Aydın','Genel müdür yardımcısı','fir','t7','emre@hacilarpvc.com.tr']]
@@ -7432,7 +7507,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
   ['d12','fuar','Gaziantep Gıda A.Ş.','Food Expo Uzbekistan 2026 · stand C-07','ib','22.11.2026',1,'ok','Arkın','06.11.2026']];
  const all=()=>G0.concat(D.ext).map(g=>{const id=g[0];return {id,t:g[1],f:g[2],k:g[3],tl:g[4],sd:g[5],st:D.st[id]??g[6],rs:D.rs[id]??g[7]??'',by:D.by[id]??g[8]??'',dt:D.dt[id]??g[9]??'',own:g[10]};});
  const rno=g=>'DT-2026-'+String(40+G0.concat(D.ext).findIndex(x=>x[0]===g.id)).padStart(3,'0');
- const flow=st=>`<ol class="ak-fl dd-fl">${[['Müşavirlik','Görev açıldı','talep resmî yazıyla gelir'],['Müşavir · yardımcı','Yerinde tespit / teyit','sonuç ve kontrol listesi'],['Müşavirlik','Rapor gönderildi','talep eden kuruma; Bakanlık okur']].map(([r,t,s],i)=>`<li class="${i<=st?'done':i===st+1?'now':''}"><span>${i<=st?'✓':i+1}</span><div><small>${r}</small><b>${t}</b><em>${s}</em></div></li>`).join('')}</ol>`;
+ const flow=st=>`<ol class="ak-fl dd-fl">${[['Müşavirlik','Görev açıldı','talep resmî yazıyla gelir'],['Müşavir','Yerinde tespit / teyit','sonuç ve kontrol listesi'],['Müşavirlik','Rapor gönderildi','talep eden kuruma; Bakanlık okur']].map(([r,t,s],i)=>`<li class="${i<=st?'done':i===st+1?'now':''}"><span>${i<=st?'✓':i+1}</span><div><small>${r}</small><b>${t}</b><em>${s}</em></div></li>`).join('')}</ol>`;
  const chips=(L,ro)=>`<div class="dd-ty">${[['','Tümü',L.length]].concat(T.map(t=>[t[0],t[1],L.filter(g=>g.t===t[0]).length])).map(([k,n,c])=>{const o=L.filter(g=>(!k||g.t===k)&&g.st<2).length;return `<button data-act="dd-t" data-v="${k}" class="dd-c${D.t===k?' on':''}"><b>${n}</b><small>${c} görev${!ro&&o?` · <i>${o} açık</i>`:''}</small></button>`;}).join('')}</div>`;
  const row=(g,ro)=>`<tr class="${!ro&&D.s===g.id?'dd-on':''}"${!ro?` data-act="dd-s" data-v="${g.id}" style="cursor:pointer"`:''}><td><b>${esc(g.f)}</b><small class="muted" style="display:block">${esc(g.k)}</small></td><td>${TN[g.t][1]}<small class="muted" style="display:block">${TN[g.t][2]}</small></td><td>${g.tl==='b'?'Bakanlık':'İB Genel Sek.'}</td><td>${pill(ST[g.st],STC[g.st])}</td><td>${g.rs?pill(...RS[g.rs]):'<span class="muted">—</span>'}</td><td>${g.st<2?g.sd:(ro?rno(g):'<span class="muted">'+rno(g)+'</span>')}</td>${!ro?`<td><button class="btn sm" data-act="dd-s" data-v="${g.id}">${g.st===0?'Tespiti gir':g.st===1?'Raporu gönder':'Gör'}</button></td>`:''}</tr>`;
  const tbl=(L,ro)=>`<div class="tbl-wrap"><table><thead><tr><th>Firma · konu</th><th>Destek türü</th><th>Talep eden</th><th>Durum</th><th>Sonuç</th><th>${ro?'Son tarih / rapor':'Son tarih'}</th>${!ro?'<th></th>':''}</tr></thead><tbody>${L.map(g=>row(g,ro)).join('')||`<tr><td colspan="7" class="muted">Bu türde görev yok</td></tr>`}</tbody></table></div>`;
@@ -7442,7 +7517,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
   <p class="muted dd-w">${ic('e-tespit')} <span><b>Müşavirliğin işi:</b> ${t[3]}. Talep eden: ${TL[g.tl]}. Ödeme ve onay talep eden kurumdadır.</span></p>
   <div class="dd-g"><div><h4>Kontrol listesi</h4><ul class="dd-ck">${t[4].map((c,i)=>`<li><button ${ro?'disabled':''} data-act="dd-ck" data-v="${g.id}" data-i="${i}" class="${ck[i]?'on':''}">${ck[i]?'✓':''}</button><span>${c}</span></li>`).join('')}</ul></div>
   <div><h4>Tespit sonucu</h4><div class="dd-seg">${Object.entries(RS).map(([k,[n,c]])=>`<button ${ro?'disabled':''} data-act="dd-rs" data-v="${g.id}" data-k="${k}" class="${g.rs===k?'on '+c:''}">${n}</button>`).join('')}</div>
-  <h4>Tespiti yapan</h4><div class="dd-seg">${['Suavi','Arkın'].map(n=>`<button ${ro?'disabled':''} data-act="dd-by" data-v="${g.id}" data-k="${n}" class="${g.by===n?'on':''}">${n==='Suavi'?'Suavi · Ticaret Müşaviri':'Arkın · Müşavir Yardımcısı'}</button>`).join('')}</div>
+  <h4>Tespiti yapan</h4><div class="dd-seg">${['Suavi','Arkın'].map(n=>`<button ${ro?'disabled':''} data-act="dd-by" data-v="${g.id}" data-k="${n}" class="${g.by===n?'on':''}">${n==='Suavi'?'Suavi · Ticaret Müşaviri':'Arkın · Ticaret Müşaviri'}</button>`).join('')}</div>
   <h4>Tespit notu</h4>${ro?`<p class="dd-nt">${esc(D.nt[g.id]||'Yerinde görüldü; birim açık ve faal, belgelerle uyumlu.')}</p>`:`<textarea id="dd-nt" rows="3" placeholder="Ne görüldü, kiminle görüşüldü, fotoğraf ve belge sayısı">${esc(D.nt[g.id]||'')}</textarea>`}
   <div class="dd-act">${g.st===0?`<button class="btn pri" data-act="dd-kay" data-v="${g.id}">Tespiti kaydet</button>`:g.st===1?`<button class="btn pri" data-act="dd-gon" data-v="${g.id}">Raporu gönder · ${g.tl==='b'?'Bakanlık':'İB Genel Sek.'}</button><span class="muted">Tespit ${g.dt} · ${g.by}</span>`:`<span>${pill('Rapor '+rno(g),'ok')} <span class="muted">Tespit ${g.dt} · ${g.by}</span></span>`}</div></div></div></section>`;};
  const yeni=()=>D.yeni?`<section class="panel dd-y">${sec('Yeni tespit görevi','Talep resmî yazıyla gelir; görevi burada açarsınız')}
@@ -7687,7 +7762,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
   <div class="kpis">${kpi('Cevap bekleyen',L.filter(x=>!x.st).length,'en eskisi '+Math.max(...L.filter(x=>!x.st).map(x=>gun(x.dt)),0)+' gün','users')}${kpi('Cevaplanan',L.filter(x=>x.st).length,'Kasım 2026','check')}${kpi('Ortalama süre','2 gün','soru → cevap','cycle')}${kpi('Uyuşmazlık kaydı',L.filter(x=>x.k==='uyu').length,'Bakanlığa raporlanır','shield')}</div>
   <section class="panel">${sec('Gelen sorular','Bir soruya tıklayın ve cevaplayın')}<div class="tbl-wrap"><table><thead><tr><th>Firma</th><th>Konu</th><th>Soru</th><th>Geldi</th><th>Durum</th></tr></thead><tbody>${L.map(x=>`<tr class="${x.id===t.id?'dd-on':''}" data-act="tl-s" data-v="${x.id}" style="cursor:pointer"><td><b>${x.f}</b></td><td>${TK[x.k]}</td><td class="m86-q1">${esc(x.q)}</td><td>${x.dt}${x.st?'':` <small class="muted">· ${gun(x.dt)} gün</small>`}</td><td>${pill(TS[x.st],TSC[x.st])}</td></tr>`).join('')}</tbody></table></div></section>
   <section class="panel dd-d">${sec(TK[t.k],t.f+' · '+t.dt,pill(TS[t.st],TSC[t.st]))}<p class="m86-soru">${esc(t.q)}</p>
-  <h4>Cevaplayan</h4><div class="dd-seg">${['Suavi','Arkın'].map(n=>`<button ${ro?'disabled':''} data-act="tl-by" data-v="${t.id}" data-k="${n}" class="${(t.by||'Arkın')===n?'on':''}">${n==='Suavi'?'Suavi · Ticaret Müşaviri':'Arkın · Müşavir Yardımcısı'}</button>`).join('')}</div>
+  <h4>Cevaplayan</h4><div class="dd-seg">${['Suavi','Arkın'].map(n=>`<button ${ro?'disabled':''} data-act="tl-by" data-v="${t.id}" data-k="${n}" class="${(t.by||'Arkın')===n?'on':''}">${n==='Suavi'?'Suavi · Ticaret Müşaviri':'Arkın · Ticaret Müşaviri'}</button>`).join('')}</div>
   <h4>Cevap</h4>${ro?`<p class="dd-nt">${esc(t.cv)}</p><p class="muted" style="font-size:.78rem">${t.by} · ${t.cd}</p>`:`<textarea id="tl-cv" data-k="${t.id}" rows="4" placeholder="Firmaya gidecek cevap">${esc(D.tcv[t.id]||'')}</textarea>`}
   <div class="dd-act">${ro?pill('Firmaya iletildi','ok'):`<button class="btn pri" data-act="tl-gon" data-v="${t.id}">Cevabı gönder</button>${t.k==='uyu'?'<span class="muted">Uyuşmazlık kaydı çeyrek raporuna girer</span>':''}`}</div></section>`;};
  V['df-talep']=()=>{const L=tall().filter(x=>x.own);
@@ -7707,7 +7782,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
 /* v87 · Platform girişi sade: önce "Kim olarak giriyorsunuz?" 5 rol kartı; kart seçilince yalnız o rolün giriş yolu açılır (müşavirlik ve Bakanlık e-Devlet, işbirliği kuruluşu kurum listesi + kod, organizasyon ve katılımcı firma davetli e-posta + kod); her kartta prototip tek tık girişi */
 (()=>{
  const RL=[
-  ['mus','Müşavirlik','musavir','Etkinlikleri izler, ölçer, Bakanlığa raporlar','edv',[['Suavi','Ticaret Müşaviri','mus'],['Arkın','Müşavir Yardımcısı','uzm']]],
+  ['mus','Müşavirlik','musavir','Etkinlikleri izler, ölçer, Bakanlığa raporlar','edv',[['Suavi','Ticaret Müşaviri','mus'],['Arkın','Ticaret Müşaviri','uzm']]],
   ['org','İşbirliği kuruluşu','kurum','Heyete başvurur, organizasyon firmasını seçer','kur',[['Hakan Demir','Kayseri Ticaret Odası','']]],
   ['hiz','Organizasyon firması','organizator','Teklif verir, B2B programını yürütür','mail',[['Bekzod Aliyev','İpek Yolu Organizasyon','']]],
   ['fir','Katılımcı firma','ihracatci','Etkinliğe katılır, sonuçlarını görür','mail',[['Elif Yıldız','Erciyes Yapı Kimya','']]],
@@ -7747,7 +7822,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
  });
  /* derin linkler: #giris rol kartları, #giris-musavirlik, #giris-kurum, #giris-organizasyon, #giris-firma, #giris-bakanlik */
  const DL={'giris':null,'giris-musavirlik':'mus','giris-kurum':'org','giris-organizasyon':'hiz','giris-firma':'fir','giris-bakanlik':'bak'};
- const _r=route;route=function(){const h=location.hash.slice(1);if(h in DL){S.urol=null;S.wsLog=0;S.umenu=false;S.route='site';S.lg={st:1,em:'',r:DL[h]};if(S.k85){S.k85.pk=DL[h]==='org'?1:0;S.k85.c=null;}draw(true);window.scrollTo(0,0);return;}return _r();};
+ const _r=route;route=function(){const h=location.hash.slice(1);if(h in DL){S.urol=null;S.wsLog=0;S.umenu=false;S.route='site';S.lg={st:1,em:'',r:DL[h]};if(S.k85){S.k85.pk=DL[h]==='org'?1:0;S.k85.c=null;}draw(true);window.scrollTo(0,0);return;}if(h==='m-arkin'){S.umenu=false;S.wsLog=0;S.lg=null;A['gx-in']({dataset:{v:'mus',s:'uzm'}});return;}return _r();};
 })();
 
 /* v88 · Heyet başvurusunda katılımcı firma seçimi: işbirliği kuruluşu üye firmalarını sisteme girer; başvuruda bu listeden asil/yedek seçer. Yalnız Bakanlık desteğine uygun firmalar seçilebilir; en az 8 asil firma. Müşavirlik başvuruyla birlikte listeyi görür, Bakanlık izler. Üye ve uygunluk verileri örnektir. */
@@ -7844,7 +7919,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
   return _r();};
 })();
 
-/* v91 · Rol ve akış denetimi (kullanıcı onaylı): 10 adımlı akış, Organizasyon seçimi Duyuru'dan önce; Duyuru'da kuruluş yeni çağrı yapmaz, asil firmalara hesap daveti gönderir, katılamayanın yerine yedek koyar; planı yardımcı hazırlar, müşavir onaylar; Bakanlık Raporlar'da müşavirlikten gelenler tek listede; örnek etkinlik 15–17 Ara 2026, Program adımında */
+/* v91 · Rol ve akış denetimi (kullanıcı onaylı): 10 adımlı akış, Organizasyon seçimi Duyuru'dan önce; Duyuru'da kuruluş yeni çağrı yapmaz, asil firmalara hesap daveti gönderir, katılamayanın yerine yedek koyar; planı Arkın hazırlar, Suavi onaylar; Bakanlık Raporlar'da müşavirlikten gelenler tek listede; örnek etkinlik 15–17 Ara 2026, Program adımında */
 (()=>{
  const sec=(t,sub='',right='')=>`<div class="panel-h"><div><h2>${t}</h2>${sub?`<p class="muted" style="margin:2px 0 0;font-size:.82rem">${sub}</p>`:''}</div>${right}</div>`;
  const kpi=(e,v,s,i)=>`<div class="kpi"><div class="kpi-h"><span class="eyebrow">${e}</span><span class="kic">${ic(i)}</span></div><div class="v">${v}</div><div class="s">${s}</div></div>`;
@@ -7897,7 +7972,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
 
 /* v92 · Kullanım rehberi: her rolün menüsünde videolu, bölümlü anlatım (#m-rehber, #b-rehber, #o-rehber, #h-rehber, #df-rehber) */
 (()=>{
- const RHD={"mus": {"n": "Müşavirlik", "route": "m-rehber", "len": 80.5, "ch": [["m-pano", "Ana sayfa", "Günün işleri, etkinliklerin durumu ve sizi bekleyen onaylar tek ekranda.", 0, 3.1], ["m-plan", "Hedef yılı ve plan", "Yardımcı (Arkın) taslağı hazırlar; müşavir planı onaylar ya da düzeltme ister. Bakanlık yalnız okur.", 0, 10.0], ["m-takvim", "Etkinlik takvimi", "Onaylı plandaki etkinlikler takvime girer ve başvuru çağrısı açılır.", 0, 17.3], ["m-denetim", "Organizasyon seçimleri", "Kuruluşun teklifler arasından seçtiği organizasyon firması ve gerekçesi; seçimden sonra başvuru görüşünüze gelir.", 0, 23.7], ["m-basvuru", "Başvurulara görüş", "Faaliyet, tarih, program, seçilen organizasyon firması ve fiyat için uygun, şartlı uygun ya da uygun değil görüşü yazılır; dayanak ve süreler aynı ekranda.", 0, 31.0], ["m-karar", "Destek kararı kaydı", "Bakanlığın kararı karta işlenir: onaylandı, değişiklik istendi, ret ya da desteksiz yapılacak.", 0, 37.4], ["m-duyuru", "Etkinlik duyurusu", "Etkinlik site ve bültende yayınlanır; asil katılımcı listesinin durumu izlenir.", 0, 43.5], ["m-kayit", "Sonuç kayıtları", "Etkinlik günü ve görüşme sonuçları kayda alınır, müşavirlik onaylar.", 0, 49.2], ["m-bitis", "Etkinliği sonlandır", "Bitirme şartları tamamlanınca kart sonlandırılır; kuruluşun ödeme başvurusu durumu da burada görünür.", 0, 57.3], ["m-takip", "Takip ve etki", "3, 6 ve 12. ay sonuçları izlenir; destek karşılığı ihracat ölçülür.", 0, 63.7], ["m-erapor", "Raporlar", "Etkinlik raporu, çeyrek ve yıllık raporlar Bakanlığa gönderilir.", 0, 71.8]]}, "bak": {"n": "Bakanlık", "route": "b-rehber", "len": 43.9, "ch": [["b-pano", "Ana sayfa", "Tüm müşavirliklerin etkinlik ve sonuç özeti. Bakanlık ekranları salt okunurdur.", 0, 3.1], ["b-takvim", "Etkinlik takvimi", "Müşavirliğin onayladığı yıllık plan ve takvimdeki etkinlikler.", 0, 9.6], ["b-gorus", "Görüş ve kararlar", "Başvurulara yazılan müşavirlik görüşleri, destek kararı kayıtları ve ödeme başvurularının durumu.", 0, 15.2], ["b-etki", "Etki ve katkı", "Destek başına ihracat ve etkinliklerin ölçülen katkısı.", 0, 21.6], ["b-rapor", "Raporlar", "Müşavirlikten gelen etkinlik, çeyrek ve yıllık raporlar.", 0, 27.3], ["b-ddenetim", "Destek denetimleri", "Müşavirliğin tespit sonuçları ve raporları; ödeme kararına girdi olur.", 0, 35.0]]}, "org": {"n": "İşbirliği kuruluşu", "route": "o-rehber", "len": 51.0, "ch": [["o-pano", "Ana sayfa", "Kuruluşunuzun etkinlikleri ve sizden beklenen işler.", 0, 3.1], ["o-basvuru", "Heyet başvurusu", "Dayanağı seçip başvurun, en az 8 asil ve yedek firma seçin; başvuru organizasyon firmalarının teklifine açılır, mevzuat süreleri sayılır.", 0, 9.7], ["o-hizmet", "Organizasyon seçimi", "Organizasyon firmalarının tekliflerini karşılaştırıp birini seçin; seçimden sonra başvuru müşavirlik görüşüne gider.", 0, 17.7], ["o-duyuru", "Katılım teyidi", "Asil firmalara hesap daveti gider; DYS kaydı ve EK A-1 yazısı tamam olan firma kesin listeye girer, liste kapatılır.", 0, 24.1], ["o-program", "B2B program onayı", "Organizasyon firmasının hazırladığı 15 dakikalık görüşme programını onaylayın.", 0, 30.5], ["o-sonuc", "Kapanış raporu", "Etkinlikten sonra 15 gün içinde kapanış raporunu gönderin; ödeme başvurusunun durumunu işaretleyin.", 0, 36.7], ["o-rapor", "Raporlarım", "Müşavirliğin etkinlik raporlarını buradan okuyun.", 0, 42.8]]}, "hiz": {"n": "Organizasyon firması", "route": "h-rehber", "len": 69.7, "ch": [["h-pano", "Ana sayfa", "Teklif verdiğiniz ve yürüttüğünüz etkinlikler, sıradaki işler.", 0, 3.1], ["h-teklif", "Açık etkinlikler ve teklif", "Kuruluşların teklife açtığı başvurulara teklif verin; kuruluş sizi seçince başvuru müşavirlik görüşüne gider.", 0, 9.8], ["h-is", "İş ve sözleşme", "Seçildiğiniz işin sözleşmesi ve kapsamı.", 0, 17.7], ["h-davet", "Özbek alıcı daveti", "Seçildikten sonra Özbek alıcıları etkinliğe davet edin.", 0, 23.3], ["h-esles", "B2B eşleştirme ve program", "Firmaları alıcılarla eşleştirin, 15 dakikalık programı kuruluş onayına gönderin.", 0, 29.2], ["h-gun", "Etkinlik günü ve kiosk", "Giriş, salon ve çıkış kioskları görüşmeleri otomatik kaydeder.", 0, 33.6], ["h-sonuc", "Görüşme sonuçları", "Her görüşmenin sonucunu 7 gün içinde girin.", 0, 39.9], ["h-rapor", "Sonuç raporu", "Sonuç raporunu kuruluşa gönderin.", 0, 47.8], ["h-ajan", "Firma ajanı", "Ajan firma kartlarını doldurur, alıcı adayı önerir; onayınız olmadan kimseye yazmaz.", 0, 53.5], ["h-paket", "Paketim", "Basic, Plus ve Pro paketleri ile kiosk ek ürünü.", 0, 61.3]]}, "fir": {"n": "Katılımcı firma", "route": "df-rehber", "len": 49.4, "ch": [["df-pano", "Ana sayfa", "Katıldığınız etkinlik ve sizden beklenenler.", 0, 3.1], ["df-belge", "Destek kararı", "Firmanızın destek durumu ve dosya numarası.", 0, 9.7], ["df-etk", "Etkinliğim", "Kuruluşun davetini kabul edin; DYS kaydı ve EK A-1 kutularını işaretleyince katılımınız teyit edilir.", 0, 15.5], ["df-gor", "Görüşme programım", "Özbek alıcılarla görüşme saatleriniz ve masa numaranız.", 0, 21.1], ["df-sonuc", "Sonuç bildir", "3, 6 ve 12. ayda görüşmelerinizin sonucunu bildirin.", 0, 27.1], ["df-talep", "Müşavire sor", "Pazarla ilgili sorularınızı müşavirliğe iletin.", 0, 33.3], ["df-pazar", "Pazar bilgisi", "Müşavirliğin sektör notlarını okuyun.", 0, 41.1]]}};
+ const RHD={"mus": {"n": "Müşavirlik", "route": "m-rehber", "len": 80.5, "ch": [["m-pano", "Ana sayfa", "Günün işleri, etkinliklerin durumu ve sizi bekleyen onaylar tek ekranda.", 0, 3.1], ["m-plan", "Hedef yılı ve plan", "Arkın taslağı hazırlar; Suavi planı onaylar ya da düzeltme ister. Bakanlık yalnız okur.", 0, 10.0], ["m-takvim", "Etkinlik takvimi", "Onaylı plandaki etkinlikler takvime girer ve başvuru çağrısı açılır.", 0, 17.3], ["m-denetim", "Organizasyon seçimleri", "Kuruluşun teklifler arasından seçtiği organizasyon firması ve gerekçesi; seçimden sonra başvuru görüşünüze gelir.", 0, 23.7], ["m-basvuru", "Başvurulara görüş", "Faaliyet, tarih, program, seçilen organizasyon firması ve fiyat için uygun, şartlı uygun ya da uygun değil görüşü yazılır; dayanak ve süreler aynı ekranda.", 0, 31.0], ["m-karar", "Destek kararı kaydı", "Bakanlığın kararı karta işlenir: onaylandı, değişiklik istendi, ret ya da desteksiz yapılacak.", 0, 37.4], ["m-duyuru", "Etkinlik duyurusu", "Etkinlik site ve bültende yayınlanır; asil katılımcı listesinin durumu izlenir.", 0, 43.5], ["m-kayit", "Sonuç kayıtları", "Etkinlik günü ve görüşme sonuçları kayda alınır, müşavirlik onaylar.", 0, 49.2], ["m-bitis", "Etkinliği sonlandır", "Bitirme şartları tamamlanınca kart sonlandırılır; kuruluşun ödeme başvurusu durumu da burada görünür.", 0, 57.3], ["m-takip", "Takip ve etki", "3, 6 ve 12. ay sonuçları izlenir; destek karşılığı ihracat ölçülür.", 0, 63.7], ["m-erapor", "Raporlar", "Etkinlik raporu, çeyrek ve yıllık raporlar Bakanlığa gönderilir.", 0, 71.8]]}, "bak": {"n": "Bakanlık", "route": "b-rehber", "len": 43.9, "ch": [["b-pano", "Ana sayfa", "Tüm müşavirliklerin etkinlik ve sonuç özeti. Bakanlık ekranları salt okunurdur.", 0, 3.1], ["b-takvim", "Etkinlik takvimi", "Müşavirliğin onayladığı yıllık plan ve takvimdeki etkinlikler.", 0, 9.6], ["b-gorus", "Görüş ve kararlar", "Başvurulara yazılan müşavirlik görüşleri, destek kararı kayıtları ve ödeme başvurularının durumu.", 0, 15.2], ["b-etki", "Etki ve katkı", "Destek başına ihracat ve etkinliklerin ölçülen katkısı.", 0, 21.6], ["b-rapor", "Raporlar", "Müşavirlikten gelen etkinlik, çeyrek ve yıllık raporlar.", 0, 27.3], ["b-ddenetim", "Destek denetimleri", "Müşavirliğin tespit sonuçları ve raporları; ödeme kararına girdi olur.", 0, 35.0]]}, "org": {"n": "İşbirliği kuruluşu", "route": "o-rehber", "len": 51.0, "ch": [["o-pano", "Ana sayfa", "Kuruluşunuzun etkinlikleri ve sizden beklenen işler.", 0, 3.1], ["o-basvuru", "Heyet başvurusu", "Dayanağı seçip başvurun, en az 8 asil ve yedek firma seçin; başvuru organizasyon firmalarının teklifine açılır, mevzuat süreleri sayılır.", 0, 9.7], ["o-hizmet", "Organizasyon seçimi", "Organizasyon firmalarının tekliflerini karşılaştırıp birini seçin; seçimden sonra başvuru müşavirlik görüşüne gider.", 0, 17.7], ["o-duyuru", "Katılım teyidi", "Asil firmalara hesap daveti gider; DYS kaydı ve EK A-1 yazısı tamam olan firma kesin listeye girer, liste kapatılır.", 0, 24.1], ["o-program", "B2B program onayı", "Organizasyon firmasının hazırladığı 15 dakikalık görüşme programını onaylayın.", 0, 30.5], ["o-sonuc", "Kapanış raporu", "Etkinlikten sonra 15 gün içinde kapanış raporunu gönderin; ödeme başvurusunun durumunu işaretleyin.", 0, 36.7], ["o-rapor", "Raporlarım", "Müşavirliğin etkinlik raporlarını buradan okuyun.", 0, 42.8]]}, "hiz": {"n": "Organizasyon firması", "route": "h-rehber", "len": 69.7, "ch": [["h-pano", "Ana sayfa", "Teklif verdiğiniz ve yürüttüğünüz etkinlikler, sıradaki işler.", 0, 3.1], ["h-teklif", "Açık etkinlikler ve teklif", "Kuruluşların teklife açtığı başvurulara teklif verin; kuruluş sizi seçince başvuru müşavirlik görüşüne gider.", 0, 9.8], ["h-is", "İş ve sözleşme", "Seçildiğiniz işin sözleşmesi ve kapsamı.", 0, 17.7], ["h-davet", "Özbek alıcı daveti", "Seçildikten sonra Özbek alıcıları etkinliğe davet edin.", 0, 23.3], ["h-esles", "B2B eşleştirme ve program", "Firmaları alıcılarla eşleştirin, 15 dakikalık programı kuruluş onayına gönderin.", 0, 29.2], ["h-gun", "Etkinlik günü ve kiosk", "Giriş, salon ve çıkış kioskları görüşmeleri otomatik kaydeder.", 0, 33.6], ["h-sonuc", "Görüşme sonuçları", "Her görüşmenin sonucunu 7 gün içinde girin.", 0, 39.9], ["h-rapor", "Sonuç raporu", "Sonuç raporunu kuruluşa gönderin.", 0, 47.8], ["h-ajan", "Firma ajanı", "Ajan firma kartlarını doldurur, alıcı adayı önerir; onayınız olmadan kimseye yazmaz.", 0, 53.5], ["h-paket", "Paketim", "Basic, Plus ve Pro paketleri ile kiosk ek ürünü.", 0, 61.3]]}, "fir": {"n": "Katılımcı firma", "route": "df-rehber", "len": 49.4, "ch": [["df-pano", "Ana sayfa", "Katıldığınız etkinlik ve sizden beklenenler.", 0, 3.1], ["df-belge", "Destek kararı", "Firmanızın destek durumu ve dosya numarası.", 0, 9.7], ["df-etk", "Etkinliğim", "Kuruluşun davetini kabul edin; DYS kaydı ve EK A-1 kutularını işaretleyince katılımınız teyit edilir.", 0, 15.5], ["df-gor", "Görüşme programım", "Özbek alıcılarla görüşme saatleriniz ve masa numaranız.", 0, 21.1], ["df-sonuc", "Sonuç bildir", "3, 6 ve 12. ayda görüşmelerinizin sonucunu bildirin.", 0, 27.1], ["df-talep", "Müşavire sor", "Pazarla ilgili sorularınızı müşavirliğe iletin.", 0, 33.3], ["df-pazar", "Pazar bilgisi", "Müşavirliğin sektör notlarını okuyun.", 0, 41.1]]}};
  IP['e-rehber']='<rect x="2.5" y="4" width="19" height="13.5" rx="2.2"/><path d="M8 21h8M12 17.5V21"/><path class="af" d="M10 8.2v5.1l4.4-2.55z"/>';
  const RK={'m-rehber':'mus','b-rehber':'bak','o-rehber':'org','h-rehber':'hiz','df-rehber':'fir'};
  const mmss=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
@@ -8139,6 +8214,327 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
   const c=all.filter(p=>p.classList.contains('k96-c')).length;x.innerHTML=c?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m7 15 5 5 5-5M7 9l5-5 5 5"/></svg>Tümünü aç <b>${c}</b>`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m7 20 5-5 5 5M7 4l5 5 5-5"/></svg>Tümünü kapat`;};
  let q=0;const mo=new MutationObserver(()=>{if(q)return;q=requestAnimationFrame(()=>setTimeout(()=>{q=0;mo.disconnect();try{apply();}catch(e){console.error('k96',e);}finally{mo.observe(document.body,{childList:true,subtree:true});}},0));});
  mo.observe(document.body,{childList:true,subtree:true});setTimeout(apply,30);
+})();
+
+/* v107 · Simülasyon alanı: her rolün menüsünde (#m-sim, #b-sim, #o-sim, #h-sim, #df-sim). Eğitim değil, örnek verilerle serbest deneme. Adım kilidi, zorunlu sıra, deneme sınırı yok. Veriler S.sim içinde, gerçek (prototip) veriden ayrı; Sıfırla ile temizlenir. */
+(()=>{
+ IP['e-sim']='<path d="M9 3h6M10 3v6.2L4.8 18.2A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.8L14 9.2V3"/><path class="af" d="M7.7 15.2h8.6l1.7 3.2a.9.9 0 0 1-.8 1.3H6.8a.9.9 0 0 1-.8-1.3z"/>';
+ const RK={'m-sim':'mus','b-sim':'bak','o-sim':'org','h-sim':'hiz','df-sim':'fir'};
+ const T0='2026-11-28';
+ const fm=x=>(+x||0).toLocaleString('tr-TR');
+ const dd=(a,b)=>Math.round((new Date(b)-new Date(a))/864e5);
+ const fd=s=>{const d=new Date(s);return isNaN(d)?'—':d.toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});};
+ const nm=(v,k)=>+v[k]||0;
+ const B=(m,fix)=>({l:'bad',m,fix}),W=(m,fix)=>({l:'warn',m,fix}),I=m=>({l:'info',m});
+ const bads=a=>a.filter(x=>x.l==='bad'),warns=a=>a.filter(x=>x.l==='warn');
+ const cnt=(o,val)=>Object.values(o||{}).filter(x=>x===val).length;
+ const ids=(o,val)=>Object.keys(o||{}).filter(k=>o[k]===val);
+
+ /* ---------- ortak örnek veri ---------- */
+ const FIRMS=[['f1','Kayseri Yapı Kimyasalları',1],['f2','Erciyes Seramik',1],['f3','Talas Boru ve Profil',1],['f4','Develi Çelik Kapı',1],['f5','Melikgazi Mermer',1],['f6','Anafartalar Elektrik',1],['f7','Hunat Yalıtım',1],['f8','Mimarsinan Cam',1],['f9','Kocasinan Boya',1],['f10','Yeşilhisar Alçı',1],['f11','Sarıoğlan Mobilya Aksesuar',0,'destek limiti dolu'],['f12','İncesu Tuğla',0,'Bakanlık desteğine uygun değil']];
+ const FN=Object.fromEntries(FIRMS.map(x=>[x[0],x[1]]));
+ const OFF=[['','Seçin'],['o1','İpek Yolu Organizasyon · ₺ 640.000 · 48 görüşme · puan 92'],['o2','Registon Etkinlik · ₺ 590.000 · 40 görüşme · puan 86'],['o3','Anadolu B2B · ₺ 720.000 · 56 görüşme · puan 95']];
+ const BEST='o3';
+ const DY=[['','Seçin: başvuru neye dayanıyor?'],['plan','Müşavirlik takvimi ve başvuru çağrısı'],['hedef','Bakanlık hedef ülke ve sektör listesi'],['rapor','Müşavirlik pazar araştırması'],['kendi','Kuruluşun kendi planı veya üye talebi'],['org','Organizasyon firmasının önerisi']];
+ const YN=[['','Seçin'],['uygun','Uygun'],['sartli','Şartlı uygun'],['degil','Uygun değil']];
+ const KARAR=[['','Seçin'],['onay','Onaylandı (destekli)'],['deg','Değişiklik istendi'],['ret','Ret'],['dsz','Desteksiz yapılacak']];
+ const SEC=[['ins','İnşaat malzemeleri'],['gida','Gıda ve ambalaj'],['tks','Hazır giyim ve tekstil'],['mob','Mobilya'],['mak','Makine'],['oto','Otomotiv yan sanayi']];
+ const ODAK=['ins','gida','tks','mob','mak'];
+ const SN=Object.fromEntries(SEC);
+ const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'].map((a,i)=>[i+1,a+' 2027']);
+ const asilOf=v=>ids(v.f,'asil');
+ const teyitli=v=>asilOf(v).filter(id=>v.dys&&v.dys[id]&&v.a1&&v.a1[id]);
+ const cap=(masa,saat,slot,gun)=>Math.floor(masa*Math.floor(saat*60/Math.max(+slot||15,1))*gun);
+ const gorusOrg=v=>{const a=[...SC.org.steps[0].chk(v),...SC.org.steps[1].chk(v)];return bads(a).length?'degil':warns(a).length?'sartli':'uygun';};
+ const GL={uygun:'Uygun',sartli:'Şartlı uygun',degil:'Uygun değil'};
+
+ /* ---------- senaryolar ---------- */
+ const SC={};
+
+ /* İşbirliği kuruluşu: Kayseri Ticaret Odası · İnşaat Malzemeleri Ticaret Heyeti */
+ SC.org={
+  who:'Kayseri Ticaret Odası · İnşaat Malzemeleri Ticaret Heyeti',
+  intro:'Kuruluş olarak heyet başvurusunu kurar, organizasyon firmasını seçer, katılımı teyit eder ve programı onaylarsınız.',
+  def:()=>({tur:'heyet',ad:'İnşaat Malzemeleri Ticaret Heyeti',dy:'',d1:'2027-02-10',d2:'2027-02-12',f:{},off:'',why:'',karar:'',dys:{},a1:{},alici:14,planGor:48,minGor:4,dec:'',sebep:'',kg:10,pg:30,pay:'yok'}),
+  ok:()=>{const f={};['f1','f2','f3','f4','f5','f6','f7','f8','f9'].forEach(x=>f[x]='asil');f.f10='yedek';const t={};ids(f,'asil').forEach(x=>t[x]=1);return {tur:'heyet',ad:'İnşaat Malzemeleri Ticaret Heyeti',dy:'plan',d1:'2027-02-10',d2:'2027-02-12',f,off:'o3',why:'',karar:'onay',dys:{...t},a1:{...t},alici:14,planGor:48,minGor:4,dec:'ok',sebep:'',kg:10,pg:30,pay:'yap'};},
+  bad:()=>({tur:'heyet',ad:'İnşaat Malzemeleri Ticaret Heyeti',dy:'',d1:'2026-12-20',d2:'2026-12-18',f:{f1:'asil',f2:'asil',f3:'asil',f4:'asil',f5:'asil',f11:'asil',f12:'asil'},off:'o2',why:'ucuz',karar:'ret',dys:{f1:1,f2:1},a1:{f1:1},alici:14,planGor:30,minGor:4,dec:'ok',sebep:'',kg:22,pg:120,pay:'yok'}),
+  steps:[
+   {t:'Heyet başvurusu',real:'o-basvuru',btn:'Başvuruyu gönder',
+    ex:'Heyet türünü, dayanağı, tarihleri ve katılımcı firmaları girersiniz. Firmalar üye listenizden asil veya yedek seçilir; asil listede en az 8 destek uygun firma olmalı. Onay başvurusu etkinlikten en az 1 ay önce yapılır (md. 8/1). Gönderilen başvuru organizasyon firmalarının teklifine açılır.',
+    f:[{k:'tur',l:'Heyet türü',t:'sel',o:[['heyet','Sektörel ticaret heyeti'],['alim','Alım heyeti']]},{k:'ad',l:'Etkinlik adı',t:'txt',w:1},{k:'dy',l:'Dayanak (zorunlu)',t:'sel',o:DY,w:1},{k:'d1',l:'Başlangıç',t:'date'},{k:'d2',l:'Bitiş',t:'date'},
+     {k:'f',l:'Üye firmalar · asil ve yedek seçimi',t:'pick',items:FIRMS}],
+    chk:v=>{const a=[],n=cnt(v.f,'asil'),y=cnt(v.f,'yedek'),g=dd(T0,v.d1);
+     if(!String(v.ad||'').trim())a.push(B('Etkinlik adı boş.','Etkinlik adını yazın.'));
+     if(!v.dy)a.push(B('Dayanak seçilmedi.','Dayanak kutusundan başvurunun neye dayandığını seçin, örneğin “Müşavirlik takvimi ve başvuru çağrısı”.'));
+     if(v.d2<v.d1)a.push(B('Bitiş tarihi başlangıçtan önce.','Bitiş tarihini başlangıçtan sonraya alın.'));
+     else if(g<30)a.push(B(`Etkinliğe ${g} gün var. Onay başvurusu etkinlikten en az 1 ay önce yapılmalı (md. 8/1).`,'Başlangıç tarihini en az 30 gün sonrasına, yani 28 Aralık 2026 sonrasına alın.'));
+     if(n<8)a.push(B(`Asil firma sayısı ${n}; en az 8 olmalı.`,`Üye listesinden ${8-n} asil firma daha seçin.`));
+     ids(v.f,'asil').filter(id=>!FIRMS.find(x=>x[0]===id)[2]).forEach(id=>a.push(B(`${FN[id]} Bakanlık desteğine uygun değil; asil listede olamaz.`,'Firmayı “—” yapın veya destek uygun bir firma ile değiştirin.')));
+     if(y<2)a.push(W(`Yedek firma sayısı ${y}. Katılamayan asilin yerine geçecek firma kalmaz.`,'En az 2 yedek firma ekleyin.'));
+     return a;},
+    res:v=>{const a=bads(SC.org.steps[0].chk(v));return a.length?[['bad','Gerçek ekran bu başvuruyu göndermenize izin vermezdi. Simülasyonda gönderildi; müşavirlik görüşünde “Uygun değil” çıkar.'],...a.map(x=>['bad',x.m])]:[['ok',`Başvuru gönderildi: ${cnt(v.f,'asil')} asil, ${cnt(v.f,'yedek')} yedek firma.`],['ok','Başvuru organizasyon firmalarının teklifine açıldı; mevzuat süreleri sayılmaya başladı.']];}},
+   {t:'Organizasyon seçimi',real:'o-hizmet',btn:'Seçimi gönder',
+    ex:'Organizasyon firmalarının tekliflerini karşılaştırır ve birini seçersiniz. Seçim tek ekranda yapılır; müşavirlik yalnız kaydeder. En yüksek puanlı teklif seçilmezse gerekçe yazmanız gerekir.',
+    f:[{k:'off',l:'Teklif',t:'sel',o:OFF,w:1},{k:'why',l:'Gerekçe (en yüksek puanlı teklif seçilmediyse)',t:'area',w:1}],
+    chk:v=>{const a=[];if(!v.off)a.push(B('Organizasyon firması seçilmedi.','Teklifleri karşılaştırıp listeden bir firma seçin.'));else if(v.off!==BEST&&String(v.why||'').trim().length<40)a.push(B('En yüksek puanlı teklif (Anadolu B2B · 95) seçilmedi; en az 40 karakterlik gerekçe gerekli.',`Gerekçe kutusuna seçiminizin nedenini yazın (şu an ${String(v.why||'').trim().length} karakter) veya en yüksek puanlı teklifi seçin.`));return a;},
+    res:v=>v.off?[['ok','Seçiminiz müşavirlik kaydına işlendi; başvuru müşavirlik görüşüne gitti.'],['info','Seçilen organizasyon firması etkinlik hesabını ve sözleşmeyi görür.']]:[['warn','Seçim yapılmadan başvuru müşavirlik görüşüne gidemez; Duyuru adımı açılmaz.']]},
+   {t:'Müşavirlik görüşü ve karar',real:'o-basvuru',btn:'Karar durumunu işle',
+    ex:'Bu adımda siz bir şey yapmazsınız; görüşü müşavirlik yazar, destek kararını Bakanlık verir ve müşavirlik karta işler. Simülasyonda görüşün, 1. ve 2. adımdaki verilerinize göre nasıl çıkacağını görürsünüz. Kararı da siz deneyebilirsiniz.',
+    f:[{t:'html',h:v=>{const g=gorusOrg(v),c=g==='uygun'?'ok':g==='sartli'?'warn':'bad';return `<div class="sm-der"><small>Müşavirliğin muhtemel görüşü (verilerinizden hesaplanır)</small><b class="${c}">${GL[g]}</b></div>`;}},{k:'karar',l:'Destek kararı (Bakanlık, müşavirlik karta işler)',t:'sel',o:KARAR,w:1}],
+    chk:v=>{const a=[],g=gorusOrg(v);if(g==='degil')a.push(W('Görüş olumsuz çıkıyor; karar büyük ihtimalle ret veya değişiklik olur.','1. ve 2. adımdaki hataları düzeltin, başvuruyu yeniden gönderin.'));if(!v.karar)a.push(I('Henüz karar kaydı yok.'));if(v.karar==='deg')a.push(W('Değişiklik istendi: başvuru size döner.','1. adımda eksikleri tamamlayıp yeniden gönderin.'));if(v.karar==='ret')a.push(W('Ret: etkinlik destek almadan yapılabilir ama Duyuru açılmaz.','Desteksiz yapılacaksa kararı “Desteksiz yapılacak” olarak kaydettirin; aksi halde başvuruyu düzeltin.'));return a;},
+    res:v=>({onay:[['ok','Karar karta işlendi. Organizasyon seçimi kesinleşti, Duyuru açıldı.']],deg:[['warn','Değişiklik istendi; başvuru size geri döndü.']],ret:[['bad','Ret karta işlendi.']],dsz:[['info','Etkinlik desteksiz yapılacak olarak kaydedildi.']]}[v.karar]||[['info','Karar henüz işlenmedi.']])},
+   {t:'Katılım teyidi',real:'o-duyuru',btn:'Kesin listeyi kapat',
+    ex:'Asil firmalara hesap daveti gider. Firma daveti kabul edince “DYS kaydım var” ve “EK A-1 yazısını verdim” kutularını işaretler; ikisi tamam olmayan firma kesin listeye giremez. Kesin liste en geç etkinlikten 1 gün önce Bakanlığa iletilir (md. 8/5).',
+    f:[{t:'mat',k:'mat',l:'Asil firmalar',rows:v=>asilOf(v).map(id=>[id,FN[id]]),cols:[['dys','DYS kaydı var'],['a1','EK A-1 yazısı verildi']],empty:'Asil firma yok. 1. adımda asil firma seçin.'}],
+    chk:v=>{const a=[],t=teyitli(v).length,n=asilOf(v).length;asilOf(v).filter(id=>!(v.dys[id]&&v.a1[id])).forEach(id=>a.push(B(`${FN[id]}: ${!v.dys[id]&&!v.a1[id]?'DYS kaydı ve EK A-1 yazısı':!v.dys[id]?'DYS kaydı':'EK A-1 yazısı'} eksik; kesin listeye giremez.`,'Firma iki kutuyu işaretlemeli; olmuyorsa firmayı yedek yapıp bir yedeği asile alın (1. adım).')));if(n&&t<8)a.push(B(`Teyitli firma sayısı ${t}; listeyi kapatmak için en az 8 gerekir.`,'Eksik firmaları tamamlatın veya yedek firmaları asile alın.'));return a;},
+    res:v=>{const t=teyitli(v).length;return t>=8?[['ok',`Kesin liste kapandı: ${t} teyitli firma. Liste DYS'den Bakanlığa iletilir.`],['info','Katılamayan asil olursa yedek firma devreye girer.']]:[['bad',`Liste kapatılamadı: teyitli firma ${t} (en az 8).`]];}},
+   {t:'B2B program onayı',real:'o-program',btn:'Kararı gönder',
+    ex:'Organizasyon firması 15 dakikalık görüşme programını hazırlar; siz onaylar veya sebebini yazarak düzeltme istersiniz. Her firmanın en az belirlediğiniz sayıda görüşmesi olmalı.',
+    f:[{k:'planGor',l:'Programdaki toplam görüşme',t:'num'},{k:'minGor',l:'Firma başına en az görüşme',t:'num'},{k:'alici',l:'Özbek alıcı sayısı',t:'num'},{k:'dec',l:'Kararınız',t:'sel',o:[['','Seçin'],['ok','Onayla'],['duz','Düzeltme iste']]},{k:'sebep',l:'Düzeltme sebebi',t:'area',w:1}],
+    chk:v=>{const a=[],t=teyitli(v).length||asilOf(v).length||12,need=t*nm(v,'minGor');if(nm(v,'planGor')<need)a.push(B(`Program ${nm(v,'planGor')} görüşme içeriyor; ${t} firma × ${nm(v,'minGor')} = ${need} gerekir.`,v.dec==='ok'?'Onaylamayın: “Düzeltme iste” seçip sebebi yazın.':'“Düzeltme iste” seçin ve sebebi yazın.'));if(nm(v,'alici')<nm(v,'minGor'))a.push(B(`Alıcı sayısı ${nm(v,'alici')}; her firma ${nm(v,'minGor')} farklı alıcıyla görüşecekse en az ${nm(v,'minGor')} alıcı gerekir.`,'Organizasyon firmasından daha fazla alıcı daveti isteyin.'));if(v.dec==='duz'&&String(v.sebep||'').trim().length<10)a.push(B('Düzeltme isterken sebep yazılmadı.','Sebep kutusuna ne düzeltilmesi gerektiğini yazın.'));if(v.dec==='ok'&&bads(a).length)a.push(W('Hatalı programı onaylıyorsunuz.','Kararı “Düzeltme iste” yapın.'));if(!v.dec)a.push(I('Henüz karar verilmedi.'));return a;},
+    res:v=>v.dec==='ok'?[['ok','Program onaylandı; organizasyon firması etkinlik gününe hazırlanır.']]:v.dec==='duz'?[['warn','Program düzeltme için organizasyon firmasına döndü.']]:[['info','Karar verilmedi; program onayınızı bekliyor.']]},
+   {t:'Kapanış ve ödeme',real:'o-sonuc',btn:'Kapanış paketini gönder',
+    ex:'Etkinlikten sonra 15 gün içinde kapanış raporunu müşavirliğe gönderirsiniz. Ödeme başvurusunu DYS\'den kuruluş yapar; bitişten sonra en geç 3 ay içinde. Durumu siz işaretlersiniz, müşavirlik ve Bakanlık görür.',
+    f:[{k:'kg',l:'Kapanış raporu etkinlikten kaç gün sonra gönderildi',t:'num'},{k:'pg',l:'Ödeme başvurusu etkinlikten kaç gün sonra yapıldı',t:'num'},{k:'pay',l:'Ödeme başvurusu durumu',t:'sel',o:[['yok','Yapılmadı'],['yap','Yapıldı'],['eks','Eksik istendi'],['son','Sonuçlandı']]}],
+    chk:v=>{const a=[];if(nm(v,'kg')>15)a.push(B(`Kapanış raporu ${nm(v,'kg')}. günde gönderildi; süre 15 gündür.`,'Gerçekte raporu 15. günden önce gönderin; bu örnekte günü 15 veya altına çekin.'));if(nm(v,'pg')>92)a.push(B(`Ödeme başvurusu ${nm(v,'pg')}. günde; bitişten sonra en geç 3 ay (md. 9/1).`,'Başvuru gününü 3 ay içine alın.'));if(v.pay==='yok'&&nm(v,'pg')<=92)a.push(W('Ödeme başvurusu henüz yapılmadı görünüyor.','Durumu “Yapıldı” olarak işaretleyin.'));if(v.pay==='eks')a.push(I('Eksik belge istenirse tamamlamak için 3 ay süre vardır (md. 10).'));return a;},
+    res:v=>bads(SC.org.steps[5].chk(v)).length?[['bad','Süre aşıldığı için paket müşavirlikte gecikmiş görünür.']]:[['ok','Kapanış paketi müşavirliğe gitti.'],['info','Ödeme başvurusu durumu: '+({yok:'Yapılmadı',yap:'Yapıldı',eks:'Eksik istendi',son:'Sonuçlandı'}[v.pay])+'.']]}
+  ]};
+
+ /* Müşavirlik: Taşkent Ticaret Müşavirliği */
+ SC.mus={
+  who:'T.C. Taşkent Ticaret Müşavirliği · Plan 2027 ve İnşaat heyeti',
+  intro:'Müşavir ve müşavir yardımcısı aynı ekranı kullanır. Planı hazırlar, başvurulara görüş yazar, kararı karta işler, etkinliği sonlandırır ve etkiyi izlersiniz.',
+  def:()=>({e1s:'ins',e1a:2,e2s:'gida',e2a:4,e3s:'mob',e3a:4,e4s:'oto',e4a:6,onay:'bekler',asil:6,fiyat:640000,org:0,gor:'',gerek:'',dyk:'',karar:'',dosya:'',site:0,bulten:0,s1:0,s2:0,s3:0,dst:600000,i3:0,i6:0,i12:0,rt:'',rk:0}),
+  ok:()=>({e1s:'ins',e1a:2,e2s:'gida',e2a:4,e3s:'mob',e3a:5,e4s:'tks',e4a:9,onay:'onay',asil:12,fiyat:640000,org:1,gor:'uygun',gerek:'',dyk:'plan',karar:'onay',dosya:'EYS-04817',site:1,bulten:1,s1:1,s2:1,s3:1,dst:600000,i3:1200,i6:2600,i12:5100,rt:'etk',rk:1}),
+  bad:()=>({e1s:'ins',e1a:2,e2s:'ins',e2a:2,e3s:'oto',e3a:5,e4s:'mob',e4a:5,onay:'onay',asil:6,fiyat:640000,org:0,gor:'uygun',gerek:'',dyk:'',karar:'onay',dosya:'',site:0,bulten:0,s1:1,s2:0,s3:0,dst:0,i3:3000,i6:1500,i12:0,rt:'etk',rk:0}),
+  steps:[
+   {t:'Plan 2027',real:'m-plan',btn:'Planı gönder',
+    ex:'Yıllık plandaki etkinlikleri sektör ve aya göre dizersiniz. Aynı ayda aynı sektörden iki etkinlik olmamalı; etkinlikler Plan 2027 odak sektörlerinden seçilir. Taslağı yardımcı hazırlar, müşavir onaylar; Bakanlık yalnız okur. Onaydan sonra Takvim açılır.',
+    f:[1,2,3,4].flatMap(i=>[{k:`e${i}s`,l:`${i}. etkinlik · sektör`,t:'sel',o:SEC},{k:`e${i}a`,l:`${i}. etkinlik · ay`,t:'sel',o:AY}]).concat([{k:'onay',l:'Plan durumu',t:'sel',o:[['bekler','Taslak, onay bekliyor'],['onay','Müşavir onayladı'],['duz','Düzeltme istendi']],w:1}]),
+    chk:v=>{const a=[];for(let i=1;i<=4;i++){for(let j=i+1;j<=4;j++)if(v[`e${i}s`]===v[`e${j}s`]&&+v[`e${i}a`]===+v[`e${j}a`])a.push(B(`${i}. ve ${j}. etkinlik aynı ayda aynı sektör (${SN[v[`e${i}s`]]}, ${AY.find(x=>x[0]===+v[`e${i}a`])[1]}).`,`${j}. etkinliği başka bir aya alın veya sektörünü değiştirin.`));if(!ODAK.includes(v[`e${i}s`]))a.push(W(`${i}. etkinlik odak sektör dışında (${SN[v[`e${i}s`]]}).`,'Plan 2027 odak sektörlerinden birini seçin veya gerekçesini plana ekleyin.'));}
+     if(v.onay==='duz')a.push(W('Plan düzeltme için hazırlayana döndü.','Çakışmaları giderip yeniden gönderin.'));if(v.onay==='onay'&&bads(a).length)a.push(W('Çakışmalı planı onaylıyorsunuz.','Önce çakışmaları giderin, sonra onaylayın.'));return a;},
+    res:v=>v.onay==='onay'?[['ok','Plan onaylandı ve Bakanlığa gönderildi; Takvim açıldı, başvuru çağrısı yayımlanabilir.']]:[['info','Plan taslak olarak kaydedildi; onaya gönderildi.'],['info','Müşavir onaylayınca Takvim açılır.']]},
+   {t:'Başvuruya görüş',real:'m-basvuru',btn:'Görüşü kaydet',
+    ex:'Kuruluşun başvurusuna uygun, şartlı uygun ya da uygun değil görüşü yazarsınız. Görüş, organizasyon firması seçildikten sonra verilir; verilerle çelişen görüş verilemez. Olumsuz veya şartlı görüşte gerekçe zorunludur.',
+    f:[{k:'asil',l:'Asil firma sayısı (başvurudan)',t:'num'},{k:'fiyat',l:'Seçilen organizasyon fiyatı (₺)',t:'num'},{k:'org',l:'',t:'chk',tx:'Kuruluş organizasyon firmasını seçti'},{k:'dyk',l:'Dayanak',t:'sel',o:DY,w:1},{k:'gor',l:'Göreviniz: görüş',t:'sel',o:YN},{k:'gerek',l:'Gerekçe',t:'area',w:1}],
+    chk:v=>{const a=[],pr=[];if(nm(v,'asil')<8)pr.push(`asil firma ${nm(v,'asil')} (en az 8)`);if(!v.dyk)pr.push('dayanak yok');if(!v.org)a.push(B('Kuruluş organizasyon firmasını seçmeden görüş verilmez.','Önce kuruluşun seçimini bekleyin; görüşü sonra yazın.'));
+     if(!v.gor)a.push(B('Görüş seçilmedi.','Uygun, şartlı uygun veya uygun değil seçin.'));if(v.gor==='uygun'&&pr.length)a.push(B(`“Uygun” görüşü veriliyor ama başvuruda sorun var: ${pr.join(', ')}.`,'Şartlı uygun veya Uygun değil seçin ve gerekçede eksiği yazın.'));if(v.gor&&v.gor!=='uygun'&&String(v.gerek||'').trim().length<20)a.push(B('Olumsuz veya şartlı görüşte gerekçe yazılmadı.','Gerekçe kutusuna en az 20 karakterle nedeni yazın.'));if(v.gor==='degil'&&!pr.length)a.push(W('Veriler sorunsuz görünürken “Uygun değil” veriyorsunuz.','Gerekçenizin açık olduğundan emin olun.'));return a;},
+    res:v=>v.gor?[[v.gor==='uygun'?'ok':v.gor==='sartli'?'warn':'bad',`Görüş kaydedildi: ${GL[v.gor]}. Kuruluş ve Bakanlık görür.`],['info','Sıradaki: Bakanlığın destek kararı karta işlenir.']]:[['warn','Görüş yazılmadığı için başvuru müşavirlikte bekliyor.']]},
+   {t:'Destek kararı kaydı',real:'m-karar',btn:'Kararı karta işle',
+    ex:'Bakanlığın kararını karta işlersiniz: onaylandı, değişiklik istendi, ret veya desteksiz yapılacak. Onayda dosya numarası girilir; karar işlenince Duyuru açılır.',
+    f:[{k:'karar',l:'Karar',t:'sel',o:KARAR},{k:'dosya',l:'Dosya numarası',t:'txt',ph:'EYS-04817'}],
+    chk:v=>{const a=[];if(!v.karar)a.push(B('Karar seçilmedi.','Bakanlığın bildirdiği kararı listeden seçin.'));if(v.karar==='onay'&&!String(v.dosya||'').trim())a.push(B('Onaylı kararda dosya numarası yok.','Dosya numarasını yazın (örnek: EYS-04817).'));if(v.karar==='onay'&&v.gor==='degil')a.push(W('Görüşünüz “Uygun değil” iken karar “Onaylandı”.','Bu Bakanlığın kararıdır; kayıt doğruysa gerekçeyi notlara ekleyin.'));return a;},
+    res:v=>({onay:[['ok','Karar karta işlendi. Organizasyon seçimi kesinleşti, Duyuru açıldı.']],deg:[['warn','Değişiklik istendi; başvuru kuruluşa döndü.']],ret:[['bad','Ret karta işlendi.']],dsz:[['info','Etkinlik desteksiz yapılacak olarak işlendi.']]}[v.karar]||[['warn','Karar seçilmediği için kart değişmedi.']])},
+   {t:'Etkinlik duyurusu',real:'m-duyuru',btn:'Yayınla',
+    ex:'Etkinlik müşavirlik sitesinde ve bültende yayınlanır. Asil katılımcı listesinin durumunu izlersiniz; hesap davetlerini kuruluş gönderir.',
+    f:[{k:'site',l:'',t:'chk',tx:'Müşavirlik sitesinde yayınla'},{k:'bulten',l:'',t:'chk',tx:'Bülten sayısına ekle'}],
+    chk:v=>{const a=[];if(v.karar!=='onay'&&v.karar!=='dsz')a.push(W('Karar karta işlenmeden Duyuru normalde açılmaz.','3. adımda kararı “Onaylandı” olarak işleyin.'));if(!v.site&&!v.bulten)a.push(B('Hiçbir kanal seçilmedi.','Site veya bülten kutusunu işaretleyin.'));else if(!v.site||!v.bulten)a.push(I('Tek kanal seçili; ikisi de işaretlenirse daha çok firmaya ulaşır.'));return a;},
+    res:v=>(v.site||v.bulten)?[['ok',`Yayınlandı: ${[v.site?'site':'',v.bulten?'bülten':''].filter(Boolean).join(' ve ')}.`]]:[['warn','Yayın yapılmadı.']]},
+   {t:'Etkinliği sonlandır',real:'m-bitis',btn:'Kartı sonlandır',
+    ex:'Bitirme şartları tamamlanınca kart Sonlandı olur ve 3, 6, 12. ay takibi açılır. Şartlar: sonuç kayıtları onaylı, kapanış raporu gelmiş, heyet izleme formu (EK C-15) doldurulmuş.',
+    f:[{k:'s1',l:'',t:'chk',tx:'Sonuç kayıtları onaylandı'},{k:'s2',l:'',t:'chk',tx:'Kuruluşun kapanış raporu geldi'},{k:'s3',l:'',t:'chk',tx:'Heyet izleme formu (EK C-15) dolduruldu'}],
+    chk:v=>{const a=[];[['s1','Sonuç kayıtları onaylanmadı'],['s2','Kapanış raporu gelmedi'],['s3','EK C-15 formu eksik']].forEach(([k,m])=>{if(!v[k])a.push(B(m+'; kart Sonlandı olamaz.',({s1:'Sonuç kayıtları ekranında kayıtları onaylayın.',s2:'Kuruluştan kapanış raporunu isteyin.',s3:'Heyet izleme formunu doldurun.'})[k]));});return a;},
+    res:v=>bads(SC.mus.steps[4].chk(v)).length?[['bad','Kart Sonlandı olmadı; eksik şartlar tamamlanmalı.']]:[['ok','Kart Sonlandı. 3, 6 ve 12. ay takibi açıldı.']]},
+   {t:'Takip ve etki',real:'m-etki',btn:'Etkiyi hesapla',
+    ex:'Heyetten sonra 3, 6 ve 12. ayda firmaların bildirdiği kümülatif ihracat girilir. Destek karşılığı ihracat, toplam ihracatın destek tutarına oranıdır.',
+    f:[{k:'dst',l:'Destek tutarı (₺)',t:'num'},{k:'i3',l:'3. ay kümülatif ihracat (bin $)',t:'num'},{k:'i6',l:'6. ay kümülatif (bin $)',t:'num'},{k:'i12',l:'12. ay kümülatif (bin $)',t:'num'},{t:'html',h:v=>{const u=Math.max(nm(v,'i3'),nm(v,'i6'),nm(v,'i12')),d=nm(v,'dst')/34;return `<div class="sm-der"><small>Destek karşılığı ihracat (örnek kur: 1 $ = ₺ 34)</small><b class="${d&&u?'ok':'warn'}">${d&&u?(u*1000/d).toFixed(1).replace('.',','):'—'} $ / 1 $ destek</b></div>`;}}],
+    chk:v=>{const a=[];if(!nm(v,'dst'))a.push(B('Destek tutarı girilmedi; oran hesaplanamaz.','Karttaki destek tutarını yazın.'));if(nm(v,'i6')<nm(v,'i3'))a.push(B('6. ay değeri 3. aydan küçük; kümülatif değer azalamaz.','6. ayı 3. aydan büyük veya eşit girin.'));if(nm(v,'i12')&&nm(v,'i12')<nm(v,'i6'))a.push(B('12. ay değeri 6. aydan küçük.','12. ayı 6. aydan büyük veya eşit girin.'));if(!nm(v,'i3')&&!nm(v,'i6')&&!nm(v,'i12'))a.push(W('Henüz sonuç girilmedi.','Firmaların bildirdiği 3. ay değerini girin.'));return a;},
+    res:v=>bads(SC.mus.steps[5].chk(v)).length?[['bad','Etki hesaplanamadı; girişleri düzeltin.']]:[['ok','Etki analizi güncellendi; Bakanlık Etki ve katkı ekranında görür.']]},
+   {t:'Rapor',real:'m-erapor',btn:'Bakanlığa gönder',
+    ex:'Etkinlik raporu, çeyrek ve yıllık raporlar Bakanlığa gönderilir. Rapor, önceki adımlardaki verilerden beslenir; eksik veri raporda boş çıkar.',
+    f:[{k:'rt',l:'Rapor türü',t:'sel',o:[['','Seçin'],['etk','Etkinlik raporu'],['cey','Çeyrek raporu'],['yil','Yıllık rapor']]},{k:'rk',l:'',t:'chk',tx:'Gözden geçirdim, göndermeye hazır'}],
+    chk:v=>{const a=[];if(!v.rt)a.push(B('Rapor türü seçilmedi.','Listeden rapor türünü seçin.'));if(v.rt==='etk'&&bads(SC.mus.steps[4].chk(v)).length)a.push(W('Etkinlik sonlandırılmadan etkinlik raporu eksik çıkar.','5. adımdaki bitirme şartlarını tamamlayın.'));if(v.rt&&bads(SC.mus.steps[5].chk(v)).length)a.push(W('Etki verisi hatalı veya eksik; rapor sonuç bölümü boş çıkar.','6. adımda değerleri düzeltin.'));if(!v.rk)a.push(W('Göndermeye hazır işaretlenmedi.','Raporu gözden geçirip kutuyu işaretleyin.'));return a;},
+    res:v=>v.rt?[[v.rk?'ok':'warn',v.rk?'Rapor Bakanlığın “Müşavirlikten gelenler” listesine düştü.':'Rapor taslak olarak kaydedildi, gönderilmedi.']]:[['warn','Rapor türü seçilmedi.']]}
+  ]};
+
+ /* Bakanlık: salt okunur */
+ const BEV=[['ins','İnşaat Malzemeleri Heyeti · Kayseri TO','15–17 Ara 2026','Uygun','Onaylandı (destekli)','2026-12-17'],['hg','Hazır Giyim ve Ev Tekstili Heyeti · İTHİB','17–18 Eyl 2026','Şartlı uygun','Onaylandı (destekli)','2026-09-18'],['mob','Mobilya Heyeti · Kayseri TO','Şub 2027','Uygun değil','Değişiklik istendi','2027-02-15']];
+ const REP=[['r1','Etkinlik raporu · Hazır Giyim heyeti','Onaylı'],['r2','Çeyrek raporu · 4. çeyrek','Taslak'],['r3','Tespit raporu · Hazır Giyim (destek denetimi)','Onaylı'],['r4','Tespit raporu · İnşaat (destek denetimi)','Taslak']];
+ SC.bak={
+  who:'Ticaret Bakanlığı · Dış ticaret dairesi',
+  intro:'Bakanlık ekranları salt okunurdur. Müşavirliğin plan, görüş, karar ve raporlarını izler, ödeme sürelerini görürsünüz. Burada ne yapılamadığını da deneyebilirsiniz.',
+  def:()=>({ev:'ins',islem:'oku',filtre:'tum',ok1:0,ok2:0,ok3:0,bugun:'2026-11-28',rp:'',kul:''}),
+  ok:()=>({ev:'mob',islem:'oku',filtre:'olumsuz',ok1:0,ok2:1,ok3:1,okundu:{3:true},bugun:'2026-10-15',rp:'r3',kul:'r3'}),
+  bad:()=>({ev:'ins',islem:'karar',filtre:'tum',ok1:0,ok2:0,ok3:0,bugun:'2027-01-05',rp:'r4',kul:'r4'}),
+  steps:[
+   {t:'Etkinlik takvimi',real:'b-takvim',btn:'İşlemi dene',
+    ex:'Müşavirliğin onayladığı plan ve takvimdeki etkinlikleri okursunuz. Bakanlık takvimi değiştirmez; değişiklik müşavirlikte yapılır. Aşağıdan bir işlem seçip deneyebilirsiniz.',
+    f:[{k:'ev',l:'Etkinlik',t:'sel',o:BEV.map(x=>[x[0],x[1]])},{k:'islem',l:'Yapmak istediğiniz işlem',t:'sel',o:[['oku','Yalnız okuyacağım'],['tarih','Etkinlik tarihini değiştirmek'],['karar','Destek kararını değiştirmek']]},{t:'html',h:v=>{const e=BEV.find(x=>x[0]===v.ev);return `<div class="sm-der"><small>${esc(e[1])}</small><b>${esc(e[2])}</b></div>`;}}],
+    chk:v=>v.islem==='oku'?[]:[B('Bu işlem Bakanlık rolünde yok. Bakanlık ekranları salt okunurdur.','Değişiklik gerekiyorsa müşavirliğe bilgi talebi gönderin; değişikliği müşavirlik yapar.')],
+    res:v=>v.islem==='oku'?[['ok','Etkinlik bilgisi okundu. Okuma kaydı tutulmaz, kimse bilgilendirilmez.']]:[['bad','İşlem reddedildi: Bakanlık yalnız okur. Gerçek ekranda bu düğme hiç görünmez.']]},
+   {t:'Görüş ve kararlar',real:'b-gorus',btn:'Okundu işaretle',
+    ex:'Müşavirliğin başvurulara yazdığı görüşleri ve karta işlenen destek kararlarını okursunuz. Olumsuz görüşlü başvurulara özellikle bakın.',
+    f:[{k:'filtre',l:'Filtre',t:'sel',o:[['tum','Tümü'],['olumsuz','Yalnız olumsuz görüşler'],['deg','Değişiklik istenenler']]},{t:'mat',k:'mat',l:'Başvurular',rows:v=>BEV.filter(e=>v.filtre==='tum'||(v.filtre==='olumsuz'&&e[3]==='Uygun değil')||(v.filtre==='deg'&&/Değişiklik/.test(e[4]))).map((e,i)=>[BEV.indexOf(e)+1,`${e[1]} · ${e[3]} · ${e[4]}`]),cols:[['okundu','Okudum']],empty:'Bu filtreyle başvuru yok.'}],
+    chk:v=>{const a=[];BEV.forEach((e,i)=>{if(e[3]==='Uygun değil'&&!(v.okundu&&v.okundu[i+1]))a.push(W(`${e[1]}: olumsuz görüş okunmadı.`,'Satırı “Okudum” yaparak gerekçeyi okuduğunuzu işaretleyin (listede görünmüyorsa filtreyi Tümü yapın).'));});return a;},
+    res:v=>[['ok',`${cnt(v.okundu,true)} başvuru okundu olarak işaretlendi (yalnız sizin ekranınızda).`]]},
+   {t:'Ödeme süreleri',real:'b-gorus',btn:'Durumu göster',
+    ex:'Kuruluşların ödeme başvurusu durumunu salt okunur görürsünüz. Süre, etkinlik bitişinden sonra 3 aydır (md. 9/1). Bugünün tarihini değiştirip sürenin nasıl işlediğine bakın.',
+    f:[{k:'bugun',l:'Bugünün tarihi (deneme)',t:'date'},{t:'html',h:v=>`<div class="sm-tb">${BEV.map(e=>{const son=new Date(e[5]);son.setMonth(son.getMonth()+3);const k=dd(v.bugun,son.toISOString().slice(0,10)),b=dd(v.bugun,e[5]);return `<div><b>${esc(e[1])}</b><span>Son gün ${fd(son)}</span><em class="${b>0?'':k<0?'bad':k<=15?'warn':'ok'}">${b>0?'Etkinlik bitince başlar':k<0?(-k)+' gün geçti':k+' gün kaldı'}</em></div>`;}).join('')}</div>`}],
+    chk:v=>{const a=[];BEV.forEach(e=>{const son=new Date(e[5]);son.setMonth(son.getMonth()+3);const k=dd(v.bugun,son.toISOString().slice(0,10)),b=dd(v.bugun,e[5]);if(b<=0&&k<0)a.push(B(`${e[1]}: ödeme başvuru süresi ${-k} gün önce doldu.`,'Müşavirlikten durum bilgisi isteyin; kuruluşun neden başvurmadığı müşavirlikte kayıtlı olabilir.'));else if(b<=0&&k<=15)a.push(W(`${e[1]}: son güne ${k} gün kaldı.`,'Müşavirlikten durumu izlemesini isteyin.'));});return a;},
+    res:v=>[['info','Bu ekranda yalnız durum görülür; tutar ve belgeler platforma girmez.']]},
+   {t:'Raporlar ve ödeme girdisi',real:'b-ddenetim',btn:'Girdi olarak kullan',
+    ex:'Müşavirlikten gelen etkinlik raporları ve destek denetimi tespit raporları listelenir. Onaylı tespit raporu ödeme kararına girdi olur; taslak rapor olamaz.',
+    f:[{k:'kul',l:'Ödeme kararına girdi olarak kullanılacak rapor',t:'sel',o:[['','Seçin'],...REP.map(r=>[r[0],`${r[1]} · ${r[2]}`])],w:1}],
+    chk:v=>{const r=REP.find(x=>x[0]===v.kul);const a=[];if(!r)a.push(I('Henüz rapor seçilmedi.'));else if(r[2]==='Taslak')a.push(B('Taslak rapor ödeme kararına girdi olamaz.','Raporun müşavirlikte onaylanmasını bekleyin veya onaylı bir rapor seçin.'));else if(!/Tespit/.test(r[1]))a.push(W('Seçilen rapor tespit raporu değil; ödeme kararına girdi olarak anlamlı değil.','Destek denetimi tespit raporunu seçin.'));return a;},
+    res:v=>{const r=REP.find(x=>x[0]===v.kul);return !r?[['warn','Rapor seçilmedi.']]:r[2]==='Taslak'?[['bad','Taslak rapor kullanılamaz.']]:[['ok','Rapor ödeme kararı için girdi olarak işaretlendi.']];}}
+  ]};
+
+ /* Organizasyon firması */
+ const BUY=[['Toshkent Qurilish Savdo',92],['Samarqand Build Market',88],['Farg\'ona Tom Yopish',81],['Namangan Elektro Montaj',77]];
+ SC.hiz={
+  who:'İpek Yolu Organizasyon · İnşaat Malzemeleri Ticaret Heyeti',
+  intro:'Organizasyon firması olarak teklif verir, seçilince sözleşmeyi yürütür, Özbek alıcıları davet eder, B2B programı kurar ve sonuçları girersiniz.',
+  def:()=>({fiyat:700000,gor:40,kiosk:0,kap:{},davet:10,kabul:6,masa:2,saat:4,slot:15,gun:1,hedef:4,gerc:0,k1:0,k2:0,k3:0,sg:9,sgi:0,rp:0,ab:{}}),
+  ok:()=>({fiyat:660000,gor:52,kiosk:1,kap:{salon:1,terc:1,kiosk:1,ulas:1},davet:22,kabul:14,masa:3,saat:6,slot:15,gun:1,hedef:4,gerc:44,k1:1,k2:1,k3:1,sg:5,sgi:44,rp:1,ab:{0:1,1:1,2:1,3:0}}),
+  bad:()=>({fiyat:900000,gor:30,kiosk:1,kap:{salon:1},davet:10,kabul:14,masa:2,saat:3,slot:15,gun:1,hedef:4,gerc:60,k1:1,k2:0,k3:0,sg:12,sgi:30,rp:1,ab:{0:1,1:1,2:1,3:1}}),
+  steps:[
+   {t:'Teklif',real:'h-teklif',btn:'Teklifi gönder',
+    ex:'Kuruluşun teklife açtığı başvuruya fiyat ve görüşme sayısı teklif edersiniz. Kuruluş bütçesi ₺ 700.000, istenen en az görüşme 48. Kuruluş teklifleri puanla karşılaştırır; sizi seçerse başvuru müşavirlik görüşüne gider.',
+    f:[{k:'fiyat',l:'Teklif fiyatı (₺)',t:'num'},{k:'gor',l:'Garanti görüşme sayısı',t:'num'},{k:'kiosk',l:'',t:'chk',tx:'Kiosk hizmeti teklife dahil'},{t:'html',h:v=>{const sc=hizPuan(v);return `<div class="sm-tb">${[['Registon Etkinlik',86],['Anadolu B2B',95],['Sizin teklifiniz',sc]].map(r=>`<div><b>${r[0]}</b><span>puan</span><em class="${r[0]==='Sizin teklifiniz'?(sc>=95?'ok':'warn'):''}">${r[1]}</em></div>`).join('')}</div>`;}}],
+    chk:v=>{const a=[];if(nm(v,'fiyat')<=0)a.push(B('Teklif fiyatı girilmedi.','Fiyatı ₺ olarak yazın.'));if(nm(v,'fiyat')>700000)a.push(B(`Teklif ₺ ${fm(v.fiyat)}; kuruluş bütçesi ₺ 700.000.`,'Fiyatı bütçenin altına çekin veya kapsamı daraltın.'));if(nm(v,'gor')<48)a.push(W(`Garanti görüşme ${nm(v,'gor')}; kuruluş en az 48 istiyor.`,'Görüşme sayısını 48 veya üstüne çıkarın.'));if(hizPuan(v)<95&&!bads(a).length)a.push(I('Teklifiniz en yüksek puanlı değil; kuruluş sizi seçerse gerekçe yazması gerekir.'));return a;},
+    res:v=>bads(SC.hiz.steps[0].chk(v)).length?[['bad','Teklif bütçe veya fiyat sorunu nedeniyle değerlendirilmez.']]:[[hizPuan(v)>=95?'ok':'info',hizPuan(v)>=95?'Teklif en yüksek puanlı; seçilme olasılığınız yüksek.':'Teklif iletildi; rakip teklifler daha yüksek puanlı.']]},
+   {t:'Sözleşme ve kapsam',real:'h-is',btn:'Sözleşmeyi onayla',
+    ex:'Seçildikten sonra işin kapsamı sözleşmeye yazılır. Teklifte söz verdiğiniz her hizmet kapsamda olmalı.',
+    f:[{k:'kap',t:'mat',l:'Kapsam',rows:()=>[['salon','Salon ve masa düzeni'],['terc','Tercümanlar (RU/UZ)'],['kiosk','Kiosk kurulumu'],['ulas','Alıcı ulaşımı']],cols:[['kap','Kapsamda']],flat:1}],
+    chk:v=>{const a=[];if(v.kiosk&&!(v.kap&&v.kap.kiosk))a.push(B('Teklifte kiosk var ama sözleşme kapsamında kiosk yok.','“Kiosk kurulumu” satırını kapsama alın.'));if(!(v.kap&&v.kap.salon))a.push(W('Salon ve masa düzeni kapsamda değil.','Kapsama ekleyin.'));if(!(v.kap&&v.kap.terc))a.push(W('Tercüman kapsamda yok; alıcıların görüşmeleri aksayabilir.','Kapsama ekleyin.'));return a;},
+    res:v=>bads(SC.hiz.steps[1].chk(v)).length?[['bad','Sözleşme kapsamı teklifle çelişiyor; kuruluş imzalamaz.']]:[['ok','Sözleşme onaylandı; iş başladı.']]},
+   {t:'Özbek alıcı daveti',real:'h-davet',btn:'Daveti gönder',
+    ex:'Seçildikten sonra Özbek alıcıları etkinliğe davet edersiniz. Kabul eden alıcı sayısı Türk firmaların görüşme ihtiyacını karşılamalı.',
+    f:[{k:'davet',l:'Davet edilen alıcı',t:'num'},{k:'kabul',l:'Kabul eden alıcı',t:'num'}],
+    chk:v=>{const a=[];if(nm(v,'kabul')>nm(v,'davet'))a.push(B(`Kabul eden (${nm(v,'kabul')}) davet edilenden (${nm(v,'davet')}) fazla olamaz.`,'Davet sayısını artırın veya kabul sayısını düzeltin.'));if(nm(v,'kabul')<nm(v,'hedef'))a.push(B(`Alıcı sayısı ${nm(v,'kabul')}; her firma ${nm(v,'hedef')} farklı alıcıyla görüşecekse en az ${nm(v,'hedef')} gerekir.`,'Daha çok alıcı davet edin.'));else if(nm(v,'kabul')<12)a.push(W('Alıcı sayısı Türk firma sayısından (12) az; bazı firmalar daha az görüşür.','Davet sayısını artırın.'));if(nm(v,'davet')&&nm(v,'kabul')/nm(v,'davet')<.4)a.push(W('Kabul oranı %40 altında.','Davet metnini ve zamanını gözden geçirin.'));return a;},
+    res:v=>[[bads(SC.hiz.steps[2].chk(v)).length?'bad':'ok',`${nm(v,'davet')} alıcıya davet gitti; ${nm(v,'kabul')} kabul.`]]},
+   {t:'B2B eşleştirme ve program',real:'h-esles',btn:'Programı kuruluşa gönder',
+    ex:'12 Türk firmayı alıcılarla eşleştirir, 15 dakikalık programı kurar ve kuruluş onayına gönderirsiniz. Masa, saat ve gün sayısı programın kapasitesini belirler.',
+    f:[{k:'hedef',l:'Firma başına görüşme',t:'num'},{k:'masa',l:'Masa sayısı',t:'num'},{k:'saat',l:'Günlük görüşme saati',t:'num'},{k:'gun',l:'Gün sayısı',t:'num'},{k:'slot',l:'Görüşme süresi (dk)',t:'sel',o:[[10,'10'],[15,'15'],[20,'20'],[30,'30']]},{t:'html',h:v=>{const c=cap(nm(v,'masa'),nm(v,'saat'),v.slot,nm(v,'gun')),p=12*nm(v,'hedef');return `<div class="sm-der"><small>Kapasite / planlanan görüşme</small><b class="${p>c?'bad':'ok'}">${c} / ${p}</b></div>`;}}],
+    chk:v=>{const a=[],c=cap(nm(v,'masa'),nm(v,'saat'),v.slot,nm(v,'gun')),p=12*nm(v,'hedef'),al=nm(v,'kabul');if(p>c)a.push(B(`Planlanan ${p} görüşme, kapasite ${c}.`,`Masa sayısını ${Math.ceil(p/(c/Math.max(nm(v,'masa'),1)||1))}’e çıkarın, günlük saati veya gün sayısını artırın.`));if(al&&nm(v,'masa')>al)a.push(B(`Aynı anda ${nm(v,'masa')} masa var ama alıcı ${al}; bir alıcı iki masada olamaz.`,'Masa sayısını alıcı sayısına eşitleyin veya alıcı davet edin.'));if(+v.slot!==15)a.push(W('Platform standardı 15 dakikalık görüşmedir.','Süreyi 15 dakikaya alın.'));return a;},
+    res:v=>bads(SC.hiz.steps[3].chk(v)).length?[['bad','Program kuruldu ama kapasite veya alıcı sayısı yetmiyor; kuruluş düzeltme ister.']]:[['ok',`Program kuruluş onayına gitti: ${12*nm(v,'hedef')} görüşme.`]]},
+   {t:'Etkinlik günü ve kiosk',real:'h-gun',btn:'Günü kaydet',
+    ex:'Giriş, salon ve çıkış kioskları görüşmeleri otomatik kaydeder. Gerçekleşen görüşme sayısı programdan fazla olamaz.',
+    f:[{k:'k1',l:'',t:'chk',tx:'Giriş kiosku açık'},{k:'k2',l:'',t:'chk',tx:'Salon kiosku açık'},{k:'k3',l:'',t:'chk',tx:'Çıkış kiosku açık'},{k:'gerc',l:'Gerçekleşen görüşme',t:'num'}],
+    chk:v=>{const a=[],p=12*nm(v,'hedef');[['k1','Giriş'],['k2','Salon'],['k3','Çıkış']].forEach(([k,n])=>{if(!v[k])a.push(W(`${n} kiosku açık değil; görüşmeler otomatik kaydedilmez.`,'Kioskı açın veya sonuçları elle girmeye hazırlanın.'));});if(nm(v,'gerc')>p)a.push(B(`Gerçekleşen ${nm(v,'gerc')} görüşme programdaki ${p} görüşmeden fazla.`,'Sayıyı kiosk kayıtlarına göre düzeltin.'));if(!nm(v,'gerc'))a.push(I('Gerçekleşen görüşme henüz girilmedi.'));return a;},
+    res:v=>[[bads(SC.hiz.steps[4].chk(v)).length?'bad':'ok',`Etkinlik günü kaydedildi: ${nm(v,'gerc')} görüşme gerçekleşti.`]]},
+   {t:'Görüşme sonuçları',real:'h-sonuc',btn:'Sonuçları gönder',
+    ex:'Her görüşmenin sonucunu etkinlikten sonra 7 gün içinde girersiniz.',
+    f:[{k:'sg',l:'Etkinlikten kaç gün sonra girildi',t:'num'},{k:'sgi',l:'Sonucu girilen görüşme',t:'num'}],
+    chk:v=>{const a=[];if(nm(v,'sg')>7)a.push(B(`Sonuçlar ${nm(v,'sg')}. günde girildi; süre 7 gündür.`,'Gerçekte 7. günden önce girin; bu örnekte günü 7 veya altına çekin.'));if(nm(v,'sgi')<nm(v,'gerc'))a.push(B(`${nm(v,'gerc')-nm(v,'sgi')} görüşmenin sonucu girilmedi.`,'Eksik görüşmelerin sonucunu girin.'));return a;},
+    res:v=>[[bads(SC.hiz.steps[5].chk(v)).length?'bad':'ok',bads(SC.hiz.steps[5].chk(v)).length?'Sonuçlar eksik veya geç; kuruluş raporu eksik çıkar.':'Sonuçlar kaydedildi; takip açıldı.']]},
+   {t:'Sonuç raporu',real:'h-rapor',btn:'Raporu kuruma gönder',
+    ex:'Sonuç raporunu kuruluşa gönderirsiniz; rapor önceki adımlarda girdiğiniz sayılardan oluşur.',
+    f:[{k:'rp',l:'',t:'chk',tx:'Sonuç raporu hazır, göndermek istiyorum'}],
+    chk:v=>{const a=[];if(bads(SC.hiz.steps[5].chk(v)).length)a.push(W('Sonuç girişleri eksik veya geç; rapor eksik çıkar.','6. adımı düzeltin.'));if(!v.rp)a.push(I('Rapor henüz gönderime hazır işaretlenmedi.'));return a;},
+    res:v=>v.rp?[['ok','Rapor kuruluşa gitti; kuruluş müşavirliğe iletir.']]:[['info','Rapor taslakta kaldı.']]},
+   {t:'Firma ajanı',real:'h-ajan',btn:'Onayları uygula',
+    ex:'Firma ajanı alıcı adayı önerir ve firma kartlarını doldurur; onayınız olmadan kimseye yazmaz. Önerileri tek tek onaylarsınız.',
+    f:[{t:'mat',k:'ab',l:'Ajanın önerdiği alıcılar',rows:()=>BUY.map((b,i)=>[i,`${b[0]} · uyum ${b[1]}`]),cols:[['ab','Davet gönder']],flat:1}],
+    chk:v=>{const a=[];BUY.forEach((b,i)=>{if(v.ab&&v.ab[i]&&b[1]<80)a.push(W(`${b[0]}: uyum ${b[1]}; düşük uyumlu alıcıya davet israf olur.`,'Onayı kaldırın veya önce firma kartını inceleyin.'));});if(!Object.values(v.ab||{}).some(Boolean))a.push(I('Hiçbir öneri onaylanmadı; ajan kimseye yazmaz.'));return a;},
+    res:v=>[['ok',`${Object.values(v.ab||{}).filter(Boolean).length} alıcıya davet taslağı hazırlandı; siz gönderirsiniz.`]]}
+  ]};
+ function hizPuan(v){const f=Math.min(1,590000/Math.max(nm(v,'fiyat'),1)),g=Math.min(1,nm(v,'gor')/56);return Math.round(45*f+45*g+(v.kiosk?10:4));}
+
+ /* Katılımcı firma */
+ const MT=[['Toshkent Qurilish Savdo'],['Samarqand Build Market'],['Farg\'ona Tom Yopish'],['Namangan Elektro Montaj']];
+ const SLT=[['','Seçin'],...['10:00','10:15','10:30','10:45','12:30','13:00','14:00','14:15','14:30'].map(t=>[t,t])];
+ SC.fir={
+  who:'Anadolu Örme · İnşaat Malzemeleri Ticaret Heyeti',
+  intro:'Katılımcı firma olarak destek durumunu görür, daveti kabul eder, görüşme programınızı izler ve sonuçları bildirirsiniz.',
+  def:()=>({durum:'bekler',kabul:'bekler',dys:0,a1:0,t0:'10:00',t1:'10:00',t2:'',t3:'',bay:'2027-03-20',ay:'3',dur:'',sip:0,konu:'',soru:''}),
+  ok:()=>({durum:'destekli',kabul:'kabul',dys:1,a1:1,t0:'10:00',t1:'10:30',t2:'14:00',t3:'14:30',bay:'2027-03-20',ay:'3',dur:'sip',sip:120,konu:'pazar',soru:'Özbekistan\'da inşaat kimyasalları için gümrük belgeleri hangi sırayla hazırlanır?'}),
+  bad:()=>({durum:'degil',kabul:'kabul',dys:0,a1:1,t0:'10:00',t1:'10:00',t2:'12:30',t3:'13:00',bay:'2027-01-10',ay:'3',dur:'sip',sip:0,konu:'',soru:'yardım'}),
+  steps:[
+   {t:'Destek kararı',real:'df-belge',btn:'Durumu işle',
+    ex:'Katılımcı firma yalnız Bakanlık desteği onaylanmış etkinliklere katılır. Kuruluşun başvurusunda firmanız asil seçilmiş olmalı ve destek durumunuz uygun görünmeli. Burada durumu görürsünüz.',
+    f:[{k:'durum',l:'Destek durumunuz (deneme)',t:'sel',o:[['bekler','Karar bekleniyor'],['destekli','Destekli · EYS-04817'],['degil','Desteğe uygun değil']],w:1}],
+    chk:v=>v.durum==='destekli'?[]:v.durum==='degil'?[B('Desteğe uygun değil; bu etkinliğe katılımcı firma olarak giremezsiniz.','Kuruluşunuzdan başka bir etkinlik için başvuru isteyin veya uygunluk sorununu müşavirliğe sorun (5. adım).')]:[W('Karar henüz yok; davet kabul edilemez.','Kararın karta işlenmesini bekleyin.')],
+    res:v=>v.durum==='destekli'?[['ok','Destek durumunuz görünür: Destekli. Davet sizi bekliyor.']]:[['warn','Destek durumu uygun değil veya bekliyor; sonraki adımlar kısıtlı görünür.']]},
+   {t:'Katılım teyidi',real:'df-etk',btn:'Daveti yanıtla',
+    ex:'Kuruluşun hesap davetini kabul eder, “DYS kaydım var” ve “EK A-1 katılım talep yazımı kuruluşa verdim” kutularını işaretlersiniz. İkisi tamam olmayan firma kesin listeye giremez. Reddederseniz yedek firma devreye girer.',
+    f:[{k:'kabul',l:'Davet',t:'sel',o:[['bekler','Bekliyor'],['kabul','Kabul'],['ret','Reddet']]},{k:'dys',l:'',t:'chk',tx:'DYS kaydım var'},{k:'a1',l:'',t:'chk',tx:'EK A-1 katılım talep yazımını kuruluşa verdim'}],
+    chk:v=>{const a=[];if(v.kabul==='kabul'&&!v.dys)a.push(B('DYS kaydı yok; kesin listeye girilemez.','Bakanlığın Destek Yönetim Sistemi’nde yararlanıcı olarak kayıt olun, sonra kutuyu işaretleyin.'));if(v.kabul==='kabul'&&!v.a1)a.push(B('EK A-1 yazısı kuruluşa verilmedi.','Yazıyı kuruluşa verin (platforma yüklenmez), sonra kutuyu işaretleyin.'));if(v.kabul==='bekler')a.push(W('Davete yanıt vermediniz.','Kabul veya Reddet seçin.'));if(v.kabul==='ret')a.push(I('Reddettiniz; kuruluş yedek firmayı asile alır.'));if(v.durum!=='destekli'&&v.kabul==='kabul')a.push(W('Destek durumunuz onaylı değilken daveti kabul ediyorsunuz.','1. adımı kontrol edin.'));return a;},
+    res:v=>v.kabul==='kabul'?(v.dys&&v.a1?[['ok','Katılımınız teyit edildi; kesin listeye girdiniz.']]:[['bad','Kabul işlendi ama eksik kutu var; kesin listeye giremezsiniz.']]):v.kabul==='ret'?[['info','Davet reddedildi; yedek firma devreye girer.']]:[['warn','Yanıt verilmedi.']]},
+   {t:'Görüşme programım',real:'df-gor',btn:'Programı onayla',
+    ex:'Özbek alıcılarla görüşme saatlerinizi ve masanızı görürsünüz. Çakışan saatler organizasyon firmasına bildirilir. Burada saatleri değiştirerek çakışma ve öğle arası uyarısını deneyebilirsiniz.',
+    f:MT.map((m,i)=>({k:'t'+i,l:m[0],t:'sel',o:SLT})),
+    chk:v=>{const a=[],t=[0,1,2,3].map(i=>v['t'+i]).filter(Boolean),seen={};[0,1,2,3].forEach(i=>{const x=v['t'+i];if(!x)return;if(seen[x]!==undefined)a.push(B(`${MT[seen[x]][0]} ve ${MT[i][0]} aynı saatte (${x}); aynı anda iki masada olunamaz.`,`${MT[i][0]} görüşmesini başka bir saate alın.`));else seen[x]=i;if(x==='12:30'||x==='13:00')a.push(W(`${MT[i][0]} görüşmesi öğle arasında (${x}).`,'Öğle arası dışında bir saat seçin.'));});if(t.length<MT.length)a.push(I(`${MT.length-t.length} görüşmeye saat verilmedi.`));return a;},
+    res:v=>[[bads(SC.fir.steps[2].chk(v)).length?'bad':'ok',bads(SC.fir.steps[2].chk(v)).length?'Çakışma var; organizasyon firması saatleri yeniden düzenler.':'Programınız onaylandı.']]},
+   {t:'Sonuç bildir',real:'df-sonuc',btn:'Sonucu bildir',
+    ex:'Heyetten sonra 3, 6 ve 12. ayda görüşmelerinizin sonucunu bildirirsiniz. 3. ay bildirimi, kart Sonlandı olduktan sonra 17 Mart 2027\'de açılır.',
+    f:[{k:'ay',l:'Dönem',t:'sel',o:[['3','3. ay'],['6','6. ay'],['12','12. ay']]},{k:'bay',l:'Bildirim tarihi',t:'date'},{k:'dur',l:'Durum',t:'sel',o:[['','Seçin'],['sip','Sipariş alındı'],['num','Numune gönderildi'],['sur','Görüşme sürüyor'],['yok','Sonuçsuz']]},{k:'sip',l:'Sipariş tutarı (bin $)',t:'num'}],
+    chk:v=>{const a=[];if(!v.dur)a.push(B('Durum seçilmedi.','Görüşmelerin durumunu seçin.'));if(v.dur==='sip'&&!nm(v,'sip'))a.push(B('“Sipariş alındı” seçili ama tutar girilmedi.','Sipariş tutarını bin $ olarak yazın.'));if(nm(v,'sip')<0)a.push(B('Tutar negatif olamaz.','Pozitif bir değer girin.'));if(v.dur&&v.dur!=='sip'&&nm(v,'sip')>0)a.push(W('Sipariş alınmadığı halde tutar girili.','Durumu “Sipariş alındı” yapın veya tutarı silin.'));if(+v.ay===3&&v.bay<'2027-03-17')a.push(W('3. ay bildirimi 17 Mart 2027\'de açılır; bu tarihte henüz açık değil.','Bildirim tarihini 17 Mart 2027 veya sonrasına alın.'));return a;},
+    res:v=>bads(SC.fir.steps[3].chk(v)).length?[['bad','Bildirim eksik; müşavirlik takip ekranında “gecikti” görünür.']]:[['ok',`${v.ay}. ay sonucu bildirildi; müşavirliğin etki analizine girdi oldu.`]]},
+   {t:'Müşavire sor',real:'df-talep',btn:'Soruyu gönder',
+    ex:'Pazar veya destek hakkında müşavirliğe soru gönderirsiniz; soru müşavirliğin Bilgi talepleri listesine düşer ve cevaplanınca size döner.',
+    f:[{k:'konu',l:'Konu',t:'sel',o:[['','Seçin'],['pazar','Pazar ve alıcı bilgisi'],['destek','Destek ve belge'],['gumruk','Gümrük ve belgeler']]},{k:'soru',l:'Sorunuz',t:'area',w:1}],
+    chk:v=>{const a=[];if(!v.konu)a.push(B('Konu seçilmedi.','Konu kutusundan seçin.'));const n=String(v.soru||'').trim().length;if(!n)a.push(B('Soru boş.','Sorunuzu yazın.'));else if(n<20)a.push(W(`Soru çok kısa (${n} karakter); müşavirlik tekrar sorabilir.`,'Ürün, pazar ve ne öğrenmek istediğinizi yazın.'));return a;},
+    res:v=>bads(SC.fir.steps[4].chk(v)).length?[['bad','Soru gönderilemedi.']]:[['ok','Soru müşavirliğe iletildi; cevap gelince bildirim alırsınız.']]}
+  ]};
+
+ /* ---------- durum ---------- */
+ S.sim=S.sim||{};
+ const st=k=>{if(!S.sim[k])S.sim[k]={s:0,v:SC[k].def(),ap:{},lg:[]};return S.sim[k];};
+ const SEGS={ok:'✓',bad:'!',warn:'!',info:'i'};
+ const li=a=>a.length?a.map(x=>`<li class="${x.l}"><b>${esc(x.m)}</b>${x.fix?`<small>${esc(x.fix)}</small>`:''}</li>`).join(''):'';
+
+ /* ---------- alan çizimi ---------- */
+ const fld=(f,v)=>{
+  if(f.t==='html')return `<div class="sm-f w2">${f.h(v)}</div>`;
+  const val=v[f.k]===undefined?'':v[f.k];
+  if(f.t==='pick'){return `<div class="sm-f w2"><label>${f.l}</label><div class="sm-tb sm-pk">${f.items.map(x=>`<div class="${x[2]?'':'off'}"><b>${esc(x[1])}</b><span>${x[2]?'Destek uygun':'Uygun değil · '+esc(x[3])}</span><select data-f="${f.k}" data-i="${x[0]}">${[['','—'],['asil','Asil'],['yedek','Yedek']].map(([a,b])=>`<option value="${a}" ${(v[f.k]||{})[x[0]]===a?'selected':''}>${b}</option>`).join('')}</select></div>`).join('')}</div><p class="sm-cn">${cnt(v[f.k],'asil')} asil · ${cnt(v[f.k],'yedek')} yedek</p></div>`;}
+  if(f.t==='mat'){const rows=f.rows(v);if(!rows.length)return `<div class="sm-f w2"><label>${f.l}</label><p class="sm-em">${f.empty||'Satır yok.'}</p></div>`;
+   return `<div class="sm-f w2"><label>${f.l}</label><div class="sm-tb sm-mt">${rows.map(([id,n])=>`<div><b>${esc(n)}</b>${f.cols.map(([ck,cl])=>`<label class="sm-ck"><input type="checkbox" data-f="${f.flat?f.k:ck}" data-i="${id}" ${((v[f.flat?f.k:ck]||{})[id])?'checked':''}><span>${cl}</span></label>`).join('')}</div>`).join('')}</div></div>`;}
+  let c='';
+  if(f.t==='sel')c=`<select data-f="${f.k}">${f.o.map(([a,b])=>`<option value="${esc(a)}" ${String(val)===String(a)?'selected':''}>${esc(b)}</option>`).join('')}</select>`;
+  else if(f.t==='num')c=`<input type="number" data-f="${f.k}" value="${val}" step="1">`;
+  else if(f.t==='date')c=`<input type="date" data-f="${f.k}" value="${val}">`;
+  else if(f.t==='area')c=`<textarea data-f="${f.k}" rows="2">${esc(val)}</textarea>`;
+  else if(f.t==='chk')return `<div class="sm-f"><label class="sm-ck"><input type="checkbox" data-f="${f.k}" ${val?'checked':''}><span>${f.tx}</span></label></div>`;
+  else c=`<input type="text" data-f="${f.k}" value="${esc(val)}" placeholder="${esc(f.ph||'')}">`;
+  return `<div class="sm-f${f.w?' w2':''}"><label>${f.l}</label>${c}</div>`;};
+
+ /* ---------- sayfa ---------- */
+ const page=k=>{const sc=SC[k],s=st(k),v=s.v,i=s.s,stp=sc.steps[i],iss=stp.chk(v),bd=bads(iss),wr=warns(iss);
+  const done=sc.steps.filter((x,j)=>s.ap[j]).length;
+  const nowL=bd.length?bd.slice(0,3).map(x=>x.fix):wr.length?wr.slice(0,3).map(x=>x.fix):[];
+  const nxt=sc.steps[i+1];
+  const now=bd.length?`<ol>${nowL.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:wr.length?`<p>Zorunlu hata yok, ama dikkat edilecek yer var:</p><ol>${nowL.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:!s.ap[i]?`<p>Veriler kurallara uygun. <b>${esc(stp.btn)}</b> düğmesine basarak adımı tamamlayın.</p>`:nxt?`<p>Bu adım tamam. Sıradaki: <b>${esc(nxt.t)}</b>. İsterseniz önce başka bir adımı ya da hatalı örneği deneyin.</p><button class="sm-b" data-sm="step" data-v="${i+1}">${esc(nxt.t)} adımına geç</button>`:`<p>Son adımı da tamamladınız. İsterseniz hatalı örneği yükleyip hataların nasıl göründüğüne bakın.</p>`;
+  const rs=s.ap[i];
+  return `<div class="sm" data-sk="${k}">
+  <section class="sm-top"><div class="sm-it">${ic('e-sim')}<div><b>Deneme alanı · ${esc(sc.who)}</b><p>${esc(sc.intro)}</p></div></div>
+   <p class="sm-fr">${pill('Örnek veri','warn')} Hiçbir adım kilitli değil: istediğiniz sırayla, istediğiniz veriyle deneyin, hatalı veri de girebilirsiniz. Veriler gerçek kayıttan ayrıdır; Sıfırla temizler.</p>
+   <div class="sm-tl"><button class="sm-b" data-sm="ok">${ic('check')} Doğru örnekle doldur</button><button class="sm-b" data-sm="bad">${ic('uyari')} Hatalı örnekle doldur</button><button class="sm-b" data-sm="reset">${ic('cycle')} Sıfırla</button><span class="sm-pr">${done}/${sc.steps.length} adım uygulandı</span></div></section>
+  <ol class="sm-st">${sc.steps.map((x,j)=>{const b=bads(x.chk(v)).length,c=s.ap[j]&&!b?'ok':b?'bad':'';return `<li><button class="${j===i?'on ':''}${c}" data-sm="step" data-v="${j}"><i>${c==='ok'?'✓':j+1}</i><span>${esc(x.t)}</span>${b?`<em>${b}</em>`:''}</button></li>`;}).join('')}</ol>
+  <div class="sm-g">
+   <section class="panel sm-wk"><div class="sm-wh"><h2>${i+1}. ${esc(stp.t)}</h2><a href="#${stp.real}" data-go="${stp.real}" class="sm-rl">Gerçek ekranı aç ›</a></div>
+    <div class="sm-fs">${stp.f.map(f=>fld(f,v)).join('')}</div>
+    <div class="sm-ac"><button class="sm-b pri" data-sm="ap">${esc(stp.btn)}</button><span class="muted">Hata olsa da uygulayabilirsiniz; sonucu aşağıda görürsünüz.</span></div>
+    ${rs?`<div class="sm-rs"><h4>Uyguladığınızda ne oldu</h4><ul>${rs.map(([l,m])=>`<li class="${l}"><span>${SEGS[l]||'i'}</span>${esc(m)}</li>`).join('')}</ul></div>`:''}
+   </section>
+   <aside class="sm-bx">
+    <section class="sm-k info"><h3>${ic('bilgi')} Bu adım ne?</h3><p>${esc(stp.ex)}</p></section>
+    <section class="sm-k ${bd.length?'bad':wr.length?'warn':'ok'}"><h3>${ic('uyari')} ${bd.length?`Hatalar (${bd.length})`:wr.length?'Uyarılar':'Hata yok'}</h3>${iss.length?`<ul>${li(iss)}</ul>`:'<p>Bu adımdaki veriler kurallara uygun.</p>'}</section>
+    <section class="sm-k go"><h3>${ic('hedef')} Şimdi ne yapmalısınız?</h3>${now}</section>
+   </aside>
+  </div>
+  ${s.lg.length?`<details class="panel sm-lg"><summary><b>Simülasyon günlüğü</b><small>${s.lg.length} kayıt</small></summary><ol>${s.lg.slice().reverse().map(x=>`<li><b>${esc(x.t)}</b> ${x.r.map(([l,m])=>`<span class="${l}">${esc(m)}</span>`).join(' ')}</li>`).join('')}</ol></details>`:''}
+  </div>`;};
+ Object.entries(RK).forEach(([r,k])=>{V[r]=()=>page(k);});
+
+ const redraw=el=>{const k=el.closest('.sm').dataset.sk;const y=window.scrollY;el.closest('.sm').outerHTML=page(k);window.scrollTo(0,y);};
+ document.addEventListener('change',e=>{const t=e.target;if(!t||!t.dataset||t.dataset.f===undefined||!t.closest||!t.closest('.sm'))return;
+  const k=t.closest('.sm').dataset.sk,s=st(k),val=t.type==='checkbox'?t.checked:t.type==='number'?(t.value===''?'':+t.value):t.value;
+  if(t.dataset.i!==undefined){s.v[t.dataset.f]=s.v[t.dataset.f]||{};if(val===''||val===false)delete s.v[t.dataset.f][t.dataset.i];else s.v[t.dataset.f][t.dataset.i]=val;}else s.v[t.dataset.f]=val;
+  redraw(t);});
+ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-sm]');if(!b||!b.closest('.sm'))return;e.preventDefault();
+  const root=b.closest('.sm'),k=root.dataset.sk,s=st(k),sc=SC[k],a=b.dataset.sm;
+  if(a==='step')s.s=+b.dataset.v;
+  else if(a==='ok'){s.v=sc.ok();toast('Doğru örnek yüklendi; her adımı gezip deneyebilirsiniz');}
+  else if(a==='bad'){s.v=sc.bad();toast('Hatalı örnek yüklendi; hataları kutularda görün');}
+  else if(a==='reset'){S.sim[k]=null;delete S.sim[k];toast('Simülasyon sıfırlandı; gerçek veriye dokunulmadı');redraw(b);return;}
+  else if(a==='ap'){const stp=sc.steps[s.s],r=stp.res(s.v);s.ap[s.s]=r;s.lg.push({t:`${s.s+1}. ${stp.t}`,r});}
+  redraw(b);if(a==='step')window.scrollTo({top:Math.max(0,root.getBoundingClientRect().top+window.scrollY-70),behavior:'auto'});});
+
+ /* menü ikonu */
+ const tl=()=>{try{document.querySelectorAll('.e3-nav [data-go$="-sim"] .m2-tl').forEach(b=>{if(!b.dataset.sm){b.dataset.sm=1;b.innerHTML=ic('e-sim');}});}catch(err){console.error('sim107',err);}};
+ const _d=draw;draw=function(...a){const r=_d.apply(this,a);tl();return r;};
 })();
 
 window.addEventListener('hashchange',route);
