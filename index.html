@@ -4149,7 +4149,7 @@ Object.assign(A,{
  'rp-schadd':()=>{S.rpSch.push({n:RTPL[S.rp.t][0],f:'Her ayın 1\'i, 09:00',to:RTPL[S.rp.t][3],on:true});toast('Rapor her ay otomatik gönderilecek');draw();}
 });
 
-const VER='v109',VERD='29.11.2026';
+const VER='v110',VERD='29.11.2026';
 const CHANGES=[
  ['v109','29.11.2026','Tutarlılık denetimi: aynı etkinlik ve başvuru tüm ekranlarda aynı sayı, tarih ve adla görünür (Hazır Giyim heyeti 14 firma, 21 alıcı, 86 görüşme; destek kararı tarihleri organizasyon seçiminden sonra; Bakanlık takvimi ve görüşleri müşavirlik kayıtlarından; katılımcı firma görüşmeleri B2B programından; Arkın ve Suavi her yerde Ticaret Müşaviri).'],
  ['v108','29.11.2026','Mevzuat ve veri doğrulaması: heyet genelgesinin güncel metni (16.11.2026) esas alındı; asgari firma sayısında 5 firma istisnası (SDŞ, konsorsiyum, 4.–6. bölge), azami 10 gün kuralı, alım heyetinde EK A-9 müşavirlik onayı, yurt dışı belge onayının koşulu (md. 11), yıllık limit güncellemesi (md. 14). Web sitesindeki ülke listesi Bakanlığın resmî toplu listesiyle (27.11.2026) değiştirildi: 114 ülke, 168 ofis; bölge adları Bakanlık sitesindeki bölgeler.'],
@@ -8576,4 +8576,91 @@ try{if(false&&!localStorage.getItem('i360-tour')&&!location.hash){S.tour=0;rende
 })();
 </script>
 
+<style id="v110css">/* v110 · düz menü */
+.v110-nav{display:flex;flex-direction:column;gap:2px;margin-top:4px}
+.v110-nav .m2-s{display:block}
+.v110-nav .m2-top{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;font-size:.9rem;color:#14283f;text-decoration:none}
+.v110-nav .m2-top:hover{background:#eef4fb}
+.v110-nav .m2-top.on{background:#e4eefb;color:#0b3d78;font-weight:600}
+.v110-nav .v110-w{font-style:normal;margin-left:auto;color:#d0643c;font-weight:700;font-size:.8rem}
+.v110-nav .m2-n{flex:none}
+.v110-foot{display:flex;gap:4px;margin:10px 0 0;padding-top:8px;border-top:1px solid #e2eaf4}
+.v110-foot .m2-s{flex:1;display:block}
+.v110-foot .m2-top{padding:6px 8px;font-size:.76rem;color:#51647a;gap:6px;border-radius:8px}
+.v110-foot .m2-top .m2-n{display:none}
+.v110-foot .m2-top .i3k{display:inline-flex;width:16px;height:16px}
+.v110-tabs{margin:2px 0 12px}
+.v110-tabs em{font-style:normal;color:#d0643c;font-weight:700}
+.e3.sbc .v110-nav .m2-top span:not(.m2-n),.e3.sbc .v110-foot .m2-top span:not(.i3k){display:none}
+.v110-nav .m2-top>.i3k{display:none}
+/* Gelen/Giden: kutusuz, tek satır, hafif */
+.m2-hf{border:0!important;background:none!important;box-shadow:none!important;padding:0!important;margin:0 0 10px!important;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.74rem}
+.m2-hf .m2-row{padding:0!important;border:0!important;background:none!important;display:flex;align-items:center;gap:6px}
+</style>
+<script>/* v110 · Sadeleştirme: menü düz ve kısa (grup başlığı = tek madde), alt maddeler ekranın üstünde sekme; Simülasyon/Rehber altta küçük */
+(()=>{
+ const LBL={'m-takvim':'Etkinlik takvimi','m-duyuru':'Duyuru','m-denetim':'Organizasyon seçimleri','m-basvuru':'Başvurulara görüş','m-karar':'Destek kararı',
+  'o-duyuru':'Katılım teyidi','o-program':'B2B program onayı','o-sonuc':'Kapanış raporu','o-rapor':'Raporlarım','o-basvuru':'Heyet başvurusu','o-hizmet':'Organizasyon seçimi',
+  'h-davet':'Özbek alıcı daveti','h-takip':'Etki ve takip','h-raporlar':'Raporlarım','h-gun':'Etkinlik günü',
+  'df-belge':'Destek kararı','df-etk':'Etkinliğim','df-gor':'Görüşme programım','df-sonuc':'Sonuç bildir',
+  'b-takvim':'Etkinlik takvimi','b-gorus':'Görüş ve kararlar','b-etki':'Etki ve katkı','b-rapor':'Raporlar','b-ddenetim':'Destek denetimleri'};
+ /* [yeni ad, [birleşen grup adları]] */
+ const CFG={
+  'Müşavirlik menüsü':[['Etkinlikler',['Etkinlik']],['Plan ve takvim',['Plan','Takvim']],['Başvuru ve duyuru',['Başvuru ve karar','Duyuru']],['Sonuç ve bitiş',['Sonuç ve bitiş']],['Etki ve takip',['Etki ve takip']],['Destek denetimleri',['Destek denetimleri']],['Raporlar ve araştırma',['Bülten ve raporlar','Pazar araştırması']]],
+  'İşbirliği kuruluşu menüsü':[['Etkinlikler',['Etkinlik']],['Başvuru ve seçim',['Başvuru ve teklif']],['Duyuru ve program',['Duyuru','Program']],['Sonuç ve rapor',['Sonuç ve bitiş','Rapor']]],
+  'Organizasyon firması menüsü':[['Etkinlikler',['Etkinlik']],['Teklif ve davet',['Başvuru ve teklif','Duyuru']],['Program',['Program']],['Etkinlik günü',['Etkinlik günü']],['Sonuç ve rapor',['Sonuç ve bitiş','Etki','Rapor']],['Araçlar',['Araçlar']]],
+  'Katılımcı firma menüsü':[['Etkinlikler',['Etkinlik']],['Etkinliğim',['Görüş ve karar','Duyuru','Program']],['Sonuç bildir',['Etki']],['Araçlar',['Araçlar']]],
+  'Bakanlık menüsü':[['Etkinlikler',['Etkinlik']],['Takvim ve görüşler',['Takvim','Görüş ve karar']],['Etki ve raporlar',['Etki','Rapor']]]};
+ const AT=['data-go','data-act','data-v','data-r'];
+ const lbl=el=>{const go=el.dataset.go;if(go&&LBL[go])return LBL[go];const s=[...el.querySelectorAll('span')].filter(x=>!x.classList.contains('i3k')).pop();return (s||el).textContent.trim();};
+ const run=()=>{
+  const nav=document.querySelector('#main .sb-nav');if(!nav||nav.dataset.v110)return;
+  nav.dataset.v110='1';
+  const cfg=CFG[nav.getAttribute('aria-label')]||[];
+  const pano=nav.querySelector('.sb-pano');
+  const info=[...nav.children].filter(x=>x.classList.contains('m2-s')).map(g=>{
+   const top=g.querySelector('.m2-top');const sp=[...top.querySelectorAll('span')].filter(x=>!x.classList.contains('i3k')).pop();
+   const kids=[...g.querySelectorAll('.m2-sl>*')];
+   return {g,top,title:(sp||top).textContent.trim(),items:kids.length?kids:[top],single:!kids.length,icon:(top.querySelector('.m2-n')||{outerHTML:''}).outerHTML,
+    st:(/\b(warn|now|todo|done)\b/.exec(top.className)||[])[1]||'',on:!!g.querySelector('.on')||top.classList.contains('on'),
+    foot:/-(sim|rehber)$/.test(top.dataset.go||'')};});
+  const used=new Set(),flat=[];
+  cfg.forEach(([name,mem])=>{const gs=mem.map(t=>info.find(i=>i.title===t&&!used.has(i))).filter(Boolean);if(!gs.length)return;gs.forEach(i=>used.add(i));
+   flat.push({name,gs});});
+  const foot=info.filter(i=>i.foot);foot.forEach(i=>used.add(i));
+  /* yapılandırmada olmayanlar (güvenlik): tek madde olarak kalır */
+  const order=[];info.forEach(i=>{if(used.has(i)&&!i.foot){const f=flat.find(x=>x.gs.includes(i));if(f&&!order.includes(f))order.push(f);}else if(!used.has(i)){const f={name:(i.single&&LBL[i.top.dataset.go])||i.title,gs:[i]};order.push(f);}});
+  const out=document.createElement('div');out.className='v110-nav';let active=null;
+  order.forEach(f=>{
+   const items=f.gs.flatMap(i=>i.items.map(el=>({el,single:i.single,title:i.title})));
+   const first=items[0].el;const on=f.gs.some(i=>i.on);
+   const st=f.gs.map(i=>i.st);const stt=st.includes('warn')?'warn':st.includes('now')?'now':(st[0]||'');
+   const a=document.createElement('a');a.href='#';a.className='m2-top '+stt+(on?' on':'');
+   AT.forEach(k=>{if(first.hasAttribute(k))a.setAttribute(k,first.getAttribute(k));});
+   if(first.dataset.go)a.href='#'+first.dataset.go;
+   a.title=f.name;a.innerHTML=f.gs[0].icon+'<span>'+f.name+'</span>'+(stt==='warn'?'<em class="v110-w">!</em>':'');
+   const w=document.createElement('div');w.className='m2-s';w.appendChild(a);out.appendChild(w);
+   if(on){const seen=new Set();const its=items.filter(x=>{const k=x.el.dataset.act==='pl-yr'?'pl-yr':x.el.outerHTML;if(seen.has(k))return false;seen.add(k);return true;});
+    active=its.filter(x=>x.el.dataset.go!=='kart-etk-yeni'||its.length<3).map(x=>{const t=document.createElement('button');t.setAttribute('role','tab');
+    AT.forEach(k=>{if(x.el.hasAttribute(k))t.setAttribute(k,x.el.getAttribute(k));});
+    const sel=x.el.classList.contains('on');t.setAttribute('aria-selected',sel);
+    if(x.el.dataset.act==='pl-yr'){t.removeAttribute('data-act');t.removeAttribute('data-v');t.setAttribute('data-go','m-plan');t.setAttribute('aria-selected',S.route==='m-plan');t.textContent='Plan';return t;}
+    t.innerHTML=(x.single&&LBL[x.el.dataset.go]?LBL[x.el.dataset.go]:lbl(x.el))+(/\bwarn\b/.test(x.el.className)?' <em>!</em>':'');return t;});}
+  });
+  const ft=document.createElement('div');ft.className='v110-foot';foot.forEach(i=>ft.appendChild(i.g));
+  nav.innerHTML='';if(pano)nav.appendChild(pano);nav.appendChild(out);nav.appendChild(ft);
+  /* sekmeler */
+  const m=document.querySelector('#main .e3-m');
+  if(m&&!m.querySelector('.v110-tabs')&&active&&active.length>1&&!(S.route==='m-plan')){
+   m.querySelectorAll(':scope>.e3-sub,:scope>.e3-b>.e3-sub').forEach(x=>{if(x.textContent.replace(/\s+/g,'')===active.map(t=>t.textContent).join('').replace(/\s+/g,''))x.remove();});
+   const d=document.createElement('div');d.className='e3-sub v110-tabs';d.setAttribute('role','tablist');active.forEach(t=>d.appendChild(t));
+   const t=m.querySelector(':scope>.e3-t');if(t)t.insertAdjacentElement('afterend',d);else m.insertBefore(d,m.firstChild);
+   if(!d.querySelector('[aria-selected="true"]')){const r=S.route;const c=d.querySelector('[data-go="'+r+'"]');if(c)c.setAttribute('aria-selected','true');}
+  }
+ };
+ const _d=draw;draw=function(...a){const r=_d.apply(this,a);try{run();}catch(e){console.error('v110',e);}return r;};
+ let q=0;new MutationObserver(()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;try{run();}catch(e){console.error('v110',e);}});}).observe(document.body,{childList:true,subtree:true});
+ try{run();}catch(e){}
+})();
+</script>
 </body></html>
