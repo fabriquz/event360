@@ -1,4 +1,8 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><style id="v112css">#kapi112{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#fff,#e8f3fb);font:14px -apple-system,BlinkMacSystemFont,sans-serif;color:#0b2540}#kapi112 form{background:#fff;border:1px solid #cfe0ee;border-radius:12px;padding:28px 26px;width:min(340px,88vw);box-shadow:0 8px 30px rgba(11,37,64,.12);text-align:center}#kapi112 h1{font-size:1.15rem;margin:0 0 4px}#kapi112 p{margin:0 0 16px;color:#5b7186;font-size:.85rem}#kapi112 input{width:100%;box-sizing:border-box;padding:10px 12px;font-size:1rem;border:1px solid #9db8cf;border-radius:8px;text-align:center;letter-spacing:.15em}#kapi112 button{margin-top:12px;width:100%;padding:10px;border:0;border-radius:8px;background:#0b5cab;color:#fff;font-size:.95rem;cursor:pointer}#kapi112 .hata{color:#c0392b;font-size:.82rem;min-height:1.1em;margin-top:8px}</style>
+<div id="kapi112"><form autocomplete="off"><h1>event360.ai</h1><p>Platforma girmek için parolayı yazın.</p><input id="kapi112p" type="password" inputmode="numeric" placeholder="Parola" autofocus aria-label="Parola"><button type="submit">Giriş</button><div class="hata" id="kapi112h" role="alert"></div></form></div>
+<script>(function(){var K='20230704',g=document.getElementById('kapi112');try{if(sessionStorage.getItem('e360ok')===K){g.remove();return}}catch(e){}
+g.querySelector('form').addEventListener('submit',function(e){e.preventDefault();var i=document.getElementById('kapi112p');if(i.value.trim()===K){try{sessionStorage.setItem('e360ok',K)}catch(x){}g.remove()}else{document.getElementById('kapi112h').textContent='Parola yanlış.';i.value='';i.focus()}});})();</script>
+
 <title>event360.ai Prototip</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -4149,8 +4153,13 @@ Object.assign(A,{
  'rp-schadd':()=>{S.rpSch.push({n:RTPL[S.rp.t][0],f:'Her ayın 1\'i, 09:00',to:RTPL[S.rp.t][3],on:true});toast('Rapor her ay otomatik gönderilecek');draw();}
 });
 
-const VER='v110',VERD='29.11.2026';
+const VER='v114',VERD='07.12.2026';
 const CHANGES=[
+ ['v114','07.12.2026','Tüm ekran taraması: iki ayrı sekme şeridi tek şerit oldu; art arda ⓘ Bilgi kutuları tek kutuda; ana sayfada Yapılacaklar açık; etkinlik kartında 10 adım tek sırada; rolde görünmeyen kartların uyarısı artık görünür; giriş kartları hizalandı; müşavirlik tanımlarında ölçme dili kalktı; küçük ekranda taşan kutular düzeltildi; eski Heyetler ekranındaki eksik tarih kalktı. v111 kolay kullanım katmanı v113 ile birleşti.'],
+ ['v113','30.11.2026','Dünya sayfası şimdilik gizlendi: site doğrudan Özbekistan (Taşkent Ticaret Müşavirliği) sayfasıyla açılır; "T.C. Ticaret Bakanlığı" geri bağlantısı ve ülke seçici kaldırıldı. Dünya sayfasının kodu korundu, daha sonra geri açılabilir.'],
+ ['v112','30.11.2026','Platform girişine parola kapısı eklendi: site açılırken parola sorulur, doğru girilince oturum boyunca bir daha sorulmaz.'],
+ ['v111','29.11.2026','Kolay kullanım: her ekranda tek cümlelik Şimdi satırı, bilgi kutuları ⓘ altında, Gelen/Giden kapalı, ikincil kutular kapalı.'],
+ ['v110','29.11.2026','Menü sadeleştirme: düz menü, alt maddeler ekran üstünde sekme.'],
  ['v109','29.11.2026','Tutarlılık denetimi: aynı etkinlik ve başvuru tüm ekranlarda aynı sayı, tarih ve adla görünür (Hazır Giyim heyeti 14 firma, 21 alıcı, 86 görüşme; destek kararı tarihleri organizasyon seçiminden sonra; Bakanlık takvimi ve görüşleri müşavirlik kayıtlarından; katılımcı firma görüşmeleri B2B programından; Arkın ve Suavi her yerde Ticaret Müşaviri).'],
  ['v108','29.11.2026','Mevzuat ve veri doğrulaması: heyet genelgesinin güncel metni (16.11.2026) esas alındı; asgari firma sayısında 5 firma istisnası (SDŞ, konsorsiyum, 4.–6. bölge), azami 10 gün kuralı, alım heyetinde EK A-9 müşavirlik onayı, yurt dışı belge onayının koşulu (md. 11), yıllık limit güncellemesi (md. 14). Web sitesindeki ülke listesi Bakanlığın resmî toplu listesiyle (27.11.2026) değiştirildi: 114 ülke, 168 ofis; bölge adları Bakanlık sitesindeki bölgeler.'],
  ['v107','28.11.2026','Simülasyon alanı: her rolün menüsünde (Kullanım rehberi üstünde). Eğitim değil, örnek verilerle serbest deneme: kilitli adım, zorunlu sıra ve deneme sınırı yok. Her adımda üç kutucuk: adımı açıklayan, hataları gösteren, şimdi ne yapılacağını söyleyen. Doğru ve hatalı örnek yükleme, Sıfırla. Veriler gerçek kayıttan ayrı.'],
@@ -4220,7 +4229,7 @@ const CHANGES=[
  ['v40','14.11.2026','Organizatör yerine Düzenleyici kurum (birlik, oda, dernek); yeni Hizmet alımı adımı: müşavirliğin tanımladığı firmalardan en az 3 teklif, iş planı puanı ve seçim gerekçesi; müşavirlikte Hizmet seçimi denetimi; Rol değiştir menüsü aynı işi diğer rolün ekranında açar, her adımda çıktının gittiği rol gösterilir'],
  ['v39','14.11.2026','Kullanıcı girişleri ve roller: Müşavirlik, Organizatör, Destekli firma (yalnızca Bakanlık desteği alanlar) ve Bakanlık (salt okunur); her rolün kendi menüsü ve akışı; Roller ve akışlar şeması'],
  ['v38','14.11.2026','Ajanlar müşavirlik rolüne göre güncellendi: Firma, Eşleştirme, Etkinlik, Duyuru ve Teyit ajanları kaldırıldı (bu işler organizatörün). Yeni süreç ajanları: Plan (anlaşma → hedef → yıllık plan, boşluk uyarısı), Takvim (fuar takvimleri, bireysel fuar katılımı, destek kararları, çakışma), Başvuru (takvim + pazar + plan kontrolü, gerekçeli görüş taslağı), Pazar araştırma (sektör araştırması, müşavir onayı), Kayıt (organizatör, kiosk, fuar ve firma verisini toplar). Takip, Etki ve Rapor ajanları Bakanlığa raporlama odağına çekildi. Her adım sayfasındaki ajan şeridi yeni ajanları gösterir.'],
- ['v37','14.11.2026','Müşavirlik rolüne göre yeni menü: müşavirlik organizatör değil; etkinlikleri takvime dönüştürür, başvurulara görüş verir, pazarı ajanlarla araştırır, kayda alır, ölçer ve Bakanlığa raporlar. Ana menü: Plan → Takvim → Başvuru → Pazar → Kayıt → Takip → Etki → Rapor. Takvim (açılış sayfası): Bakanlık destekli ve desteksiz bütün etkinlikler, türler (Özbekistan\'a gelen ticaret heyeti, B2B, Türkiye\'ye giden alım heyeti, fuar milli katılımı, bireysel fuar katılımı, saha gezisi, seminer, online), hedef bağı, görüş bekleyen başvurular kesikli. Başvurular ve görüş: kurum başvurusu, takvim çakışması, pazar araştırması skoru, yıllık plan uyumu, Uygun / Şartlı uygun / Uygun değil önerisi, ajanın taslak görüş yazısı, imzalayıp Bakanlığa ve kuruma gönderme; uygunsa takvime girer. Pazar araştırması: ajanların sektör araştırmaları, müşavir onayı. Etkinlik kayıtları: her etkinliğin dosyası, organizatörden ve kiosktan gelen veriler; bireysel fuar katılımlarında katılan Türk firma sayısı ve destek / hibe alanlar. Kurumlar ve organizatörler rehberi. Harita, firma evreni, eşleştirme, B2B tur planı ve etkinlik tasarlama Tüm menü → Organizatör alanı altına taşındı.'],
+ ['v37','14.11.2026','Müşavirlik rolüne göre yeni menü: müşavirlik organizatör değil; etkinlikleri takvime dönüştürür, başvurulara görüş verir, pazarı ajanlarla araştırır, kayda alır, sonuçları izler ve Bakanlığa iletir. Ana menü: Plan → Takvim → Başvuru → Pazar → Kayıt → Takip → Etki → Rapor. Takvim (açılış sayfası): Bakanlık destekli ve desteksiz bütün etkinlikler, türler (Özbekistan\'a gelen ticaret heyeti, B2B, Türkiye\'ye giden alım heyeti, fuar milli katılımı, bireysel fuar katılımı, saha gezisi, seminer, online), hedef bağı, görüş bekleyen başvurular kesikli. Başvurular ve görüş: kurum başvurusu, takvim çakışması, pazar araştırması skoru, yıllık plan uyumu, Uygun / Şartlı uygun / Uygun değil önerisi, ajanın taslak görüş yazısı, imzalayıp Bakanlığa ve kuruma gönderme; uygunsa takvime girer. Pazar araştırması: ajanların sektör araştırmaları, müşavir onayı. Etkinlik kayıtları: her etkinliğin dosyası, organizatörden ve kiosktan gelen veriler; bireysel fuar katılımlarında katılan Türk firma sayısı ve destek / hibe alanlar. Kurumlar ve organizatörler rehberi. Harita, firma evreni, eşleştirme, B2B tur planı ve etkinlik tasarlama Tüm menü → Organizatör alanı altına taşındı.'],
  ['v36','14.11.2026','Üst menü ferahladı: dar ekranlarda (1280 pikselin altı) süreç adımları eşit genişlikte 8 sütuna yayılır, ikon üstte ve ad altta okunaklı durur; telefonda 4 × 2. Plan 2027, Destek araçları, Ajanlar ve Tüm menü ikon olarak sıkışmak yerine ikinci satırda yazılı görünür. Yön çiftinde ülke adları dar ekranda da kalır.'],
  ['v35','14.11.2026','Sade üst menü: üç katlı üst bölüm iki ince satıra indi. En üstte logo, “İhracatçı ülke Türkiye → Alıcı pazar Özbekistan” yön çifti, dil, sıradaki etkinlik ve kullanıcı; ayrı bayrak satırı ve yön şeridi kaldırıldı. Alt satırda süreç adımları kutusuz, ok işaretsiz sekmeler (bulunulan adım renkli alt çizgi, tamamlananlar renkli ikon); Plan 2027, Destek araçları, Ajanlar ve Tüm menü sağda sade bağlantılar. Müşavirlik ekibi: Ticaret Müşaviri Suavi, Ticaret Müşaviri Arkın.'],
  ['v34','14.11.2026','B2B kiosk (Etkinlik adımında ayrı modül): B2B günü uçtan uca buradan izlenir. Kiosk ekranları TR/RU/UZ ve dokunmatik: giriş (yaka kartı QR, masa ve kişisel ajanda), salon ekranı (tur, saat, geri sayım, masalar), çıkış değerlendirmesi (alıcı Türk firmayı 5 soruda puanlar, devam isteği ve olası sipariş; Türk firma alıcının ciddiyetini puanlar; 30 sn işlem yoksa başa döner). Canlı takip: kayıt → giriş → görüşmede → tamamlanan → değerlendirilen → takip istenen, salon durumu, canlı akış, 4 cihaz. Firma performansı: skor formülü, sıralama, rozet, zayıf boyuta göre gelişim önerisi (Pazar, Finans, Akademi), alıcı ciddiyeti, devam yanıtlarını takibe aktarma. Akış ve şema: 8 adımlı akış, 9 tabloluk veri şeması, kiosk API\'si, tek parça kurulum. Tek parça kiosk modu: #kiosk adresi platform arayüzü olmadan tam ekran açılır.'],
@@ -4503,7 +4512,7 @@ VU['m-rapor']=()=>{const R=S.urp,L=URL_[R.lang];const real=UDEAL.filter(d=>['sö
  <div class="rp-kpi"><div><small>${L.k[0]}</small><b>${usd(real)}</b></div><div><small>${L.k[1]}</small><b>${usd(net)}</b></div><div><small>${L.k[2]}</small><b>${usd(pipe)}</b></div></div>
  <h3>${L.s2}</h3><div class="rp-bars">${Object.entries(sec).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div><span>${USEC[k]||tag(k)}</span><i style="width:${v/mx*100}%;background:#0099b5"></i><b>${usd(v)}</b></div>`).join('')}</div>
  <h3>${L.s3}</h3><table class="rp-t"><thead><tr><th>UZ</th><th>TR</th><th></th><th class="r">USD</th></tr></thead><tbody>${UDEAL.map(d=>`<tr><td>${esc(UF(d[0]).sn)}</td><td>${esc(UB(d[1]).sn)}</td><td>${d[2]}</td><td class="r">${usd(d[3])}</td></tr>`).join('')}</tbody></table>
- <p class="rp-df">ihracat360 · ${esc(DIRS.uz.org)} · örnek veri</p></article></div></div>`;};
+ <p class="rp-df">event360.ai · ${esc(DIRS.uz.org)} · örnek veri</p></article></div></div>`;};
 
 /* aksiyonlar */
 A['u-ev']=el=>{S.uEv=el.dataset.v;go('m-heyet');};
@@ -5875,7 +5884,7 @@ var UZEV=(()=>{
   const src=[['Katılımcı listesi',KU(e.org).sn,done||e.st==='hazirlik'],['Program ve B2B ajandası',KU(e.org).sn,done||e.st==='hazirlik'],['Kiosk değerlendirmeleri','B2B kiosk',done||e.kiosk],['Görüşme sonuçları (etkinlik sonu)','Organizasyon firması + firmalar',done],['3/6/12. ay takip anketi','Müşavirlik',done],[e.dest?'Harcama ve destek belgeleri':'Faaliyet özeti',e.dest?KU(e.kur).sn+' → Bakanlık':KU(e.org).sn,done]];
   if(e.bf)src.splice(0,6,['Türk katılımcı listesi','Fuar düzenleyicisi + firma beyanı',true],['Destek / hibe kararları ('+(e.bf.pr||'—')+')','Ticaret Bakanlığı',e.bf.des>0],['Fuar sonrası firma anketi','Müşavirlik',done],['3/6/12. ay takip anketi','Müşavirlik',done]);
   const steps=e.bf?['Fuar tespiti','Katılımcı listesi','Destek kontrolü','Fuar','Sonuç','Rapor']:['Plan','Takvim','Başvuru ve teklif','Görüş ve karar','Duyuru','Program','Etkinlik günü','Sonuç ve bitiş','Etki','Rapor'];const cur=done?8:e.st==='hazirlik'?5:e.bf?2:2;
-  return head('Etkinlik kayıtları','Her etkinliğin dosyası: kim düzenliyor, destek durumu, hedefi, organizasyon firmasından ve kiosktan gelen veriler ve sonuçlar. Müşavirlik etkinliği düzenlemese de kaydeder, ölçer ve raporlar.',`<button class="btn" data-go="m-heyetler">${ic('list')} Etkinlik listesi</button>`)+
+  return head('Etkinlik kayıtları','Her etkinliğin dosyası: kim düzenliyor, destek durumu, hedefi, organizasyon firmasından ve kiosktan gelen veriler ve sonuçlar. Müşavirlik etkinliği düzenlemese de kaydeder ve sonuçlarını izler.',`<button class="btn" data-go="m-heyetler">${ic('list')} Etkinlik listesi</button>`)+
   `<div class="ky-grid"><section class="panel ky-list">${EVT.map(x=>`<button class="bs-it ${x.id===e.id?'on':''}" data-act="rl-ev" data-v="${x.id}"><span class="tk-dot" style="background:${TY[x.ty][2]}"></span><span class="grow"><b>${esc(x.n)}</b><small>${fd(x.d)} · ${esc(x.city)}</small></span>${stP(x)}</button>`).join('')}</section>
   <div class="stack"><section class="panel">${sec(esc(e.n),`${esc(TY[e.ty][0])} · ${fd(e.d)}${e.d2?' – '+fd(e.d2):''} · ${esc(e.city)}`,e.dest?pill('Bakanlık destekli','ok'):pill('Desteksiz',''))}
    <div class="ky-steps">${steps.map((s,i)=>`<span class="${i<cur?'d':i===cur?'c':''}"><i>${i<cur?ic('check'):i+1}</i>${s}</span>`).join('')}</div>
@@ -5912,7 +5921,7 @@ var UZEV=(()=>{
   {l:'Takvim',i:'cal',c:'#0d78cf',p:[['m-takvim','Etkinlik takvimi']],t:'Etkinlik takvimi',d:'Bakanlık destekli ve desteksiz bütün etkinlikler tek takvimde. Müşavirlik etkinlikleri takvime dönüştürür; diğer bütün bölümler bu takvime göre çalışır.',in:'Yıllık plan, onaylı başvurular',out:'Yıllık etkinlik takvimi',cta:[['doc','Başvurular','m-basvuru'],['hedef','Plan 2027','m-plan']],kpi:()=>[[EVT.filter(e=>e.d>='2027').length,'2027 etkinliği'],[EVT.filter(e=>e.d>='2027'&&e.dest).length,'Bakanlık destekli'],[BAS.filter(a=>!S.rol.sent[a.id]).length,'görüş bekliyor']]},
   {l:'Başvuru',i:'doc',c:'#8a6fd6',p:[['m-basvuru','Başvurular ve görüş']],t:'Başvurular ve görüş',d:'Türkiye\'den kurumların heyet başvuruları takvime ve sektörün pazar araştırmasına göre incelenir. Müşavirlik onay verir ya da görüş bildirir; görüş Bakanlığa iletilir.',in:'Kurum başvurusu, takvim, pazar araştırması',out:'Müşavirlik görüşü · uygunsa takvime',cta:[['cal','Takvim','m-takvim'],['search','Pazar araştırması','m-arastirma']],kpi:()=>[[BAS.length,'başvuru'],[BAS.filter(a=>!S.rol.sent[a.id]).length,'görüş bekliyor'],[Object.keys(S.rol.sent).length,'gönderildi']]},
   {l:'Pazar',i:'search',c:'#139a83',p:[['m-arastirma','Pazar araştırması']],t:'Pazar araştırması',d:'Müşavirlik sektör ve ürün fırsatlarını araştırır. Başvuru görüşleri, yıllık plan ve raporlar bu araştırmalara dayanır.',in:'Ticaret verisi, mevzuat, saha bilgisi',out:'Onaylı sektör araştırmaları',cta:[['chart','Ürün fırsatları','m-pazar'],['plus','Yeni araştırma','act:rl-newrs']],kpi:()=>[[RS.length,'araştırma'],[RS.filter(r=>r.st==='onay').length,'onaylı'],[RS.filter(r=>r.st!=='onay').length,'süren']]},
-  {l:'Kayıt',i:'list',c:'#2f9e6e',p:[['m-kayit','Etkinlik kayıtları'],['m-heyetler','Etkinlik listesi'],['m-kiosk','B2B kiosk verisi']],x:['m-heyet'],t:'Etkinlik kayıtları',d:'Her etkinliğin dosyası: düzenleyen, destek, hedef, organizasyon firmasından ve kiosktan gelen veriler. Müşavirlik düzenlemediği etkinliği de kayda alır ve ölçer.',in:'Takvimdeki etkinlikler, organizasyon firması verisi, kiosk',out:'Doğrulanmış etkinlik ve görüşme verisi',cta:[['yildiz','B2B kiosk','m-kiosk'],['users','Kurumlar','m-kurum']],kpi:()=>[[EVT.length,'etkinlik dosyası'],[EVT.filter(e=>e.st==='tamam').length,'tamamlandı'],[EVT.filter(e=>e.st==='hazirlik').length,'hazırlıkta']]},
+  {l:'Kayıt',i:'list',c:'#2f9e6e',p:[['m-kayit','Etkinlik kayıtları'],['m-heyetler','Etkinlik listesi'],['m-kiosk','B2B kiosk verisi']],x:['m-heyet'],t:'Etkinlik kayıtları',d:'Her etkinliğin dosyası: düzenleyen, destek, hedef, organizasyon firmasından ve kiosktan gelen veriler. Müşavirlik düzenlemediği etkinliği de kayda alır ve sonuçlarını izler.',in:'Takvimdeki etkinlikler, organizasyon firması verisi, kiosk',out:'Doğrulanmış etkinlik ve görüşme verisi',cta:[['yildiz','B2B kiosk','m-kiosk'],['users','Kurumlar','m-kurum']],kpi:()=>[[EVT.length,'etkinlik dosyası'],[EVT.filter(e=>e.st==='tamam').length,'tamamlandı'],[EVT.filter(e=>e.st==='hazirlik').length,'hazırlıkta']]},
   {...FLOW[5],l:'Takip'},{...FLOW[6]},{...FLOW[7]}];
  const NFX=[['Plan','План','Reja'],['Takvim','Календарь','Taqvim'],['Başvuru','Заявки','Arizalar'],['Pazar','Рынок','Bozor'],['Kayıt','Записи','Yozuvlar'],['Takip','Мониторинг','Kuzatuv'],['Etki','Эффект','Taʼsir'],['Rapor','Отчёт','Hisobot']];
  FLOW.length=0;NF.forEach(x=>FLOW.push(x));
@@ -5952,7 +5961,7 @@ var UZEV=(()=>{
  /* ---------- Roller ---------- */
  const R={
   mus:{n:'Müşavirlik',c:'#1f6fc5',i:'shield',who:'T.C. Taşkent Ticaret Müşavirliği',
-   d:'Takvimi kurar, başvurulara görüş verir, pazarı araştırır, faaliyetleri kayda alır, ölçer ve Bakanlığa raporlar.',
+   d:'Takvimi kurar, başvurulara görüş verir, pazarı araştırır, faaliyetleri kayda alır, sonuçları izler ve Bakanlığa iletir.',
    kim:'Ticaret Müşaviri Suavi, Ticaret Müşaviri Arkın',gir:'Kurumsal e-posta, iki adımlı doğrulama',
    users:[['mus','SU','Suavi','Ticaret Müşaviri'],['uzm','AR','Arkın','Ticaret Müşaviri']],
    menu:[['m-plan','Plan','flag','Hedefler ve Plan 2027'],['m-takvim','Takvim','cal','Etkinlik takvimi'],['m-basvuru','Başvuru','doc','Başvurulara görüş, hizmet seçimi denetimi'],['m-arastirma','Pazar','globe','Sektör araştırması (ajanlarla)'],['m-kayit','Kayıt','upload','Organizasyon firması ve firma verisi'],['m-takip','Takip','cycle','3/6/12 ay sonuçlar'],['m-etki','Etki','chart','Destek karşılığı ihracat'],['m-rapor','Rapor','dl','Bakanlığa rapor'],['m-sim','Simülasyon','flask','Örnek verilerle deneme alanı'],['m-rehber','Rehber','grid','Kullanım rehberi']]},
@@ -6393,14 +6402,14 @@ var UZEV=(()=>{
   <section class="ws-in ws-sec ws-evg"><div><h2 class="ws-h2">5N1K</h2>${n5(e,1)}<h2 class="ws-h2">Program</h2><ol class="ws-prog">${e.prog.map(p=>`<li><time>${p[0]}</time><span>${tr(p[1])}</span></li>`).join('')}</ol></div>
   <aside class="ws-box"><span class="ws-st ${e.dur.includes('açık')?'ok':''}">${e.dur}</span><dl><dt>Kontenjan</dt><dd>${e.kont}</dd><dt>Destek</dt><dd>${e.dest}</dd><dt>Düzenleyen</dt><dd>${tr(e.kim.split('.')[0].replace('Düzenleyen: ',''))}</dd></dl>
    <button class="ws-btn" data-act="ws-door" data-v="${e.ty==='alim'?'etk':'etk'}">${e.ty==='fuar'?'Stand listesi':'Katılım için başvur'} →</button><button class="ws-btn ghost" data-act="ws-door" data-v="alici">Özbek alıcı kaydı (RU · UZ)</button><button class="ws-btn ghost" data-act="ws-cal">${ic('cal')} Takvime ekle</button>
-   <p class="ws-src">Başvurular düzenleyen kuruma yapılır. Müşavirlik etkinliği kayda alır, sonuçları 3., 6. ve 12. ayda ölçer.</p></aside></section>`;};
+   <p class="ws-src">Başvurular düzenleyen kuruma yapılır. Müşavirlik etkinliği kayda alır, sonuçları 3., 6. ve 12. ayda izler.</p></aside></section>`;};
  const pgNews=()=>`<section class="ws-in ws-sec">${crumb('Haberler')}<h1 class="ws-h1">Haberler</h1><p class="ws-lede">Anlaşmalar, hedefler ve biten etkinliklerin sonuçları.</p><div class="ws-ng">${NW.map(n=>nwCard(n)).join('')}</div><h2 class="ws-h2">Duyurular</h2>${duyList(9)}</section>`;
  const pgNew=(id,w)=>{const NL=w?WNW:NW,n=NL.find(x=>x.id===id);if(!n)return pgNews();return `<article class="ws-in ws-art">${crumb(n.k,['hab','Haberler'])}<span class="ws-k">${n.k}</span><h1>${tr(n.t)}</h1><p class="ws-lede">${tr(n.o)}</p><small class="ws-by">${n.d} · Kaynak: ${n.s}${n.ok?'':' · örnek içerik'}</small><div class="ws-cvw ws-artc">${cover(n.cv,'a'+n.id)}</div>${n.x.map(p=>`<p>${tr(p)}</p>`).join('')}
   <div class="ws-rel"><span class="ws-eb">İlgili</span>${NL.filter(x=>x.id!==id).slice(0,3).map(x=>nwCard(x,1)).join('')}</div></article>`;};
  const pgDuy=()=>`<section class="ws-in ws-sec">${crumb('Duyurular')}<h1 class="ws-h1">Duyurular</h1><p class="ws-lede">Son başvuru tarihleri, webinarlar ve kayıtlar.</p>${duyList(9)}</section>`;
  const pgTic=()=>`<section class="ws-in ws-sec">${crumb('Ticaret ve hedefler')}<h1 class="ws-h1">Ticaret ve hedefler</h1>${trade()}<h2 class="ws-h2">Etkinliklerin katkısı</h2>${results()}</section>`;
- const pgKat=()=>`<section class="ws-in ws-sec">${crumb('Nasıl katılırım')}<h1 class="ws-h1">Nasıl katılırım?</h1><p class="ws-lede">Etkinlikleri birlikler, odalar ve organizasyon firmaları düzenler. Müşavirlik takvimi yapar, başvurulara görüş verir ve sonuçları ölçer.</p>${doors(0)}
-  <h2 class="ws-h2">Bir heyet nasıl ilerler?</h2><ol class="ws-flow">${[['Takvim','Müşavirlik yılın etkinlik takvimini ve odak sektörleri yayınlar.'],['Başvuru','Kurum heyet başvurusu yapar; müşavirlik pazar verisine göre görüş verir, Bakanlık destek kararını verir.'],['Duyuru','Onaylanan etkinlik bu sitede yayınlanır; firmalar kuruma başvurur.'],['Görüşmeler','Organizasyon firması görüşmeleri düzenler ve sonuçları girer.'],['Sonuç','Müşavirlik 3., 6. ve 12. ayda sipariş ve sözleşmeleri ölçer, Bakanlığa raporlar.']].map((s,i)=>`<li><span>${i+1}</span><b>${s[0]}</b><p>${s[1]}</p></li>`).join('')}</ol></section>`;
+ const pgKat=()=>`<section class="ws-in ws-sec">${crumb('Nasıl katılırım')}<h1 class="ws-h1">Nasıl katılırım?</h1><p class="ws-lede">Etkinlikleri birlikler, odalar ve organizasyon firmaları düzenler. Müşavirlik takvimi yapar, başvurulara görüş verir ve sonuçları izler.</p>${doors(0)}
+  <h2 class="ws-h2">Bir heyet nasıl ilerler?</h2><ol class="ws-flow">${[['Takvim','Müşavirlik yılın etkinlik takvimini ve odak sektörleri yayınlar.'],['Başvuru','Kurum heyet başvurusu yapar; müşavirlik pazar verisine göre görüş verir, Bakanlık destek kararını verir.'],['Duyuru','Onaylanan etkinlik bu sitede yayınlanır; firmalar kuruma başvurur.'],['Görüşmeler','Organizasyon firması görüşmeleri düzenler ve sonuçları girer.'],['Sonuç','Müşavirlik 3., 6. ve 12. ayda sipariş ve sözleşmeleri izler, Bakanlığa iletir.']].map((s,i)=>`<li><span>${i+1}</span><b>${s[0]}</b><p>${s[1]}</p></li>`).join('')}</ol></section>`;
  /* ülke seçilmeden: kapı sayfası */
  const pgGate=()=>{const q=(S.wsQ||'').toLocaleLowerCase('tr');const g={};CC.filter(x=>!q||x[1].toLocaleLowerCase('tr').includes(q)).forEach(x=>(g[x[5]]=g[x[5]]||[]).push(x));return `
   <section class="ws-gate"><div class="ws-in"><span class="ws-eb">Ticaret müşavirlikleri</span><h1>Hangi pazardaki Türk ihracat etkinliklerini takip ediyorsunuz?</h1><p>Her müşavirlik kendi ülkesindeki ticaret heyetlerini, alım heyetlerini, fuar katılımlarını ve sonuçlarını burada duyurur.</p>
@@ -6415,7 +6424,7 @@ var UZEV=(()=>{
   {id:'w3',cc:'sa',ty:'alim',gun:'20',ay:'NİS',yil:'2027',n:'Suudi Gıda Alım Heyeti',nerede:'İstanbul',kont:'örnek',dur:'Ön duyuru'},
   {id:'w4',cc:'ng',ty:'heyet',gun:'18',ay:'MAY',yil:'2027',n:'Tarım Makineleri Ticaret Heyeti',nerede:'Lagos',kont:'örnek',dur:'Ön duyuru'},
   {id:'w5',cc:'br',ty:'heyet',gun:'07',ay:'HAZ',yil:'2027',n:'Otomotiv Yan Sanayi Ticaret Heyeti',nerede:'São Paulo',kont:'örnek',dur:'Ön duyuru'}];
- const WNW=[{id:'g1',k:'Dış ticaret',cv:'ticaret',d:'Ocak 2026',t:'Türkiye\'nin 2025 ihracatı 273,4 milyar dolarla rekor kırdı',o:'Mal ihracatı 2025\'te tarihin en yüksek seviyesine ulaştı; dış ticaret hacmi 638,9 milyar doları aştı.',x:['Ticaret Bakanlığı verilerine göre Türkiye\'nin mal ihracatı 2025 yılında 273,4 milyar dolar oldu ve yıllık bazda rekor kırıldı.','Ticaret müşavirlikleri, bulundukları ülkelerdeki heyet ve fuar katılımlarının ihracata katkısını bu platformda ölçüp Bakanlığa raporluyor.'],s:'Ticaret Bakanlığı',ok:1},
+ const WNW=[{id:'g1',k:'Dış ticaret',cv:'ticaret',d:'Ocak 2026',t:'Türkiye\'nin 2025 ihracatı 273,4 milyar dolarla rekor kırdı',o:'Mal ihracatı 2025\'te tarihin en yüksek seviyesine ulaştı; dış ticaret hacmi 638,9 milyar doları aştı.',x:['Ticaret Bakanlığı verilerine göre Türkiye\'nin mal ihracatı 2025 yılında 273,4 milyar dolar oldu ve yıllık bazda rekor kırıldı.','Ticaret müşavirlikleri, bulundukları ülkelerdeki heyet ve fuar katılımlarının ihracata katkısını bu platformda izleyip Bakanlığa iletiyor.'],s:'Ticaret Bakanlığı',ok:1},
   {id:'g2',k:'Yurt dışı teşkilatı',cv:'b2b',d:'15 Kasım 2026',t:'Müşavirlik sayfaları Taşkent ile yayına başladı',o:'Her ticaret müşavirliği kendi ülkesindeki heyetleri, alım heyetlerini ve sonuçlarını kendi sayfasında duyuracak.',x:['Ticaret müşavirlikleri için hazırlanan ortak altyapının ilk sayfası Taşkent Ticaret Müşavirliği oldu.','Diğer müşavirlikler pilot değerlendirmesinden sonra sırayla eklenecek.'],s:'Ticaret Bakanlığı',ok:0},
   {...NW[0],id:'g3',k:'Özbekistan'},
   {id:'g4',k:'Destek',cv:'plan',d:'10 Aralık 2026',t:'2027 yılı ticaret heyeti başvuru dönemi açıldı',o:'Birlikler, odalar ve dernekler 2027 heyet başvurularını hedef ülkedeki müşavirliğin takvimine göre yapacak.',x:['Başvurular platform üzerinden yapılır; hedef ülkedeki müşavirlik pazar verisine göre görüş verir, destek kararını Bakanlık verir.'],s:'Ticaret Bakanlığı',ok:0},
@@ -7788,7 +7797,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
 /* v87 · Platform girişi sade: önce "Kim olarak giriyorsunuz?" 5 rol kartı; kart seçilince yalnız o rolün giriş yolu açılır (müşavirlik ve Bakanlık e-Devlet, işbirliği kuruluşu kurum listesi + kod, organizasyon ve katılımcı firma davetli e-posta + kod); her kartta prototip tek tık girişi */
 (()=>{
  const RL=[
-  ['mus','Müşavirlik','musavir','Etkinlikleri izler, ölçer, Bakanlığa raporlar','edv',[['Suavi','Ticaret Müşaviri','mus'],['Arkın','Ticaret Müşaviri','uzm']]],
+  ['mus','Müşavirlik','musavir','Etkinlikleri izler, firmaları destekler, sonuçları Bakanlığa iletir','edv',[['Suavi','Ticaret Müşaviri','mus'],['Arkın','Ticaret Müşaviri','uzm']]],
   ['org','İşbirliği kuruluşu','kurum','Heyete başvurur, organizasyon firmasını seçer','kur',[['Hakan Demir','Kayseri Ticaret Odası','']]],
   ['hiz','Organizasyon firması','organizator','Teklif verir, B2B programını yürütür','mail',[['Bekzod Aliyev','İpek Yolu Organizasyon','']]],
   ['fir','Katılımcı firma','ihracatci','Etkinliğe katılır, sonuçlarını görür','mail',[['Elif Yıldız','Erciyes Yapı Kimya','']]],
@@ -7799,7 +7808,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
  const left=()=>`<aside class="lg-l g87-l"><div class="lg-lw"><div class="lg-brand">event<b>360</b>.ai</div><p class="lg-tag">Yapay zekâ destekli etkinlik yönetim sistemi</p>
    <ul>${[['cal','Heyet, alım heyeti ve fuar katılımı tek takvimde'],['check','Görüşmeden siparişe kadar sonuç takibi'],['chart','Etki ve rapor tek tıkla, Bakanlığa hazır']].map(([i,t])=>`<li>${ic(i)}<span>${t}</span></li>`).join('')}</ul>
    <div class="lg-org"><span class="ws-fl">🇺🇿</span><span><b>Taşkent Ticaret Müşavirliği</b><small>T.C. Ticaret Bakanlığı Yurt Dışı Teşkilatı</small></span></div></div></aside>`;
- const cards=()=>`<div class="g87-hd"><h1>Kim olarak giriyorsunuz?</h1><p>Rolünüzü seçin; yalnız size ait giriş yolu açılır. Parola yoktur.</p></div>
+ const cards=()=>`<div class="g87-hd"><h1>Kim olarak giriyorsunuz?</h1><p>Rolünüzü seçin; yalnız size ait giriş yolu açılır.</p></div>
   <div class="g87-grid">${RL.map(([k,n,i,d,m,P])=>`<div class="g87-c g87-${k}"><button class="g87-cb" data-act="g87-r" data-v="${k}"><span class="g87-ic">${ic(i)}</span><span class="g87-tx"><b>${n}</b><small>${d}</small></span><span class="g87-ar">${ic('chev')}</span></button>
    <div class="g87-demo">${P.map((p,j)=>`<button data-act="g87-d" data-v="${k}" data-j="${j}">${ic('user')}${esc(p[0])}</button>`).join('')}</div></div>`).join('')}</div><p class="g87-pn">${ic('bilgi')} Prototip: renkli isme tıklayınca kod beklemeden o kişi olarak girersiniz.</p>`;
  const step=()=>{const L=S.lg,R=rr(L.r),[k,n,i,d,m,P]=R;let b='';
@@ -8661,6 +8670,153 @@ try{if(false&&!localStorage.getItem('i360-tour')&&!location.hash){S.tour=0;rende
  const _d=draw;draw=function(...a){const r=_d.apply(this,a);try{run();}catch(e){console.error('v110',e);}return r;};
  let q=0;new MutationObserver(()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;try{run();}catch(e){console.error('v110',e);}});}).observe(document.body,{childList:true,subtree:true});
  try{run();}catch(e){}
+})();
+</script>
+<style id="v113css">/* v113: dünya sayfası geçici gizli; yalnız Özbekistan sayfası. Kod silinmedi: kaynak/uz113.js içindeki UZ_ONLY=false ve bu CSS kaldırılırsa geri gelir. */
+.ws-ay[data-act="ws-c"]{pointer-events:none;cursor:default}
+.ws-ay[data-act="ws-c"] b{display:none}
+.ws-ay[data-act="ws-c"] span{font-weight:600}
+.ws-cs{display:none!important}
+</style>
+<script>(()=>{const UZ_ONLY=true;if(!UZ_ONLY)return;
+ const _s=V['site'];
+ V['site']=(...a)=>{if(!S.lg)S.siteC='uz';return _s(...a);};
+ if(_s&&_s._in)V['site']._in=_s._in;
+ if(!S.lg&&(S.route==='site'||!S.route)){S.siteC='uz';}
+ if(!location.hash||location.hash==='#site'||location.hash==='#site-dunya'||location.hash==='#site-kita'){try{history.replaceState(null,'','#site-uz');}catch(e){}if(typeof route==='function'){try{route();}catch(e){}}}
+ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href="#site"],a[href="#site-dunya"],a[href="#site-kita"]');if(a&&!S.lg){e.preventDefault();e.stopImmediatePropagation();}},true);
+})();
+</script>
+<style id="kolay111css">/* v111 */
+.e3-t .v111-do{display:flex;align-items:center;gap:10px;margin:8px 0 0!important;padding:9px 14px;background:#eaf3fd;border-radius:12px;font-size:.95rem;color:#0b2545;max-width:none!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;-webkit-line-clamp:unset!important;display:flex!important}
+.v111-do b{flex:none;background:#0d6fc6;color:#fff;border-radius:999px;padding:2px 10px;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase}
+.v111-do span{font-weight:600;min-width:0}
+.k96-all{display:none!important}
+.v111-ln{border:0!important;background:none!important;padding:0!important;margin:0 0 8px!important;display:block!important}
+.v111-ln>summary{cursor:pointer;list-style:none;font-size:.76rem;color:#5f7387;display:inline-flex;align-items:center;gap:6px;padding:2px 0}
+.v111-ln>summary::-webkit-details-marker{display:none}
+.v111-ln>summary::before{content:"›";transition:transform .15s}
+.v111-ln[open]>summary::before{transform:rotate(90deg)}
+.v111-ln[open]{display:flex!important;flex-wrap:wrap;gap:4px 18px}
+.v111-ln[open]>summary{width:100%}
+.v111-i{margin:0 0 10px}
+.v111-i>summary{cursor:pointer;list-style:none;display:inline-block;font-size:.78rem;color:#2a5fb0;background:#e8f0fb;border-radius:999px;padding:3px 12px}
+.v111-i>summary::-webkit-details-marker{display:none}
+.v111-i[open]>summary{margin-bottom:8px}
+</style>
+<script>/* v111 · Kolay kullanım: her ekranda tek cümlelik "ne yapacaksınız", bilgi kutuları ⓘ altında, Gelen/Giden kapalı, ikincil kutular kapalı */
+(()=>{
+ const NE={
+  'kart-etk':'Etkinliği seçin, adımını kartta görün. Yenisi için üstteki düğmeyi kullanın.','kart-etk-son':'Biten etkinliklerin sonuç kartlarına bakın.','kart-etk-arsiv':'Arşive alınan etkinlikler burada durur.','kart-kul':'Kullanıcı kartlarını görün.','kart-fir':'Firma kartlarını inceleyin.',
+  'm-plan':'Hedef yılı planını inceleyin, sonra “Planı onayla”ya basın.','m-takvim':'Takvimdeki etkinliği seçin; tarih ve başvuru çağrısını buradan yönetin.','m-denetim':'Kuruluşun seçtiği organizasyon firmasını kontrol edin.','m-basvuru':'Görüş bekleyen başvuruyu seçin, görüşünüzü yazıp gönderin.','m-karar':'Bakanlığın destek kararını etkinlik kartına işleyin.','m-duyuru':'Katılımcı listesi kapandıysa duyuruyu yayınlayın.',
+  'm-kayit':'Gelen sonuç kayıtlarını onaylayın.','m-bitis':'Tüm kayıtlar tamamsa etkinliği “Sonlandı” yapın.','m-izleme':'Heyet izleme formunu doldurun.','m-takip':'Gecikenlere hatırlatma gönderin, yeni sonuçları kaydedin.','m-etki':'3, 6 ve 12 aylık etkiyi inceleyin.',
+  'm-ddenetim':'Destek tespitlerini onaylayın, raporu hazırlayın.','m-belge':'Bekleyen belgeleri tek tek onaylayın.','m-erapor':'Hazır raporu gözden geçirip Bakanlığa gönderin.','m-rapor':'Dönemi seçin, önizlemeyi kontrol edin, raporu indirin veya gönderin.','m-bulten':'İçeriği seçin, kendinize test gönderin, sonra gönderin.','m-arastirma':'Pazar notlarını güncel tutun.','m-talep':'Gelen soruları cevaplayın.',
+  'o-basvuru':'Yeni heyet başvurusunu doldurun ya da başvurunuzun durumuna bakın.','o-hizmet':'Teklifleri karşılaştırıp organizasyon firmasını seçin.','o-duyuru':'Katılım teyidi veren firmaların listesini kontrol edip kapatın.','o-program':'B2B programını inceleyin ve onaylayın.','o-sonuc':'Etkinlikten sonra kapanış raporunu hazırlayın.','o-rapor':'Raporlarınızı buradan açın.',
+  'h-teklif':'Açık etkinliklere teklif verin.','h-is':'Sözleşme ve iş durumunu izleyin.','h-davet':'Özbek alıcıları davet edin, kabul durumunu izleyin.','h-katilim':'Katılacak Türk firmaların listesini kontrol edin.','h-esles':'Firmaları seçin, eşleştirin, 15 dakikalık programı onaya sunun.','h-gun':'Etkinlik günü masa ve kiosk düzenini hazırlayın.','h-sonuc':'Görüşme sonuçlarını girin.','h-rapor':'Sonuç raporunu kuruma gönderin.','h-takip':'Kart sonlanınca alıcılara hatırlatma gönderin.','h-raporlar':'Raporlarınızı buradan açın.','h-ajan':'Firma ajanından öneri alın.','h-uzevren':'Özbek firma evrenini inceleyip alıcı adayı seçin.','h-paket':'Paketinizi görün, gerekirse yükseltin.',
+  'df-belge':'Destek kararınızın durumuna bakın.','df-etk':'Katıldığınız etkinliği ve tarihleri görün.','df-gor':'Görüşme programınızı ve masa numaranızı görün.','df-sonuc':'Görüşmeden sonra sonuçlarınızı bildirin.','df-ddenetim':'Destek denetim durumunuza bakın.','df-talep':'Sorunuzu müşavirliğe yazın.','df-pazar':'Özbekistan pazar bilgisini okuyun.',
+  'b-takvim':'Etkinlik takvimini izleyin.','b-gorus':'Müşavirlik görüşlerine ve kararlara bakın.','b-etki':'Etki ve katkı sonuçlarını izleyin.','b-rapor':'Raporları açın.','b-ddenetim':'Destek denetim raporlarını inceleyin.'};
+ const seen={};document.addEventListener('click',e=>{if(e.target.closest('.k96-p>.panel-h'))seen[S.route]=1;},true);
+ const run=()=>{
+  const m=document.querySelector('#main .e3-m');if(!m)return;
+  const r=S.route,txt=NE[r];
+  const t=m.querySelector(':scope>.e3-t');
+  if(t&&txt&&!t.querySelector('.v111-do')){
+   const p=t.querySelector('div>p');const d=document.createElement('p');d.className='v111-do';
+   d.innerHTML='<b>Şimdi</b><span></span>';d.lastChild.textContent=txt;
+   if(p)p.replaceWith(d);else{const h=t.querySelector('h1');if(h)h.insertAdjacentElement('afterend',d);}
+  }
+  /* Gelen / Giden kapalı */
+  const hf=m.querySelector(':scope>.m2-hf:not(.v111-ln)');
+  if(hf){const dt=document.createElement('details');dt.className='m2-hf v111-ln';const sm=document.createElement('summary');sm.textContent='Bu adım kimden gelir, kime gider';dt.appendChild(sm);[...hf.childNodes].forEach(n=>dt.appendChild(n));hf.replaceWith(dt);}
+  const b=m.querySelector(':scope>.e3-b');if(!b)return;
+  /* bilgi kutuları → ⓘ */
+  b.querySelectorAll(':scope>*,:scope>*>*').forEach(el=>{
+   if(el.dataset.v111||el.closest('.v111-i,details,button,table'))return;
+   if(el.tagName==='DETAILS'||el.querySelector('button,input,select,textarea,.btn'))return;
+   const cs=getComputedStyle(el);if(cs.borderTopStyle!=='dashed'||cs.borderTopWidth==='0px')return;
+   if(el.innerText.length>420)return;el.dataset.v111='1';
+   const dt=document.createElement('details');dt.className='v111-i';const sm=document.createElement('summary');sm.textContent='ⓘ Bilgi';
+   el.replaceWith(dt);dt.appendChild(sm);dt.appendChild(el);});
+  /* ikincil kutular: yalnız ana iş açık (form / bekleyen iş), kalanı kapalı; kullanıcı kendi açıp kapayana dek her yeni çizimde */
+  if(!seen[r]&&!b.dataset.v111p){const ps=[...b.querySelectorAll('.k96-p')].filter(x=>!x.closest('.k96-p .k96-p'));
+   if(ps.length>=3){b.dataset.v111p='1';setTimeout(()=>{
+    const main=ps.filter(p=>p.querySelector(':scope>:not(.panel-h) :is(input,select,textarea)')||p.querySelector(':scope>:not(.panel-h) :is(.pill.warn,.pill.now,.pill.bad)'));
+    const keep=new Set(main.length?main:[ps[0]]);
+    ps.forEach(p=>{if(!p.isConnected||keep.has(p))return;if(!p.classList.contains('k96-c')){p.classList.add('k96-c');const h=p.querySelector(':scope>.panel-h');if(h)h.setAttribute('aria-expanded','false');}});},300);}}
+ };
+ const _d=draw;draw=function(...a){const x=_d.apply(this,a);try{run();}catch(e){console.error('v111',e);}return x;};
+ let q=0;new MutationObserver(()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;try{run();}catch(e){console.error('v111',e);}});}).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+<style id="duzelt114css">/* v114 · Tarama düzeltmeleri */
+.kk-sg{grid-template-columns:repeat(10,minmax(0,1fr))!important;gap:3px}
+.kk-sg li{font-size:.62rem}
+/* tek sekme şeridi */
+.e3-sub.v114-gone{display:none!important}
+/* bilgi kutusu birleşik */
+.v111-i .v114-sep{border:0;border-top:1px dashed #cfe0ee;margin:8px 0}
+/* ana sayfa: açık Yapılacaklar kutusu boşluk bırakmasın */
+.pn-c[open]>summary{border-bottom:1px solid #e6eef6}
+.panel-h .btns{align-items:center;align-self:center}
+.panel-h .btns .btn{align-self:center;height:auto}
+@media (max-width:1180px){
+ .e3-b [class*="-grid"]>*,.e3-b .stack>*,.ky-grid>*,.bs-grid>*{min-width:0}
+ .s95w{flex-wrap:wrap;max-width:100%}
+ .s95w select,.s95w .s95{max-width:100%;min-width:0}
+}
+@media (max-width:900px){.bs-grid,.ky-grid{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:760px){
+ .e3-m,.e3-b,.e3-b>*,.panel,.bs-grid,.bs-list,.k85-inbox,.tk-year,.tk-m,.k96-p,.k96-bar{min-width:0;max-width:100%;box-sizing:border-box}
+ .bs-grid,.tk-year,.kk-g,.kk-tl{grid-template-columns:minmax(0,1fr)!important}
+ .e3-b select,.e3-b input,.e3-b textarea,.s95,.s95w{max-width:100%;min-width:0;box-sizing:border-box}
+ .e3-b .btn,.e3-b button{max-width:100%}
+ .e3-b table{display:block;overflow-x:auto;max-width:100%}
+ .e3-sub{overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .e3-sub button{flex:none}
+ .kk-sg{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+ .kk-sg li span{display:block}
+ .kk-hd .btn,.kk-hd button{margin-top:4px}
+ .pn-2,.pn-col{grid-template-columns:minmax(0,1fr)!important}
+ .panel-h{flex-wrap:wrap}
+ .panel-h .btns{flex-wrap:wrap;max-width:100%;min-width:0}
+ .panel-h>div{min-width:0}
+ .panel-h>div:first-child{flex:1 1 200px}
+ .kk-hd>*,.kk-ac{min-width:0;max-width:100%}
+ .kk-ac{flex-wrap:wrap}
+ .e3-b .li{flex-wrap:wrap}
+ .e3-b .li>.grow{min-width:0;flex:1 1 160px}
+}
+.g87-grid{align-items:stretch}.g87-c{height:100%}
+.g87-grid>.g87-c{margin-top:0!important}
+</style>
+<script>/* v114 · Tarama düzeltmeleri: tek sekme şeridi, tek ⓘ Bilgi, pano açılışı, eski rota verisi, boş değer bildirimi */
+(()=>{
+ try{if(typeof DELEGS!=='undefined')DELEGS.forEach(d=>{if(!d.deadline)d.deadline='—';});}catch(e){}
+ const tog={};document.addEventListener('click',e=>{if(e.target.closest('.pn-c>summary'))tog[S.route]=1;},true);
+ const run=()=>{
+  const m=document.querySelector('#main .e3-m');if(!m)return;
+  /* iki sekme şeridi → tek şerit */
+  const a=m.querySelector(':scope>.e3-sub.v110-tabs');
+  if(a){m.querySelectorAll(':scope>.e3-sub:not(.v110-tabs):not(.v114-gone)').forEach(o=>{
+    o.querySelectorAll('button[data-go]').forEach(bt=>{if(![...a.children].some(x=>x.dataset.go===bt.dataset.go))a.appendChild(bt.cloneNode(true));});
+    o.classList.add('v114-gone');});}
+  /* kilit mesajı (rolde görünmeyen kart) ⓘ altına gizlenmesin */
+  m.querySelectorAll('details.v111-i').forEach(d=>{const l=d.querySelector('.kk-lock');if(l){l.removeAttribute('data-v111');d.replaceWith(l);}});
+  /* art arda ⓘ Bilgi kutuları → tek kutu */
+  m.querySelectorAll('details.v111-i').forEach(d=>{
+    const n=d.nextElementSibling;
+    if(n&&n.matches&&n.matches('details.v111-i')){
+      const hr=document.createElement('hr');hr.className='v114-sep';d.appendChild(hr);
+      [...n.childNodes].forEach(c=>{if(c.tagName!=='SUMMARY')d.appendChild(c);});n.remove();}});
+  /* ana sayfa: Yapılacaklar ve Yaklaşan etkinlikler açık gelsin (kullanıcı dokunana dek) */
+  if(/-pano$/.test(S.route)&&!tog[S.route]&&!m.dataset.v114o){
+    const ds=[...m.querySelectorAll('details.pn-c:not(.m2-ch)')];
+    if(ds.length){m.dataset.v114o='1';ds.slice(0,2).forEach(d=>{d.open=true;});}}
+ };
+ const _d=draw;draw=function(...a){const x=_d.apply(this,a);try{run();}catch(e){console.error('v114',e);}return x;};
+ let q=0;new MutationObserver(()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;try{run();}catch(e){console.error('v114',e);}});}).observe(document.body,{childList:true,subtree:true});
+ /* Veri gir: boş değerde açıklama */
+ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-act="kk-vg"]');if(!b)return;const v=document.querySelector('[data-kv-v]');if(v&&!v.value.trim())toast('Önce değeri veya kısa notu yazın');},true);
 })();
 </script>
 </body></html>
