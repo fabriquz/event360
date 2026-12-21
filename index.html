@@ -25,6 +25,28 @@
 @media(max-width:620px){.tdt-share{flex-direction:column;height:auto}.tdt-share span{padding:8px 10px;flex:none!important}.tdt-cards{grid-template-columns:1fr}.tdt-hero{flex-direction:column}.tdt-hb>div{grid-template-columns:100px 1fr 74px 44px}}
 .tdt-scope{margin-top:14px;border:1px solid #cfdcea;border-left:4px solid #7a4fc4;background:var(--sunk);border-radius:10px;padding:10px 14px;font-size:.82rem}
 </style>
+<style id="gv119">
+.gv{display:flex;flex-direction:column;gap:12px}
+.gv-hero{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;background:linear-gradient(120deg,#e9f6ee,#e4f0fc);border-color:#cfe5d8}
+.gv-hero h2{margin:2px 0 4px;font-size:1.3rem}.gv-hero p{margin:0;color:var(--muted);max-width:68ch;font-size:.86rem}
+.gv-pill{background:#2f9e6e;color:#fff;border-radius:999px;font-size:.72rem;font-weight:600;padding:4px 11px;white-space:nowrap}
+.gv-c>summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.gv-c>summary small{color:var(--muted);font-size:.78rem;flex:1 1 220px}
+.gv-sn{width:24px;height:24px;border-radius:999px;background:#eaf3fd;color:#1f5f9e;display:inline-grid;place-items:center;font-size:.76rem;font-weight:700}
+.gv-h{font-style:normal;font-weight:700;color:#0b2545;background:#eef6ff;border:1px solid #cfe0f2;border-radius:999px;padding:2px 10px;font-size:.8rem;white-space:nowrap}
+.gv-b{padding:12px 4px 4px;display:flex;flex-direction:column;gap:12px}
+.gv-b .kpis{margin:0}
+.gv-ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:.86rem}
+.gv-n{font-size:.76rem;margin:-4px 0 0}
+.gv-src{margin:0;font-size:.8rem;color:var(--muted)}.gv-src a{margin-right:6px;font-weight:600}
+.gv-hb>div{grid-template-columns:minmax(110px,170px) 1fr 54px 52px!important}
+.gv-sl{padding-left:26px}
+.gv-m{margin:6px 0 4px;border:1px solid #cfe5d8;background:#f2faf5;border-radius:8px;padding:5px 7px;display:flex;flex-direction:column;gap:1px;font-size:.66rem;line-height:1.3}
+.gv-m small{font-size:.6rem;text-transform:uppercase;letter-spacing:.04em;color:#2f9e6e;font-weight:700}
+.gv-m b{font-size:.92rem;color:#0b2545}.gv-m span{color:#5d7186}
+.gv-m a{font-weight:600;color:#1f6fc5;text-decoration:none}.gv-m a:hover{text-decoration:underline}
+@media(max-width:620px){.gv-hero{flex-direction:column}}
+</style>
 </head><body><style id="v112css">#kapi112{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#fff,#e8f3fb);font:14px -apple-system,BlinkMacSystemFont,sans-serif;color:#0b2540}#kapi112 form{background:#fff;border:1px solid #cfe0ee;border-radius:12px;padding:28px 26px;width:min(340px,88vw);box-shadow:0 8px 30px rgba(11,37,64,.12);text-align:center}#kapi112 h1{font-size:1.15rem;margin:0 0 4px}#kapi112 p{margin:0 0 16px;color:#5b7186;font-size:.85rem}#kapi112 input{width:100%;box-sizing:border-box;padding:10px 12px;font-size:1rem;border:1px solid #9db8cf;border-radius:8px;text-align:center;letter-spacing:.15em}#kapi112 button{margin-top:12px;width:100%;padding:10px;border:0;border-radius:8px;background:#0b5cab;color:#fff;font-size:.95rem;cursor:pointer}#kapi112 .hata{color:#c0392b;font-size:.82rem;min-height:1.1em;margin-top:8px}</style>
 <div id="kapi112"><form autocomplete="off"><h1>event360.ai</h1><p>Platforma girmek için parolayı yazın.</p><input id="kapi112p" type="password" inputmode="numeric" placeholder="Parola" autofocus aria-label="Parola"><button type="submit">Giriş</button><div class="hata" id="kapi112h" role="alert"></div></form></div>
 <script>(function(){var K='20230704',g=document.getElementById('kapi112');try{if(sessionStorage.getItem('e360ok')===K){g.remove();return}}catch(e){}
@@ -4180,8 +4202,9 @@ Object.assign(A,{
  'rp-schadd':()=>{S.rpSch.push({n:RTPL[S.rp.t][0],f:'Her ayın 1\'i, 09:00',to:RTPL[S.rp.t][3],on:true});toast('Rapor her ay otomatik gönderilecek');draw();}
 });
 
-const VER='v118',VERD='21.12.2026';
+const VER='v119',VERD='22.12.2026';
 const CHANGES=[
+ ['v119','22.12.2026','Etkinlik akışının her adımı için gerçek veri: 10 adım kartında kaynaklı tek rakam ve Ayrıntı bağlantısı; yeni Adım verileri sayfası (#akis-veri): ikili ticaret serisi ve hedefler, Taşkent 2027 fuar takvimi, heyet genelgesi kuralları, Özbekistan ihracat ve ithalat kalemleri, Türk sermayeli işletmelerin dağılımı, gerçek heyetlerde ikili görüşme sayıları, ödeme süreleri, etki ölçümü ve ulusal destek rakamları. Platformdaki örneklerle gerçek veri arasındaki farklar ve doğrulanamayan veriler ayrı listelendi.'],
  ['v118','21.12.2026','Bakan panosu: Bakanlık ana sayfası Türk Devletleri Teşkilatı ticaret panosuna dönüştü (Azerbaycan, Kazakistan, Kırgızistan, Özbekistan; gözlemci Türkmenistan, Macaristan, KKTC). Yıllık ticaret grafiği (ülke ve gösterge seçimli), ülke payları ve karşılaştırma tablosu, ürün kartları, müşavirlik ofisleri, Oca–Tem 2026 rakamları, İhracatçı Birlikleri (EİB) heyet ve Turquality destek toplamları, kaynak listesi. Taşkent örnek özeti altta açılır kutuda.'],
  ['v117','16.12.2026','Tanıtım sitesi sadeleştirildi (apexdev.uz ilhamı, önceki deneme çok yoğun bulundu): ana sayfa yalnız hero, 3 rakam, 3 etkinlik, 3 adım, 3 haber ve tek çağrı bandı; geniş boşluk, 17 px yazı, tek turuncu eylem rengi. Site menüsündeki Etkinlikler, Haberler, Ticaret ve Katılım bağlantıları v113\'ten beri tıklamayı yutuyordu; düzeltildi.'],
  ['v115','09.12.2026','Modül içi etkinleştirme: rakam kutuları, durum satırları, çubuklar ve tablo satırları tıklayınca açılıp ayrıntı, süzme ve ilgili ekran seçenekleri gösterir; boş not Ekle uyarı verir; hiçbir düğme sessiz kalmaz (değişiklik yoksa nedeni söylenir).'],
@@ -6299,6 +6322,107 @@ var UZEV=(()=>{
   };
   Object.assign(A,{'tdt-c':el=>{S.tdtC=el.dataset.v;draw();},'tdt-m':el=>{S.tdtM=el.dataset.v;draw();}});
  }
+ /* v119 · Etkinlik akışının her adımı için gerçek veri (kamuya açık kaynaklar, 21.12.2026) */
+ {
+  const U=(a)=>encodeURI(a);
+  const SRC={
+   1:['T.C. Ticaret Bakanlığı · Özbekistan ülke profili 2026 (TradeMap verisi)',U('https://ticaret.gov.tr/data/5ef20f4213b876b1f88518d8/Özbekistan_2026.pdf')],
+   2:['AA · Türkiye ve Özbekistan ticarette 5 milyar dolarlık hedefe odaklandı, 30.10.2026','https://www.foreks.com/haber/detay/6ae4541f422c786f3f7ad51e/AA/tr/turkiye-ve-ozbekistan-ticarette-5-milyar-dolarlik-hedefe-odaklandi-30-10-26/'],
+   3:['T.C. Ticaret Bakanlığı · Taşkent\'te Türkiye–Özbekistan İş Forumu düzenlendi, 17.06.2026','https://ticaret.gov.tr/haberler/taskentte-turkiye-ozbekistan-is-forumu-duzenlendi'],
+   4:['Advantour · Taşkent fuarları 2027 (tarihler organizatör sitesinden teyit edilmeli)','https://www.advantour.com/uzbekistan/tashkent/exhibitions.htm'],
+   5:['T.C. Ticaret Bakanlığı · Sektörel Ticaret Heyeti ve Alım Heyeti Desteklerine İlişkin Genelge, 16.11.2026',U('https://ticaret.gov.tr/data/63403a7b13b87692b0e3b9cb/Sektörel Ticaret Heyeti ve Alım Heyeti Desteklerine İlişkin Genelge 16.11.2026.pdf')],
+   6:['Özbekistan Ulusal İstatistik Komitesi · Türk sermayeli işletmeler, 1 Ocak 2026','https://stat.uz/en/press-center/news-of-committee/66600-zbekistonda-turkiya-kapitali-ishtirokidagi-korkhonalar-soni-ortib-bormo-da-5'],
+   7:['Foreks · EMİB Özbekistan doğal taş heyeti, 17.09.2026','https://www.foreks.com/haber/detay/6aab9304859c7352877435d8/FRKS/tr/ege-maden-ihracatcilari-birligi-ozbekistan-a-dogal-tas-ihracatinda-1-milyar-dolar-hedefine-odaklandi-17-09-26/'],
+   8:['Foreks · EMİB heyet programı, 08.09.2026','https://www.foreks.com/haber/detay/6a9faa2595016b5817e5709a/FRKS/tr/ege-maden-ihracatcilari-birligi-alimoglu-2026-2030-stratejik-planimizin-ilk-adimini-ozbekistan-da-atiyoruz-08-09-26/'],
+   9:['Foreks · İMİB Yeni Taşkent heyeti, 142 ikili görüşme, 25.11.2026','https://www.foreks.com/haber/detay/6b0688db4b18523914468c85/FRKS/tr/imib-ozbekistan-daki-yeni-taskent-projesi-icin-142-ikili-is-gorusmesi-gerceklestirdi-25-11-26/'],
+   10:['Özbekistan Yatırım ve Dış Ticaret Bakanlığı · Özbek–Türk İş Forumu, 05.05.2026','https://gov.uz/en/miit/news/view/163181'],
+   11:['Boutorat ve Franssen (2023) · Economic missions and firm internationalization, Review of World Economics','https://ideas.repec.org/a/spr/weltar/v159y2023i3d10.1007_s10290-022-00482-1.html'],
+   12:['T.C. Ticaret Bakanlığı · 2025 dış ticaret verileri toplantısı (ihracatçı desteği, Eximbank)','https://ticaret.gov.tr/haberler/ticaret-bakani-bolat-2025-yili-dis-ticaret-verilerinin-aciklandigi-toplantida-konustu'],
+   13:['T.C. Ticaret Bakanlığı · Ekim 2026 dış ticaret verileri','https://ticaret.gov.tr/haberler/2026-yili-ekim-ayi-dis-ticaret-verileri'],
+   14:['T.C. Ticaret Bakanlığı · Sektörel Ticaret Heyeti ve Alım Heyeti Genelgesi, 02.10.2025',U('https://ticaret.gov.tr/data/63403a7b13b87692b0e3b9cb/02.10.2025 tarihli sth genelge.pdf')]
+  };
+  const T=(h,r,nm)=>`<div class="tbl-wrap"><table><thead><tr>${h.map((x,i)=>`<th${nm&&nm.includes(i)?' class="num"':''}>${x}</th>`).join('')}</tr></thead><tbody>${r.map(a=>`<tr>${a.map((x,i)=>`<td${nm&&nm.includes(i)?' class="num"':''}>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const K=a=>`<div class="kpis">${a.map(x=>`<div class="kpi"><div class="kpi-h"><span class="eyebrow">${x[0]}</span></div><div class="v">${x[1]}</div><div class="s">${x[2]||''}</div></div>`).join('')}</div>`;
+  const L=a=>`<ul class="gv-ul">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  const BR=(a,mx,c)=>`<div class="tdt-hb gv-hb">${a.map(x=>`<div><span>${x[0]}</span><div class="rp-bar"><i style="width:${Math.max(2,Math.round(x[1]/mx*100))}%;background:${c}"></i></div><b>${x[1].toLocaleString('tr-TR')}</b><small>%${(x[1]/2137*100).toLocaleString('tr-TR',{maximumFractionDigits:1})}</small></div>`).join('')}</div>`;
+  const BO=[['Taşkent şehri',1305],['Taşkent vilayeti',298],['Semerkant',115],['Fergana',70],['Andican',58],['Cizzak',55],['Buhara',43],['Namangan',43],['Surhanderya',31],['Harezm',30],['Navoi',30],['Sirderya',23],['Kaşkaderya',18],['Karakalpakistan',18]];
+  const TR=[[2005,151,261],[2010,283,861],[2015,489,712],[2020,1154,970],[2023,1873,1209],[2024,2228,1134],[2025,2053,1040]];
+  const f0=v=>v.toLocaleString('tr-TR');
+  const G=[
+   {t:'Plan',h:'$ 3,09 mlr',c:'2025 ikili ticaret · hedef $ 5 mlr',s:'İkili ticaretin gerçek seyri ve resmî hedefler',src:[1,2,3],
+    b:()=>K([['2025 ikili ticaret','$ 3,09 mlr','İhracat 2,05 · ithalat 1,04 · denge +1,01 mlr'],['2026 ilk 9 ay','$ 2,4 mlr','İhracat 1,5 mlr · ithalat 917 mn'],['İlk aşama hedefi','$ 5 mlr','2025\'e göre yaklaşık %62 artış gerekir'],['Orta vade hedefi','$ 10 mlr','hedef yılı açıklanmamış']])
+     +T(['Yıl','Türkiye ihracatı','Türkiye ithalatı','Hacim','Denge'],TR.map(r=>[r[0],f0(r[1]),f0(r[2]),`<b>${f0(r[1]+r[2])}</b>`,(r[1]-r[2]>=0?'+':'−')+f0(Math.abs(r[1]-r[2]))]),[1,2,3,4])
+     +'<p class="muted gv-n">Milyon $, TradeMap. Yıllar: 2005, 2010, 2015, 2020, 2023–2025.</p>'
+     +L(['2025\'te hacim 2024\'e göre %8,0 geriledi (3.362 → 3.093 mn $); 2023–2025 arasında 3,1–3,4 mlr $ bandında kaldı. 5 mlr $ hedefi için yeni bir ivme gerekir.','Özbekistan\'ın 2025 toplam ithalatı 30,4 mlr $; Türkiye payı %6,7 ile Çin (%46,9) ve Kazakistan\'ın (%11,6) ardından 3. sırada. Özbekistan ihracatında Türkiye payı %4,4 (5. pazar).','Planlama için not: Hedef 2027 ekranındaki 4,0 mlr $ ticaret hedefi resmî değildir, varsayımdır. Resmî hedefler 5 ve 10 mlr $; yıl verilmemiştir.'])},
+   {t:'Takvim',h:'14 fuar',c:'Taşkent 2027 · 4 Şub – 22 May',s:'Özbekistan\'da 2027 fuar ve forum takvimi',src:[4,3,10],
+    b:()=>K([['Taşkent 2027 fuarı','14','4 Şubat – 22 Mayıs 2027'],['İlk büyük fuar','UzBuild','16–18 Mar 2027 · 28. edisyon'],['Özbek–Türk İş Forumu','170 firma','5 Mayıs 2026, Taşkent'],['Türkiye–Özbekistan İş Forumu','Haz 2026','5. Taşkent Yatırım Forumu ile birlikte'] ])
+     +T(['Fuar','Tarih','Alan','Edisyon','Takvimdeki örnek'],[
+      ['CAEx Horeca ve UzFPT','4–6 Şub 2027','Gıda, ambalaj, HoReCa','3.','—'],
+      ['<b>UzBuild</b> ve BuildTech','16–18 Mar 2027','İnşaat, yapı makineleri','28.','<span class="pill warn">23–26 Şub 2027</span>'],
+      ['AgroWorld Uzbekistan','24–26 Mar 2027','Tarım','22.','—'],
+      ['<b>UzFood</b>','13–15 Nis 2027','Gıda ve katkı maddeleri','26.','<span class="pill warn">6–8 Nis 2027</span>'],
+      ['O\'zPack','13–15 Nis 2027','Ambalaj','27.','—'],
+      ['TIHE','20–22 Nis 2027','Sağlık','31.','UzMedExpo · 25–27 May 2027 (teyit yok)'],
+      ['Beauty Uzbekistan','20–22 Nis 2027','Güzellik, kozmetik','—','—'],
+      ['WoodTech ve MebelExpo','27–29 Nis 2027','Ağaç işleme, mobilya','23.','—'],
+      ['Power Uzbekistan','12–14 May 2027','Enerji','20. yıl','—'],
+      ['OGU','12–14 May 2027','Petrol ve gaz','29.','—'],
+      ['GETCA','12–14 May 2027','Yeşil enerji','—','—'],
+      ['<b>TextileExpo Uzbekistan</b> (bahar)','18–20 May 2027','Tekstil, hazır giyim','27.','Textile Expo · 3–5 Eyl 2026 (teyit yok)'],
+      ['CAEx Mebel ve Decor','20–22 May 2027','Mobilya, dekor','—','—']])
+     +L(['Tarihler bir seyahat acentesinin listesinden; organizatör sitesinden (ör. uzbuild.uz) teyit edilmeden takvime işlenmemeli.','Sarı etiket: takvimdeki örnek tarih bu listeyle uyuşmuyor. Düzeltme için kullanıcı onayı bekleniyor.'])},
+   {t:'Başvuru ve teklif',h:'En az 8 firma',c:'başvuru ≥ 1 ay önce · hedef ülke +20 puan',s:'Heyet başvurusunun gerçek kuralları (16.11.2026 genelgesi)',src:[5],
+    b:()=>K([['En az firma','8','5: 4–6. bölge, SDŞ ve ihracat konsorsiyumu'],['Program süresi','≤ 10 gün','ön heyet ≤ 7 gün (yolculuk hariç)'],['Onay başvurusu','≥ 1 ay önce','DYS · değişiklik ≥ 15 gün, bütçe artışı ≥ 3 gün'],['Hedef ülke payı','+20 puan','hedef ülke ve sektör birlikte: ek +5 puan']])
+     +T(['Kural','Değer','Madde'],[['Konaklama üst sınırı','2.500 ₺ / kişi / gün, oda ve kahvaltı','5(b)'],['Firma başına destekli kişi','2','5(a), 5(b)'],['Uçuş sınıfı','Yalnız ekonomi','6(d)'],['İkili görüşme programı','Zorunlu; yoksa destek yok','6(a)'],['Yalnız fuar ziyareti veya pazar araştırması','Destek dışı','6(e)'],['Kesin katılımcı listesi','En geç 1 gün önce','8(5)'],['Destekli giderler','Ulaşım, konaklama, tercüman, görüşme salonu (yemek hariç), firma eşleştirme, tanıtım','5'],['Limitlerin güncellenmesi','Her Ocak, (TÜFE + ÜFE) / 2','14(1)']])
+     +L(['Temel destek oranı Karar metninde; bu çalışmada okunamadığı için platformda gösterilmiyor.','2.500 ₺ limit 16.11.2026 metnindendir; Ocak güncellemesinden sonra değişir.','Özbekistan\'ın hedef ülke listesinde olup olmadığı doğrulanamadı; +20 puan yalnız listedeki ülkeler için geçerli.'])},
+   {t:'Görüş ve karar',h:'$ 572 mn',c:'2025 makine ihracatı, en büyük grup',s:'Müşavirlik görüşü için sektör ve pazar verisi',src:[1,14],
+    b:()=>K([['Makine ve mekanik cihaz','$ 572 mn','Türkiye\'nin Özbekistan ihracatı 2025'],['Elektrikli makine','$ 194 mn','2025'],['Plastik','$ 123 mn','2025'],['Türkiye\'nin ithalat payı','%6,7','Özbekistan toplam ithalatı 30,4 mlr $']])
+     +'<div class="tdt-g2"><div><h3 class="tdt-h">Türkiye\'nin Özbekistan\'a ilk 5 ihracat kalemi · 2025</h3>'+T(['GTİP','Ürün','Bin $','Pay'],[['2710','Petrol yağları','38.713','%1,9'],['6802','İşlenmiş yapı taşı','35.303','%1,7'],['7308','Demir-çelik yapı aksamı','33.619','%1,6'],['8421','Filtre ve arıtma makineleri','33.538','%1,6'],['8537','Elektrik kontrol tabloları','32.580','%1,6']],[2,3])
+     +'</div><div><h3 class="tdt-h">Türkiye\'nin Özbekistan\'dan ilk 5 ithalat kalemi · 2025</h3>'+T(['GTİP','Ürün','Bin $','Pay'],[['7408','Bakır tel','259.007','%24,9'],['5205','Pamuk ipliği','134.479','%12,9'],['2601','Demir cevheri','74.641','%7,2'],['3901','Etilen polimerleri','67.967','%6,5'],['7411','Bakır boru','66.959','%6,4']],[2,3])+'</div></div>'
+     +L(['İnşaat heyeti için ilk 5\'te iki kalem var (işlenmiş yapı taşı, demir-çelik yapı aksamı); görüşte bu veri sektör gerekçesi olarak kullanılabilir.','Müşavirlik görüşünde aranan bilgiler: faaliyetin tarihi ve programı, hizmet sağlayıcılar, ülkedeki hizmet piyasa değeri (02.10.2025 genelgesi md. 8(15); 16.11.2026 metninde madde numarası teyit edilmedi).','Pay: ürünün Türkiye\'nin Özbekistan ihracatı içindeki payı.'])},
+   {t:'Duyuru',h:'2.137',c:'Özbekistan\'daki Türk sermayeli işletme',s:'Özbek tarafta duyuru ve davet edilebilecek havuz',src:[6,1,3],
+    b:()=>K([['Türk sermayeli işletme','2.137','1 Oca 2026 · 496 ortak girişim, 1.641 yabancı sermayeli'],['Yabancı sermayeli işletme','18.164','Türkiye 3. sırada (Çin 5.044, Rusya 3.181)'],['Taşkent şehri ve vilayeti','%75','1.603 işletme'],['Türk müteahhit','300+ proje','toplam 9 mlr $ üzeri (Bakan Bolat)']])
+     +'<h3 class="tdt-h" style="margin-top:12px">Türk sermayeli işletmelerin bölgelere dağılımı · 1 Ocak 2026</h3>'+BR(BO,1305,'#0d78cf')
+     +L(['İşletmelerin %61\'i Taşkent şehrinde; Semerkant (115) ve Fergana (70) ilk ikinci kademe.','Bakan Bolat Haziran 2026\'da 2.200\'ü aşkın Türk sermayeli şirketten söz etti; istatistik komitesi 1 Ocak 2026 için 2.137 veriyor (tarih ve kapsam farkı).'])},
+   {t:'Program',h:'11,8 – 20',c:'gerçek heyetlerde firma başına görüşme',s:'Gerçek heyetlerin ikili görüşme sayıları',src:[9,7,8,5],
+    b:()=>K([['İMİB doğal taş · 3–6 Kas 2026','142 görüşme','12 firma · firma başına 11,8'],['EMİB doğal taş · 7–10 Eyl 2026','≈ 300 görüşme','15 firma, 43 Özbek firma · firma başına 20'],['15 dakikalık oturum','3–5 saat','firma başına günlük görüşme yükü'],['Prototipteki örnek','48 görüşme','12 firma · firma başına 4,0']])
+     +T(['Heyet','Türk firması','Özbek firması','İkili görüşme','Firma başına','Özbek firması başına'],[['İMİB doğal taş (Kas 2026)','12','—','142','11,8','—'],['EMİB doğal taş (Eyl 2026)','15','43','≈ 300','20,0','7,0'],['<span class="muted">Prototip: İnşaat heyeti (örnek)</span>','12','14','48','4,0','3,4']],[1,2,3,4,5])
+     +L(['Gerçek heyetlerde karşı taraf karışık: ithalatçı, müteahhit, mimar, tasarımcı, distribütör. Eşleştirme alıcı türünü ayrı göstermeli.','Genelge: ikili görüşme programı yoksa heyet desteklenmez (md. 6(a)).'])},
+   {t:'Etkinlik günü',h:'4 gün',c:'İMİB ve EMİB 2026 programları',s:'Gerçek heyet gününün biçimi',src:[9,8,5,14],
+    b:()=>K([['İMİB programı','4 gün','3–6 Kas 2026 · görüşmeler 4 Kas, Yeni Taşkent gezisi 5 Kas'],['EMİB programı','4 gün','7–10 Eyl 2026 · Taşkent'],['Üst süre','10 gün','program, yolculuk hariç'],['Müşavir izlemesi','EK C-15','yerinde izlenirse (02.10.2025 md. 8(16))']])
+     +L(['İMİB görüşmeleri otel salonunda (Wyndham Tashkent) yaptı; görüşme salonu kirası destek kapsamında, yemek hariç (md. 5(ç)).','Yeni Taşkent: yaklaşık 20.000 hektarlık yeni kent projesi; doğal taş heyetlerinde alıcı grubunun merkezi.','Saha ziyareti program içinde yapılabilir; yalnız fuar ziyareti veya pazar araştırması olan program desteklenmez (md. 6(e)).'])},
+   {t:'Sonuç ve bitiş',h:'3 ay',c:'ödeme başvurusu süresi',s:'Bitiş ve ödeme için yasal süreler',src:[5],
+    b:()=>K([['Ödeme başvurusu','≤ 3 ay','faaliyet bitişinden, DYS (md. 9/1)'],['Eksik tamamlama','3 + 3 ay','bildirimden; bir kez ≤ 3 ay uzatma (md. 10)'],['Kayıt saklama','≥ 10 yıl','md. 15(1)'],['Ödeme yolu','Banka','md. 12(1)']])
+     +L(['Genelge faaliyet veya sonuç raporu için ayrı süre koymuyor. Platformdaki 7 gün (organizasyon firması sonuç girişi) ve 15 gün (kapanış raporu) iç hedeftir, yasal süre değildir.','Yasal süre ödeme başvurusudur; müşavirlik kartı Sonlandı yapıldığında 3 aylık sayaç başlatılabilir.'])},
+   {t:'Etki',h:'+5,4 puan',c:'heyetin pazara giriş olasılığına etkisi',s:'Heyet etkisinin ölçülmüş büyüklüğü ve öncesi referansı',src:[11,7,2],
+    b:()=>K([['Pazara giriş olasılığı','+5,4 puan','heyet katılımı, mal ihracatı'],['İthalat tarafı','+5,8 puan','Hollanda, tüm firmalar, 2008–2017'],['Doğrudan yatırım','+2,3 puan',''],['Hizmet ticareti','Etki yok','istatistiksel olarak anlamlı değil']])
+     +T(['Öncesi referans','Değer','Dönem'],[['EMİB\'in Özbekistan\'a doğal taş ihracatı','$ 11 mn','2025'],['EMİB\'in Özbekistan\'a doğal taş ihracatı','$ 15 mn','Oca–Ağu 2026 (heyetten önce)'],['Türkiye\'nin Özbekistan\'a ihracatı','$ 1,5 mlr','2026 ilk 9 ay']],[1])
+     +L(['EMİB heyeti 7–10 Eylül 2026\'da yapıldı; 3, 6 ve 12. ay takipleri bu öncesi değerle karşılaştırılır.','Hollanda çalışması ortalama etkidir; bu platformda kontrol grubu yoksa etki "katkı" diye, nedensellik iddiası olmadan raporlanmalı.'])},
+   {t:'Rapor',h:'₺ 33 mlr',c:'2025 Bakanlık ihracatçı desteği',s:'Raporun bağlanacağı ulusal rakamlar',src:[12,13,2],
+    b:()=>K([['Bakanlık ihracatçı desteği 2025','₺ 33 mlr','160 bin ihracatçı'],['2026 ayrılan destek','₺ 45 mlr','Bakanlık bütçesi'],['Türkiye ihracatı Oca–Eki 2026','$ 236,8 mlr','+%5,5 · ithalat 314,5 · hacim 551,3 mlr'],['Özbekistan 9 ay','$ 2,4 mlr','ihracat 1,5 · ithalat 0,92 mlr']])
+     +L(['2025\'te 390 mlr $ mal ve hizmet ihracatı hedefi tutturuldu (Bakanlık).','Yıllık rapor, etkinlik sonuçlarını bu ulusal rakamlara oranlayarak anlatır; etkinlik rakamları pilot başlayana dek örnektir.'])}
+  ];
+  const FARK=[
+   ['Program','İnşaat heyeti: 12 firma, 48 görüşme (firma başına 4,0)','Gerçek heyetlerde firma başına 11,8 (İMİB) ve 20 (EMİB)','Eşleştirmede hedef sayıyı yükseltmek'],
+   ['Takvim','UzBuild · 23–26 Şub 2027','16–18 Mar 2027 (28. edisyon)','Organizatörden teyit, sonra tarihi düzeltmek'],
+   ['Takvim','UzFood · 6–8 Nis 2027','13–15 Nis 2027 (26. edisyon)','Organizatörden teyit, sonra tarihi düzeltmek'],
+   ['Takvim','UzMedExpo · 25–27 May 2027; Textile Expo · 3–5 Eyl 2026','Bu tarihler listede yok; TIHE 20–22 Nis, TextileExpo bahar 18–20 May 2027','Organizatörden teyit'],
+   ['Sonuç ve bitiş','Sonuç girişi 7 gün, kapanış raporu 15 gün','Genelgede rapor süresi yok; ödeme başvurusu 3 ay','Platform iç hedefi olarak etiketlemek'],
+   ['Plan','2027 ticaret hedefi 4,0 mlr $','Resmî hedef 5 mlr $ (ilk aşama) ve 10 mlr $; yıl yok','Varsayım olduğunu ekranda yazmak']
+  ];
+  const YOK=['Temel destek oranı ve yıllık limit tutarları (Karar metni okunamadı)','Özbekistan\'ın hedef ülke listesinde yer alıp almadığı','Türkiye geneli ve yalnız Özbekistan için yıllık heyet sayısı ve katılımcı firma sayısı (Bakanlık "2025 Yılı Heyet Listesi" PDF\'i içeriğiyle okunamadı)','Heyet başına doğrulanmış sipariş ve ihracat tutarı (kamuya açık sonuç raporu bulunamadı)','Özbek alıcı sayısı ve Özbekistan\'ın ithalatçı firma sayısı','Fuar tarihlerinin organizatör sitelerinden teyidi'];
+  window.GV119=i=>{const g=G[i];return g?`<div class="gv-m" title="Kamuya açık kaynaktan gerçek veri"><small>Gerçek veri</small><b>${g.h}</b><span>${g.c}</span><a href="#akis-veri" data-act="gv-go" data-v="${i}">Ayrıntı ve kaynak ›</a></div>`:'';};
+  S.gvO=S.gvO==null?-1:S.gvO;
+  V['akis-veri']=()=>{const o=S.gvO;
+   const steps=G.map((g,i)=>`<details class="pn-c gv-c" id="gv-${i}" data-tdt${o===i?' open':''}><summary><span class="gv-sn">${i+1}</span><b>${g.t}</b><small>${g.s}</small><em class="gv-h">${g.h}</em></summary><div class="gv-b">${g.b()}<p class="gv-src"><small>Kaynak:</small> ${g.src.map(n=>`<a href="${SRC[n][1]}" target="_blank" rel="noopener" title="${SRC[n][0].replace(/"/g,'&quot;')}">[${n}]</a>`).join(' ')}</p></div></details>`).join('');
+   return `<div class="gv">
+   <section class="panel gv-hero" data-tdt><div><span class="eyebrow">Etkinlik akışı · 10 adım</span><h2>Her adım için gerçek veri</h2><p>Kamuya açık resmî ve haber kaynaklarından, 21.12.2026 itibarıyla. Platformdaki etkinlik, firma ve görüşme rakamları örnektir; bu sayfadaki rakamlar kaynağıyla birlikte gerçektir.</p></div><span class="gv-pill">${G.length} adım · ${Object.keys(SRC).length} kaynak</span></section>
+   <details class="pn-c gv-c gv-fk" data-tdt open><summary><b>Örnekle gerçek arasındaki farklar</b><small>${FARK.length} ekran, gerçek veriyle karşılaştırıldı</small></summary><div class="gv-b">${T(['Adım','Platformdaki örnek','Gerçek veri','Yapılacak'],FARK)}</div></details>
+   ${steps}
+   <section class="panel" data-tdt>${sec('Kaynaklar','Her rakamın yanındaki köşeli numara bu listeye bağlanır')}<ol class="tdt-src gv-sl">${Object.keys(SRC).map(n=>`<li value="${n}"><a href="${SRC[n][1]}" target="_blank" rel="noopener">${SRC[n][0]}</a></li>`).join('')}</ol></section>
+   <section class="panel" data-tdt>${sec('Bulunamayan veya doğrulanamayan veriler','Bunlar için tahmin yazılmadı')}${L(YOK)}</section></div>`;};
+  Object.assign(A,{'gv-go':el=>{S.gvO=+el.dataset.v;S.umenu=false;if(location.hash==='#akis-veri')draw();else location.hash='akis-veri';setTimeout(()=>{const e=document.getElementById('gv-'+S.gvO);if(e)e.scrollIntoView({block:'start'});else window.scrollTo(0,0);},220);}});
+ }
  V['b-takvim']=()=>{const EVT=window.EVT75||[],KU=window.KU75;const AYA=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'],NM=['Plan','Takvim','Başvuru ve teklif','Görüş ve karar','Duyuru','Program','Etkinlik günü','Sonuç ve bitiş','Etki','Rapor'];
   const rows=EVT.filter(e=>e.d>='2027'&&e.dest).map(e=>{const K=((window.KART||{}).E||[]).find(x=>x.id===e.id);return {d:e.d,m:+e.d.slice(5,7)-1,t:e.n,s:(e.bf?`${KU(e.kur).sn==='Müşavirlik'?'Bireysel fuar':KU(e.kur).sn} · ${e.bf.n} firma, ${e.bf.des} destekli`:KU(e.kur).sn+' · '+e.city),p:K?`Adım ${K.stg+1} · ${NM[K.stg]}`:'Takvimde',c:'ok'};});
   const KSN={h1:'Kayseri TO',h2:'Denizli TO',h3:'İKMİB',h4:'Ostim OSB'},PL={sec:['Görüşte','info'],sart:['Şartlı uygun','warn'],ok:['Uygun görüş','ok'],tek:['Teklife açık','info'],bek:['Teklife açık','info']};
@@ -7159,6 +7283,7 @@ const pgWorld=()=>{const live=CC.filter(x=>x[4]).length,nxt=k=>WEV.filter(e=>e.c
   return `<details class="pn-c m2-ch"><summary><b>Etkinlik akışı</b><small>İnşaat Malzemeleri Ticaret Heyeti · 15–17 Ara 2026</small><span class="m2-dots" aria-hidden="true">${STG.map((x,i)=>`<i class="${i<NOW?'done':i===NOW?'now':''}"></i>`).join('')}</span><span class="pn-pr">Adım ${NOW+1} / ${TL}</span></summary>
   <ol class="m2-st">${STG.map(([t,ac],i)=>{const mine=L.filter(x=>(x[6]!==undefined?x[6]:x[3])===i),st=i<NOW?'done':i===NOW?'now':'todo';
    return `<li class="${st}${mine.length?' me':''}"><details class="m2-sd"><summary class="m2-sh"><span class="m2-sn">${i<NOW?'✓':i+1}</span><b>${t}</b><em class="m2-q">${st==='done'?'✓':st==='now'?'●':''}</em></summary><div class="m2-now ${st}">${st==='done'?'✓ Tamamlandı':st==='now'?`Şu an: <b>${['Müşavirlikte · hedef yılı hazırlanıyor','Müşavirlikte · takvime giriliyor','İşbirliği kuruluşunda · teklifler karşılaştırılıyor','Müşavirlik görüşünde · destek kararı bekleniyor','İşbirliği kuruluşunda · hesap davetleri','İşbirliği kuruluşu onayında · B2B programı','Organizasyon firmasında · görüşmeler sürüyor','Müşavirlik onayında · kapanış raporu','Katılımcı firmalarda · takip formları','Müşavirlikte · rapor hazırlanıyor'][i]}</b>`:'Henüz başlamadı'}</div>${STG[i][2]?`<div class="m2-end" title="Bu şart gerçekleşince adım tamamlanır, sonraki adıma geçilir">Bitirme şartı: ${STG[i][2]}</div>`:''}
+    ${window.GV119?window.GV119(i):''}
     <div class="m2-ac">${ac.map(a=>`<span class="${a===k?'me':''}" style="--cc:${RC[a]}">${RS[a]}</span>`).join('')}</div>
     ${mine.length?`<div class="m2-my">${mine.map(x=>`<a href="#${x[0]}" data-go="${x[0]}" class="${x[4]}">${x[1]}</a>`).join('')}</div>`:'<div class="m2-my m2-no">Sizde iş yok</div>'}</details></li>`;}).join('')}</ol></details>`;};
 
@@ -8881,6 +9006,31 @@ try{if(false&&!localStorage.getItem('i360-tour')&&!location.hash){S.tour=0;rende
  };
  const _d=draw;draw=function(...a){const x=_d.apply(this,a);try{run();}catch(e){console.error('v111',e);}return x;};
  let q=0;new MutationObserver(()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;try{run();}catch(e){console.error('v111',e);}});}).observe(document.body,{childList:true,subtree:true});
+})();
+
+/* v119 · Adım verileri sayfası: rol kabuğunun içinde açılır (kart sayfalarıyla aynı yöntem) */
+(()=>{
+ const PN={mus:'m-pano',org:'o-pano',hiz:'h-pano',fir:'df-pano',bak:'b-pano'};
+ const _d=draw;
+ draw=function(...a){
+  const r=S.route;
+  if(r!=='akis-veri')return _d.apply(this,a);
+  if(!S.urol){S.urol='mus';S.role='m';S.sub=S.sub||'mus';}
+  const k=S.urol;S.route=PN[k];let res;
+  try{res=_d.apply(this,a);}finally{S.route=r;}
+  try{
+   const e=document.querySelector('#main>.e3');if(!e)return res;
+   e.querySelectorAll('.m2-ch,.m2-hf,.e3-sub').forEach(x=>x.remove());
+   const b=e.querySelector('.e3-b');if(b){b.className='e3-b gv-pg';b.innerHTML=V['akis-veri']();}
+   const t=e.querySelector('.e3-t');
+   if(t){const h1=t.querySelector('h1');if(h1){[...h1.childNodes].forEach(n=>{if(n.nodeType===3)n.remove();});h1.appendChild(document.createTextNode('Adım verileri'));}
+    const p=t.querySelector('p');if(p)p.textContent='Etkinlik akışının her adımı için kaynaklı gerçek veri.';
+    t.querySelectorAll('.m2-ey').forEach(x=>x.textContent='Etkinlik akışı');const tb=t.querySelector('.e3-tb');if(tb)tb.innerHTML='';}
+   const bc=e.querySelector('.sb-bc');if(bc)bc.innerHTML=`<small>Etkinlik akışı</small><i>›</i><b>Adım verileri</b>`;
+   e.querySelectorAll('.sb-nav a.on').forEach(x=>x.classList.remove('on'));
+  }catch(x){console.error('gv119',x);}
+  return res;};
+ if(S.route==='akis-veri')draw(true);
 })();
 </script>
 <style id="duzelt114css">/* v114 · Tarama düzeltmeleri */
