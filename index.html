@@ -8354,7 +8354,7 @@ const eSt=e=>e.ds==='son'?['Sonlandırıldı','done']:e.ds==='arsiv'?['Arşivde'
   if(!b.dataset.k96d){b.dataset.k96d='1';const lim=innerHeight*1.12,H=()=>document.documentElement.scrollHeight;
    if(H()>lim){const main=ps.find(p=>p.getBoundingClientRect().height>220&&!ST.has(K+ttl(p)));
     const firstInCol=new Set();ps.forEach(p=>{const sib=[...p.parentElement.children].filter(x=>x.classList.contains('panel'));if(sib[0]===p&&sib.length>1&&p.getBoundingClientRect().height<420)firstInCol.add(p);});
-    const cand=ps.filter(p=>!ST.has(K+ttl(p))&&p!==main&&!firstInCol.has(p)&&!hasForm(p)&&!p.matches('.bs-list')&&!p.querySelector('select.s95,.bs-it,.cb95')&&p.getBoundingClientRect().width>460&&p.getBoundingClientRect().height>150).reverse();
+    const cand=ps.filter(p=>!p.hasAttribute('data-tdt')&&!ST.has(K+ttl(p))&&p!==main&&!firstInCol.has(p)&&!hasForm(p)&&!p.matches('.bs-list')&&!p.querySelector('select.s95,.bs-it,.cb95')&&p.getBoundingClientRect().width>460&&p.getBoundingClientRect().height>150).reverse();
     for(const p of cand){if(H()<=lim)break;setC(p,true);}}}
   bar();};
  /* başlık satırında: kapalı kart sayısı + hepsini aç/kapat */
