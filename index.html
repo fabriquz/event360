@@ -148,6 +148,97 @@ a.hr-ev{display:block;text-decoration:none;color:#12315a}a.hr-ev:hover b{text-de
 .hr-on{border-top:1px dashed #d6e3f2;padding:7px 0;opacity:.85}.hr-on b{display:block;font-size:12.5px;color:#33506f}.hr-on small{display:block;font-size:11.5px;color:#5b7391}
 .hr-vg summary{align-items:center}
 </style>
+<style id="k124css">
+/* v124 — sol menü yok; ülke haritası zemin; içerik sağ panelde kartlar */
+body.k124{background:#e6eef9;overflow:hidden;height:100vh}
+body.k124 .app{position:fixed;left:-10000px;top:0;width:1200px;visibility:hidden;pointer-events:none}
+body.k124 .e3-sb,body.k124t .e3-sb{display:none!important}
+body.k124t .app{display:block!important}
+body.k124t .e3{display:block!important}
+body.k124t main,body.k124t .e3-col{width:100%!important;max-width:none!important;min-width:0}
+.k1-back{display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:9px;background:#eef4fc;color:#1f5fae;font-weight:700;font-size:13px;text-decoration:none;margin-right:8px;white-space:nowrap}
+.k1-back:hover{background:#e0ecfa}
+body.k124t .sb-mb{display:none!important}
+#k124map{position:fixed;left:0;top:0;bottom:0;right:564px;z-index:1;padding:14px 8px 14px 14px;box-sizing:border-box;background:radial-gradient(120% 90% at 30% 20%,#f3f8ff 0,#e3edf9 70%,#dbe7f6 100%)}
+#k124map svg{width:100%;height:100%;display:block}
+.k1-nb{fill:#edf1f6;stroke:#fff;stroke-width:1.4}
+.k1-uz{fill:#c9dcf3;stroke:#fff;stroke-width:1}
+.k1-cl{font-weight:600;font-size:8px;fill:#9fb0c6;letter-spacing:.08em;text-transform:uppercase}
+.k1-cn{font-weight:700;font-size:11px;fill:#7b9bc4;letter-spacing:.32em}
+.k1-pin{cursor:pointer;outline:none}
+.k1-pin .k1-pc{fill:#14a07a;stroke:#fff;stroke-width:1.6}
+.k1-pin.fr .k1-pc{fill:#2a6fd0}
+.k1-pin .k1-pr{fill:rgba(20,160,122,.18)}
+.k1-pin.fr .k1-pr{fill:rgba(42,111,208,.18)}
+.k1-pin:hover .k1-pr,.k1-pin:focus .k1-pr{fill:rgba(20,160,122,.34)}
+.k1-pin.fr:hover .k1-pr{fill:rgba(42,111,208,.34)}
+.k1-pn{fill:#fff;font-weight:700;font-size:8.5px;pointer-events:none}
+.k1-pl{font-weight:600;font-size:7.5px;fill:#2c4a6e;stroke:#fff;stroke-width:2.6px;paint-order:stroke;pointer-events:none}
+.k1-of path{fill:#e0952b;stroke:#fff;stroke-width:1}
+.k1-mt{position:absolute;left:26px;top:22px;background:#fff;border-radius:13px;padding:9px 15px;box-shadow:0 4px 18px rgba(15,40,80,.1);display:flex;flex-direction:column;gap:1px}
+.k1-mt b{font-size:17px;color:#10253f}
+.k1-mt span{font-size:12px;color:#5c7390}
+.k1-lg{position:absolute;left:26px;bottom:48px;background:#fff;border-radius:12px;padding:8px 13px;box-shadow:0 4px 18px rgba(15,40,80,.1);display:flex;gap:14px;font-size:12px;color:#33506f}
+.k1-lg span{display:inline-flex;align-items:center;gap:6px}
+.k1-lg i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.k1-lg i.ev{background:#14a07a}.k1-lg i.fr{background:#2a6fd0}.k1-lg i.of{background:#e0952b;border-radius:3px;transform:rotate(45deg)}
+.k1-ln{position:absolute;left:26px;bottom:18px;font-size:11.5px;color:#6a809c}
+.k1-pp{position:absolute;left:26px;top:88px;width:330px;max-height:56%;overflow:auto;background:#fff;border-radius:14px;box-shadow:0 10px 34px rgba(15,40,80,.22);padding:10px;z-index:3}
+.k1-pp[hidden]{display:none}
+.k1-ph{display:flex;align-items:center;justify-content:space-between;padding:2px 4px 6px}
+.k1-ph b{font-size:15px}
+.k1-x{border:0;background:#eef2f7;width:26px;height:26px;border-radius:8px;font-size:17px;cursor:pointer;color:#4a6180}
+.k1-pt{font-size:11px;font-weight:700;color:#6a809c;text-transform:uppercase;letter-spacing:.05em;margin:8px 4px 4px}
+.k1-pi{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;border:1px solid #e1e9f3;background:#fff;border-radius:10px;padding:8px 10px;margin-bottom:6px;cursor:pointer;gap:2px}
+.k1-pi:hover{background:#f2f7fd;border-color:#bcd2ee}
+.k1-pi b{font-size:13px;color:#14304f}.k1-pi small{font-size:11.5px;color:#5c7390}
+.k1-pf{font-size:12.5px;color:#14304f;padding:5px 4px;border-bottom:1px solid #eef2f7}.k1-pf small{display:block;color:#6a809c;font-size:11px}
+.k1-p{--k1w:540px;position:fixed;right:12px;top:12px;bottom:12px;width:var(--k1w);max-width:calc(100vw - 24px);background:#f3f7fc;border:1px solid #d6e2f1;border-radius:20px;box-shadow:0 14px 44px rgba(15,40,80,.2);z-index:50;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box}
+.k1-p.mid{--k1w:min(780px,62vw)}
+.k1-p.wide{--k1w:min(1020px,74vw)}
+.k1-top{display:flex;align-items:center;gap:8px;padding:2px 4px;position:relative}
+.k1-top .sb-top{flex:1;padding:0!important;border:0!important;height:auto!important;display:flex;align-items:center;gap:8px;position:relative}
+.k1-w{width:32px;height:32px;border-radius:9px;border:1px solid #dbe5f1;background:#fff;color:#35557e;display:grid;place-items:center;cursor:pointer}
+.k1-w svg{width:16px;height:16px}
+.k1-w:hover{background:#eef4fc}
+.k1-who{background:#fff;border:1px solid #dfe7f2;border-radius:14px;padding:4px;position:relative}
+.k1-who .sb-role{padding:0!important;margin:0!important;border:0!important;background:none!important}
+.k1-cards{display:flex;flex-direction:column;gap:8px}
+.k1-c{background:#fff;border:1px solid #dfe7f2;border-radius:14px;overflow:visible}
+.k1-c.open{border-color:#b9d0ee;box-shadow:0 2px 14px rgba(40,100,180,.09)}
+.k1-h{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;background:none;border:0;font-family:inherit;font-size:14.5px;font-weight:600;color:#14304f;cursor:pointer;text-align:left;border-radius:14px}
+.k1-h:hover{background:#f6f9fd}
+.k1-h b{flex:1;font-weight:600}
+.k1-ic{width:30px;height:30px;border-radius:9px;background:#eaf2fc;color:#2a62ac;display:grid;place-items:center;flex:none}
+.k1-ic svg{width:18px;height:18px}
+.k1-c.open>.k1-h .k1-ic{background:#2a62ac;color:#fff}
+.k1-ch{width:17px;height:17px;color:#7b8fa8;transition:transform .15s;flex:none}
+.k1-c.open:not(.shut)>.k1-h .k1-ch{transform:rotate(180deg)}
+.k1-sd{width:8px;height:8px;border-radius:50%;background:#c4cfdc;flex:none}
+.k1-sd.done{background:#14a07a}.k1-sd.now{background:#2a6fd0}.k1-sd.todo{background:#c4cfdc}
+.k1-wn{font-style:normal;background:#fdeaea;color:#b3261e;border-radius:9px;padding:0 7px;font-size:12px;font-weight:700}
+.k1-cn2{font-style:normal;background:#eaf2fc;color:#2a62ac;border-radius:9px;padding:0 8px;font-size:12px;font-weight:700}
+.k1-b{display:none}
+.k1-c.open:not(.shut)>.k1-b{display:block;padding:2px 12px 14px;min-width:0}
+.k1-h.det{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.k1-h.det b{font-size:14.5px;color:#14304f}
+.k1-bk{border:0;background:#eaf2fc;color:#1f5fae;font-weight:700;border-radius:9px;padding:6px 11px;cursor:pointer;font-size:13px;font-family:inherit}
+.k1-b .e3-m{max-width:none!important;margin:0!important;padding:0!important;width:auto!important}
+.k1-b .e3-t h1,.k1-b .e3-t>div>h1{display:none!important}
+.k1-b .e3-t{margin-bottom:8px!important}
+.k1-b .e3-t p{margin:0;color:#5c7390;font-size:13px}
+.k1-b .e3-b{min-width:0}
+.k1-b table{max-width:100%}
+.k1-b .tbl,.k1-b .tw,.k1-b [class*="tbl"]{overflow-x:auto}
+.k1-b .kk-b{display:inline-flex;align-items:center;gap:6px;background:#1f6fc5;color:#fff;border:0;border-radius:9px;padding:8px 13px;font-weight:600;font-size:13px;cursor:pointer;font-family:inherit}
+.k1-b .kk-b svg{width:16px;height:16px}
+@media(max-width:980px){
+ body.k124{overflow:auto;height:auto}
+ #k124map{display:none}
+ .k1-p{position:static;width:auto;max-width:none;border-radius:0;margin:0;border:0;box-shadow:none;min-height:100vh}
+ .k1-w{display:none}
+}
+</style>
 </head><body><style id="v112css">#kapi112{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#fff,#e8f3fb);font:14px -apple-system,BlinkMacSystemFont,sans-serif;color:#0b2540}#kapi112 form{background:#fff;border:1px solid #cfe0ee;border-radius:12px;padding:28px 26px;width:min(340px,88vw);box-shadow:0 8px 30px rgba(11,37,64,.12);text-align:center}#kapi112 h1{font-size:1.15rem;margin:0 0 4px}#kapi112 p{margin:0 0 16px;color:#5b7186;font-size:.85rem}#kapi112 input{width:100%;box-sizing:border-box;padding:10px 12px;font-size:1rem;border:1px solid #9db8cf;border-radius:8px;text-align:center;letter-spacing:.15em}#kapi112 button{margin-top:12px;width:100%;padding:10px;border:0;border-radius:8px;background:#0b5cab;color:#fff;font-size:.95rem;cursor:pointer}#kapi112 .hata{color:#c0392b;font-size:.82rem;min-height:1.1em;margin-top:8px}</style>
 <div id="kapi112"><form autocomplete="off"><h1>event360.ai</h1><p>Platforma girmek için parolayı yazın.</p><input id="kapi112p" type="password" inputmode="numeric" placeholder="Parola" autofocus aria-label="Parola"><button type="submit">Giriş</button><div class="hata" id="kapi112h" role="alert"></div></form></div>
 <script>(function(){var K='20230704',g=document.getElementById('kapi112');try{if(sessionStorage.getItem('e360ok')===K){g.remove();return}}catch(e){}
@@ -4303,8 +4394,9 @@ Object.assign(A,{
  'rp-schadd':()=>{S.rpSch.push({n:RTPL[S.rp.t][0],f:'Her ayın 1\'i, 09:00',to:RTPL[S.rp.t][3],on:true});toast('Rapor her ay otomatik gönderilecek');draw();}
 });
 
-const VER='v123',VERD='24.12.2026';
+const VER='v124',VERD='24.12.2026';
 const CHANGES=[
+ ['v124','24.12.2026','Sol menü ve tam sayfa ekranlar kalktı: zeminde yalnız o müşavirliğin ülkesinin haritası (pilot Özbekistan; etkinlik ve Özbek firma işaretleri, şehre tıklayınca liste), sağda tek panel. Eski menünün her maddesi sağ panelde açılır kart: karta tıklayınca içerik kartın içinde açılır, tekrar tıklayınca kapanır. Panel genişletilebilir. Tüm roller aynı düzende. Dünya haritası ve ticaret360 kartı event360 içinden çıkarıldı (ticaret360 ayrı platform).'],
  ['v123','24.12.2026','Bakanlık yapısı ticaret360 adıyla: müşavirliklerden (event360) gelen bilgiyi alır ve işler. Kaynaklar veri sözlüğündeki 9 veri grubuna göre (kim girer, Bakanlığa ne gider, ne gitmez); ölçü ve kararlar hangi veri grubuna dayandığını gösterir; henüz hesaplanmayan ölçüler ve yönetmelik önerisi ayrı listelendi. event360 markası müşavirlik tarafında aynen kalır.'],
  ['v122','24.12.2026','Harita ekranında sol menü kalktı: Kaynaklar, Analizler, Kararlar ve Müşavirlik işleri sağ panelde açılır kartlar olarak. Panel dar ve makul genişlikte, harita geniş. Ülke seçilince kartlar o ülkeye göre değişir; kutular ve açılır kartlar iqstate düzeninden ilham alır.'],
  ['v121','24.12.2026','Bakanlık için karar merkezi (iqstate düzeninden ilham, içerik event360): dünya haritası ana ekran; 114 ülke ve 168 ofis, ülke seçilince sağda Durum, Analiz ve Karar kartı; ülkeye girince ülke ekranı. Dört bölüm: Harita, Kaynaklar (event360 ve resmî veri bağlantıları), Analizler (ölçüler, yöntem ve kaynak), Kararlar (tavsiye, onay akışı, uygulama talimatı ve karar taslağı metni). Pilot ülke Özbekistan. Hesaplar platform içinde kurallarla yapılır, dış servis çağrılmaz.'],
@@ -9309,6 +9401,181 @@ try{if(false&&!localStorage.getItem('i360-tour')&&!location.hash){S.tour=0;rende
   }catch(x){console.error('gv122',x);}
   return res;};
  {const h0=location.hash.slice(1);if(isH(h0)){S.route=h0;S.urol=null;draw(true);}else if(S.urol==='bak'){try{nav();}catch(e){}}}
+})();
+
+/* v124 — sol menü yok, sayfa yok: ülke haritası zemin, tüm içerik sağ panelde açılır kartlar */
+(function(){
+ if(window.__k124)return;window.__k124=1;
+ const HRX=/^(harita|kaynaklar|analizler|kararlar|olcme|degerlendirme|uygulama)$|^harita-[a-z]{2}$/;
+ const K=S.k124=S.k124||{w:0,shut:'',lr:''};
+ const MON=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+ const dtxt=(a,b)=>{if(!a)return'';const x=a.split('-'),y=(b||a).split('-');const d1=+x[2],d2=+y[2],m1=+x[1]-1,m2=+y[1]-1;
+  if(a===(b||a))return d1+' '+MON[m1]+' '+x[0];
+  return m1===m2?d1+'–'+d2+' '+MON[m1]+' '+x[0]:d1+' '+MON[m1]+' – '+d2+' '+MON[m2]+' '+y[0];};
+ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ /* ---------- Özbekistan haritası (yalnız ülke; pilot) ---------- */
+ const CITY={'Taşkent':[69.24,41.30],'Semerkant':[66.96,39.65],'Buhara':[64.42,39.77],'Fergana':[71.79,40.38],'Namangan':[71.67,41.00],'Andican':[72.34,40.78],'Nukus':[59.61,42.46],'Urgenç':[60.63,41.55],'Karşı':[65.80,38.86],'Termez':[67.28,37.22],'Cizzah':[67.84,40.12],'Navoi':[65.38,40.08],'Gülistan':[68.78,40.49],'Nevai':[65.38,40.08]};
+ const LP={'Namangan':'t','Andican':'r','Fergana':'b','Navoi':'t','Cizzah':'l'};
+ const CTXL=[['Kazakistan',64,47.2],['Kırgızistan',75.2,41.9],['Tacikistan',70.6,38.4],['Türkmenistan',58.6,38.9],['Afganistan',66.8,36.1],['Çin',79,40.6],['İran',58.2,36.6]];
+ const VB=[700,-10,500,352];
+ function cityData(){
+  const m={};
+  const E=(window.KART&&KART.E)||[];
+  E.forEach(e=>{const c=CITY[e.city]?e.city:null;if(!c)return;(m[c]=m[c]||{e:[],f:[]}).e.push(e);});
+  (typeof BUYERS!=='undefined'?BUYERS:[]).forEach(b=>{const c=CITY[b.c]?b.c:(CITY[b.regN]?b.regN:null);if(!c)return;(m[c]=m[c]||{e:[],f:[]}).f.push(b);});
+  const out=E.filter(e=>!CITY[e.city]).length;
+  return {m,out,tot:E.length};
+ }
+ function mapEnsure(){
+  let el=document.getElementById('k124map');
+  if(el){el.dataset.v='1';return el;}
+  const cd=cityData();
+  const ctx=GEO.ctx.filter(c=>c.n).map(c=>`<path class="k1-nb" d="${c.d}"><title>${esc(c.n)}</title></path>`).join('');
+  const uz=GEO.uz.map(r=>`<path class="k1-uz" d="${r.d}"/>`).join('');
+  const lab=CTXL.map(([n,lo,la])=>{const p=gP(lo,la);return `<text class="k1-cl" x="${p[0].toFixed(1)}" y="${p[1].toFixed(1)}" text-anchor="middle">${n}</text>`}).join('');
+  const un=gP(63.2,42.6);
+  const pins=Object.keys(cd.m).map(c=>{const d=cd.m[c],p=gP(CITY[c][0],CITY[c][1]);const n=d.e.length,f=d.f.length;const r=5+Math.min(6,Math.sqrt(n*2+f)*1.5);
+   return `<g class="k1-pin ${n?'ev':'fr'}" data-city="${esc(c)}" transform="translate(${p[0].toFixed(1)} ${p[1].toFixed(1)})" tabindex="0" role="button" aria-label="${esc(c)}"><circle class="k1-pr" r="${(r+4).toFixed(1)}"/><circle class="k1-pc" r="${r.toFixed(1)}"/><text class="k1-pn" y="3.2" text-anchor="middle">${n||f}</text>${(()=>{const q=LP[c]||'b';const a=q==='t'?['0',-(r+6),'middle']:q==='r'?[r+6,3,'start']:q==='l'?[-(r+6),3,'end']:[0,r+11,'middle'];return `<text class="k1-pl" x="${a[0]}" y="${a[1]}" text-anchor="${a[2]}">${esc(c)}</text>`})()}</g>`}).join('');
+  const t=gP(69.24,41.30);
+  const star=`<g class="k1-of" transform="translate(${(t[0]-22).toFixed(1)} ${(t[1]-20).toFixed(1)})"><path d="M0-8l2.4 5 5.5.8-4 3.8 1 5.4L0 4.3l-4.9 2.7 1-5.4-4-3.8 5.5-.8z"/><title>Taşkent Ticaret Müşavirliği</title></g>`;
+  el=document.createElement('div');el.id='k124map';el.dataset.v='1';
+  el.innerHTML=`<svg viewBox="${VB.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Özbekistan haritası">${ctx}${uz}${lab}<text class="k1-cn" x="${un[0].toFixed(1)}" y="${un[1].toFixed(1)}" text-anchor="middle">ÖZBEKİSTAN</text>${pins}${star}</svg>
+  <div class="k1-mt"><b>Özbekistan</b><span>Taşkent Ticaret Müşavirliği · pilot</span></div>
+  <div class="k1-lg"><span><i class="ev"></i>Etkinlik</span><span><i class="fr"></i>Özbek firma</span><span><i class="of"></i>Müşavirlik</span></div>
+  <div class="k1-ln">${cd.tot-cd.out} etkinlik Özbekistan'da${cd.out?`, ${cd.out} etkinlik Türkiye'de (haritada yok)`:''}. Sınırlar gösterim içindir.</div>
+  <div class="k1-pp" hidden></div>`;
+  document.body.appendChild(el);
+  el.addEventListener('click',ev=>{
+   const pin=ev.target.closest('.k1-pin'),pp=el.querySelector('.k1-pp');
+   const go2=ev.target.closest('[data-k1go]');
+   if(go2){pp.hidden=true;go(go2.dataset.k1go);return;}
+   if(ev.target.closest('.k1-x')){pp.hidden=true;return;}
+   if(!pin){if(!ev.target.closest('.k1-pp'))pp.hidden=true;return;}
+   const c=pin.dataset.city,d=cd.m[c];
+   const ev2=d.e.slice().sort((a,b)=>a.d<b.d?-1:1).map(e=>`<button class="k1-pi" data-k1go="kart-e-${e.id}"><b>${esc(e.n)}</b><small>${dtxt(e.d,e.d2)}</small></button>`).join('');
+   const fr=d.f.map(b=>`<div class="k1-pf">${esc(b.sn||b.n)}<small>${esc((b.t||'').slice(0,60))}</small></div>`).join('');
+   pp.innerHTML=`<div class="k1-ph"><b>${esc(c)}</b><button class="k1-x" aria-label="Kapat">×</button></div>${ev2?`<div class="k1-pt">Etkinlikler · ${d.e.length}</div>${ev2}`:''}${fr?`<div class="k1-pt">Özbek firmalar · ${d.f.length}</div>${fr}`:''}`;
+   pp.hidden=false;
+  });
+  return el;
+ }
+ 
+ function fit(){
+  const p=document.getElementById('k124p');if(!p)return;
+  p.querySelectorAll('[data-k1o]').forEach(e=>{e.style.gridTemplateColumns=e.dataset.k1o==='-'?'':e.dataset.k1o;e.removeAttribute('data-k1o');});
+  p.querySelectorAll('.k1-c.open:not(.shut) .k1-b *').forEach(e=>{
+   if(e.closest('svg'))return;
+   const cs=getComputedStyle(e);if(cs.display!=='grid')return;
+   const cols=cs.gridTemplateColumns.split(' ').filter(x=>/px$/.test(x));
+   const n=cols.length,w=e.clientWidth;
+   if(n<2)return;
+   const nums=cols.map(parseFloat),avg=nums.reduce((a,b)=>a+b,0)/n;
+   if(nums.some(x=>Math.abs(x-avg)>avg*0.2))return;
+   if(n<3&&!(n===2&&w/2<150))return;
+   const per=w/n;if(per>=165)return;
+   e.dataset.k1o=e.style.gridTemplateColumns||'-';
+   e.style.gridTemplateColumns=w<330?'minmax(0,1fr)':'repeat(auto-fit,minmax('+Math.min(165,Math.floor(w/2)-8)+'px,1fr))';
+  });
+ }
+ /* ---------- sağ panel ---------- */
+ const sval=(el,sel)=>{const x=el.querySelector(sel);return x?x.outerHTML:''};
+ function collect(){
+  const nav=document.querySelector('.e3-sb .e3-nav');if(!nav)return[];
+  const items=[];
+  nav.querySelectorAll('a[href]:not([href="#"]),a[data-act],button.m2-top').forEach(a=>{
+   const isBtn=a.tagName==='BUTTON';
+   const sp=[...a.children].filter(e=>e.tagName==='SPAN'&&!e.classList.contains('i3k')).pop();
+   let label=sp?sp.textContent.trim():(a.getAttribute('title')||a.textContent.trim());
+   const go=a.getAttribute('data-go')||'';
+   if(go==='m-harita')return;
+   if(isBtn&&a.dataset.act==='m2-tg')return;
+   const svg=(a.querySelector('.m2-tl svg')||a.querySelector('svg'));
+   const cl=a.className;
+   let st='';if(/\bdone\b/.test(cl))st='done';else if(/\bwarn\b/.test(cl))st='warn';else if(/\bnow\b/.test(cl))st='now';else if(/\btodo\b/.test(cl))st='todo';
+   const cnt=a.querySelector('.cnt');
+   const hrl=HRX.test(go);
+   if(hrl)return;
+   items.push({el:a,label,go,svg:svg?svg.outerHTML:'',st,cnt:cnt?cnt.textContent:'',on:/\bon\b/.test(cl),hr:hrl});
+  });
+  return items;
+ }
+ const CHEV='<svg class="k1-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>';
+ const ARR='<svg class="k1-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+ function build(){
+  const sb=document.querySelector('.e3-sb'),col=document.querySelector('.e3-col');
+  const onApp=!!(sb&&col);
+  const hr=HRX.test(S.route||'');
+  document.body.classList.toggle('k124',onApp&&!hr);
+  document.body.classList.toggle('k124t',onApp&&hr);
+  const old=document.getElementById('k124p');
+  if(!onApp){if(old)old.remove();const m=document.getElementById('k124map');if(m)m.remove();return;}
+  if(hr){setTimeout(()=>{if(HRX.test(S.route||''))go('b-pano');},0);return;}
+  mapEnsure();
+  const items=collect();
+  const m=col.querySelector('.e3-m');
+  let ai=-1;
+  items.forEach((it,i)=>{if(it.on&&(ai<0||it.go===S.route))ai=i;});
+  if(ai<0)ai=items.findIndex(it=>it.go===S.route);
+  const sameRoute=K.lr===S.route;
+  if(!sameRoute)K.shut='';
+  K.lr=S.route;
+  const p=old||document.createElement('div');
+  const sc=old?old.scrollTop:0;
+  p.id='k124p';p.className='k1-p'+(K.w?' wide':/^kart-[efu]-/.test(S.route||'')?' mid':'');
+  p.textContent='';
+  const top=document.createElement('div');top.className='k1-top';
+  const st=sb.querySelector('.sb-top');if(st)top.appendChild(st);
+  top.insertAdjacentHTML('beforeend',`<button class="k1-w" data-k1="w" title="${K.w?'Paneli daralt':'Paneli genişlet'}" aria-label="Paneli genişlet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${K.w?'<path d="M14 10l7-7M21 8V3h-5M10 14l-7 7M3 16v5h5"/>':'<path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>'}</svg></button>`);
+  p.appendChild(top);
+  const who=document.createElement('div');who.className='k1-who';
+  const sr=sb.querySelector('.sb-role');if(sr)who.appendChild(sr);
+  p.appendChild(who);
+  const cards=document.createElement('div');cards.className='k1-cards';
+  if(ai<0&&m){
+   const t=m.querySelector('.e3-t h1');
+   const c=document.createElement('section');c.className='k1-c open det';
+   c.innerHTML=`<div class="k1-h det"><button class="k1-bk" data-k1="back">‹ Geri</button><b>${esc(t?t.textContent.trim():'Ayrıntı')}</b></div><div class="k1-b"></div>`;
+   c.querySelector('.k1-b').appendChild(m);cards.appendChild(c);
+  }
+  items.forEach((it,i)=>{
+   const c=document.createElement('section');
+   const open=i===ai&&!it.hr;
+   c.className='k1-c'+(open?' open':'')+(open&&K.shut===S.route?' shut':'')+(it.st?' s-'+it.st:'');
+   c.dataset.i=i;
+   c.innerHTML=`<button class="k1-h" data-k1="card" data-i="${i}"><span class="k1-ic">${it.svg}</span><b>${esc(it.label)}</b>${it.st==='warn'?'<em class="k1-wn">!</em>':it.st?`<i class="k1-sd ${it.st}"></i>`:''}${it.cnt?`<em class="k1-cn2">${esc(it.cnt)}</em>`:''}${it.hr?ARR:CHEV}</button><div class="k1-b"></div>`;
+   if(open&&m)c.querySelector('.k1-b').appendChild(m);
+   cards.appendChild(c);
+  });
+  p.appendChild(cards);
+  if(!old)document.body.appendChild(p);
+  p._items=items;
+  p.scrollTop=sameRoute?sc:0;
+  if(!sameRoute){const o=p.querySelector('.k1-c.open');if(o&&o.offsetTop>180)p.scrollTop=Math.max(0,o.offsetTop-70);}
+  fit();setTimeout(fit,250);
+ }
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('#k124p [data-k1]');if(!b)return;
+  const p=document.getElementById('k124p'),k=b.dataset.k1;
+  if(k==='w'){K.w=K.w?0:1;p.classList.toggle('wide',!!K.w);b.title=K.w?'Paneli daralt':'Paneli genişlet';
+   setTimeout(fit,60);b.querySelector('svg').innerHTML=K.w?'<path d="M14 10l7-7M21 8V3h-5M10 14l-7 7M3 16v5h5"/>':'<path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>';return;}
+  if(k==='back'){history.back();return;}
+  if(k==='card'){
+   const it=(p._items||[])[+b.dataset.i];if(!it)return;
+   const c=b.closest('.k1-c');
+   if(c.classList.contains('open')){c.classList.toggle('shut');K.shut=c.classList.contains('shut')?S.route:'';return;}
+   K.shut='';
+   it.el.click();
+  }
+ },true);
+ /* draw sarmalayıcı: en dışta */
+ const _d=draw;
+ draw=function(...a){
+  if(HRX.test(S.route||'')){S.route='b-pano';S.urol='bak';try{history.replaceState(null,'','#b-pano');}catch(e){}}
+  const x=_d.apply(this,a);
+  try{build();}catch(e){console.error('k124',e);}
+  return x;
+ };
+ try{build();}catch(e){console.error('k124i',e);}
 })();
 
 </script>
